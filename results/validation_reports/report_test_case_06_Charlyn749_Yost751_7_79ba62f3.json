@@ -1,0 +1,101 @@
+{
+  "test_case_id": "Charlyn749_Yost751_7_79ba62f3",
+  "timestamp": "2026-03-31T15:44:59.562999",
+  "anchor_date": "2025-06-09",
+  "narrative_word_count": 162,
+  "oracle_counts": {
+    "observations": 7,
+    "conditions": 0,
+    "medications": 0
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 7,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.7143,
+      "interpretation_correctness": 1.0,
+      "matched": [
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "59576-9",
+          "display": "Body mass index (BMI) [Percentile] Per age and sex"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 36.3,
+          "claimed_value": 19.4,
+          "unit": "kg/m2",
+          "relative_diff_pct": 46.56
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 36.3,
+          "claimed_value": 86.71,
+          "unit": "%",
+          "relative_diff_pct": 138.87
+        }
+      ],
+      "interpretation_errors": []
+    },
+    "conditions": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 0.3333,
+    "recall": 0.3333,
+    "f1": 1.0
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "test_case_id": "Jonas187_Fritsch593__9d9de30d",
+  "timestamp": "2026-03-31T15:45:03.885580",
+  "anchor_date": "2025-09-08",
+  "narrative_word_count": 299,
+  "oracle_counts": {
+    "observations": 20,
+    "conditions": 18,
+    "medications": 7
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 20,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.75,
+      "interpretation_correctness": 0.9167,
+      "matched": [
+        {
+          "loinc": "2339-0",
+          "display": "Glucose [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "6299-2",
+          "display": "Urea nitrogen [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "38483-4",
+          "display": "Creatinine [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "2947-0",
+          "display": "Sodium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "6298-4",
+          "display": "Potassium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "2069-3",
+          "display": "Chloride [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "20565-8",
+          "display": "Carbon dioxide, total [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "33914-3",
+          "display": "Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M"
+        },
+        {
+          "loinc": "2885-2",
+          "display": "Protein [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "1751-7",
+          "display": "Albumin [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "10834-0",
+          "display": "Globulin [Mass/volume] in Serum by calculation"
+        },
+        {
+          "loinc": "1975-2",
+          "display": "Bilirubin.total [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "6768-6",
+          "display": "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "1742-6",
+          "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "1920-8",
+          "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2571-8",
+          "display": "Triglyceride [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "18262-6",
+          "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay"
+        },
+        {
+          "loinc": "2085-9",
+          "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood",
+          "oracle_value": 9.67,
+          "claimed_value": 21.34,
+          "unit": "mmol/L",
+          "relative_diff_pct": 120.68
+        },
+        {
+          "loinc": "38483-4",
+          "display": "Creatinine [Mass/volume] in Blood",
+          "oracle_value": 3.3601,
+          "claimed_value": 68.22,
+          "unit": "mL/min",
+          "relative_diff_pct": 1930.3
+        },
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood",
+          "oracle_value": 9.67,
+          "claimed_value": 3.18,
+          "unit": "g/L",
+          "relative_diff_pct": 67.11
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 194.29,
+          "claimed_value": 138.77,
+          "unit": "mg/dL",
+          "relative_diff_pct": 28.58
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 194.29,
+          "claimed_value": 51.58,
+          "unit": "mg/dL",
+          "relative_diff_pct": 73.45
+        }
+      ],
+      "interpretation_errors": [
+        {
+          "test": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "loinc": "2093-3",
+          "value": 194.29,
+          "ref_range": "0.0\u2013200.0",
+          "actual_interpretation": "normal",
+          "stated_interpretation": "high",
+          "correct": false
+        }
+      ]
+    },
+    "conditions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 18,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "snomed_code": "37320007",
+          "display": "Loss of teeth"
+        },
+        {
+          "snomed_code": "224299000",
+          "display": "Received higher education"
+        },
+        {
+          "snomed_code": "713458007",
+          "display": "Lack of access to transportation"
+        },
+        {
+          "snomed_code": "714628002",
+          "display": "Prediabetes"
+        },
+        {
+          "snomed_code": "271737000",
+          "display": "Anemia"
+        },
+        {
+          "snomed_code": "266934004",
+          "display": "Transport problem"
+        },
+        {
+          "snomed_code": "162864005",
+          "display": "Body mass index 30+ - obesity"
+        },
+        {
+          "snomed_code": "59621000",
+          "display": "Essential hypertension"
+        },
+        {
+          "snomed_code": "237602007",
+          "display": "Metabolic syndrome X"
+        },
+        {
+          "snomed_code": "414545008",
+          "display": "Ischemic heart disease"
+        },
+        {
+          "snomed_code": "274531002",
+          "display": "Abnormal findings diagnostic imaging heart+coronary circulat"
+        },
+        {
+          "snomed_code": "55822004",
+          "display": "Hyperlipidemia"
+        },
+        {
+          "snomed_code": "706893006",
+          "display": "Victim of intimate partner abuse"
+        },
+        {
+          "snomed_code": "266948004",
+          "display": "Has a criminal record"
+        },
+        {
+          "snomed_code": "44054006",
+          "display": "Diabetes mellitus type 2"
+        },
+        {
+          "snomed_code": "302870006",
+          "display": "Hypertriglyceridemia"
+        },
+        {
+          "snomed_code": "160903007",
+          "display": "Full-time employment"
+        },
+        {
+          "snomed_code": "314529007",
+          "display": "Medication review due"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 7,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "rxnorm_code": "312961",
+          "display": "Simvastatin 20 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "866412",
+          "display": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet"
+        },
+        {
+          "rxnorm_code": "705129",
+          "display": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray"
+        },
+        {
+          "rxnorm_code": "310798",
+          "display": "Hydrochlorothiazide 25 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "314076",
+          "display": "lisinopril 10 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "308136",
+          "display": "amLODIPine 2.5 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "314231",
+          "display": "Simvastatin 10 MG Oral Tablet"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  }
+}

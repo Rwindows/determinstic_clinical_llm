@@ -1,0 +1,345 @@
+{
+  "test_case_id": "Portia383_Hegmann834_ea52e2b7",
+  "patient_id": "Portia383_Hegmann834_ea52e2b7-89e5-c092-9141-af6cd495f21a",
+  "anchor_encounter_ref": "urn:uuid:ea52e2b7-89e5-c092-b5a5-915ea58398fe",
+  "anchor_date": "2025-03-25",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:44:07.836647",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "ea52e2b7-89e5-c092-6b65-a5cd38f050e7",
+        "patient_ref": "urn:uuid:ea52e2b7-89e5-c092-9141-af6cd495f21a",
+        "encounter_ref": "urn:uuid:ea52e2b7-89e5-c092-b5a5-915ea58398fe",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 165.7,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-03-25T14:29:58-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-724c-cc683842b242",
+        "patient_ref": "urn:uuid:ea52e2b7-89e5-c092-9141-af6cd495f21a",
+        "encounter_ref": "urn:uuid:ea52e2b7-89e5-c092-b5a5-915ea58398fe",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 4,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-03-25T14:29:58-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-7c1a-28acad475824",
+        "patient_ref": "urn:uuid:ea52e2b7-89e5-c092-9141-af6cd495f21a",
+        "encounter_ref": "urn:uuid:ea52e2b7-89e5-c092-b5a5-915ea58398fe",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 76.3,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-03-25T14:29:58-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-8631-8d4b03700198",
+        "patient_ref": "urn:uuid:ea52e2b7-89e5-c092-9141-af6cd495f21a",
+        "encounter_ref": "urn:uuid:ea52e2b7-89e5-c092-b5a5-915ea58398fe",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 27.79,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-03-25T14:29:58-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-39a5-897f2dea9843",
+        "patient_ref": "urn:uuid:ea52e2b7-89e5-c092-9141-af6cd495f21a",
+        "encounter_ref": "urn:uuid:ea52e2b7-89e5-c092-b5a5-915ea58398fe",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 71,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-03-25T14:29:58-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-f4e6-c57d5802b5a2",
+        "patient_ref": "urn:uuid:ea52e2b7-89e5-c092-9141-af6cd495f21a",
+        "encounter_ref": "urn:uuid:ea52e2b7-89e5-c092-b5a5-915ea58398fe",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 15,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-03-25T14:29:58-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-ed74-07bca2bd94c9",
+        "patient_ref": "urn:uuid:ea52e2b7-89e5-c092-9141-af6cd495f21a",
+        "encounter_ref": "urn:uuid:ea52e2b7-89e5-c092-b5a5-915ea58398fe",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 14,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-03-25T15:53:54-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-34f6-8f378acc8747",
+        "patient_ref": "urn:uuid:ea52e2b7-89e5-c092-9141-af6cd495f21a",
+        "encounter_ref": "urn:uuid:ea52e2b7-89e5-c092-b5a5-915ea58398fe",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-03-25T16:34:29-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-0141-bade69bb96e1",
+        "patient_ref": "urn:uuid:ea52e2b7-89e5-c092-9141-af6cd495f21a",
+        "encounter_ref": "urn:uuid:ea52e2b7-89e5-c092-b5a5-915ea58398fe",
+        "loinc_code": "82667-7",
+        "display": "Total score [DAST-10]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-03-25T17:14:32-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "ea52e2b7-89e5-c092-a6a3-b4b0ccfbb5c8",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "1988-04-19"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-b7b1-497030f14871",
+        "snomed_code": "423315002",
+        "display": "Limited social contact (finding)",
+        "onset": "1992-04-28"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-337d-a3e0d365334b",
+        "snomed_code": "161744009",
+        "display": "Past pregnancy history of miscarriage (situation)",
+        "onset": "1998-07-03"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-cb32-45ebe31f075f",
+        "snomed_code": "706893006",
+        "display": "Victim of intimate partner abuse (finding)",
+        "onset": "2012-03-06"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-101d-74454e66d247",
+        "snomed_code": "82423001",
+        "display": "Chronic pain (finding)",
+        "onset": "2014-02-06"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-9065-2305cbda182c",
+        "snomed_code": "278860009",
+        "display": "Chronic low back pain (finding)",
+        "onset": "2014-02-06"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-e115-64f1981542f2",
+        "snomed_code": "40055000",
+        "display": "Chronic sinusitis (disorder)",
+        "onset": "2015-09-07"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-328a-9d6f2511e888",
+        "snomed_code": "266948004",
+        "display": "Has a criminal record (finding)",
+        "onset": "2018-03-20"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-03bd-f368cfe38d50",
+        "snomed_code": "37320007",
+        "display": "Loss of teeth (disorder)",
+        "onset": "2021-03-23"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-57b0-b89e7610dedd",
+        "snomed_code": "73595000",
+        "display": "Stress (finding)",
+        "onset": "2024-03-19"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-4ff2-9c70e7d12795",
+        "snomed_code": "314529007",
+        "display": "Medication review due (situation)",
+        "onset": "2025-03-25"
+      },
+      {
+        "resource_id": "ea52e2b7-89e5-c092-02c5-953c23bb24e7",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2025-03-25"
+      }
+    ],
+    "medications": []
+  },
+  "input": {
+    "observation_count": 9,
+    "condition_count": 12,
+    "medication_count": 0,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           165.70 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            4.00 {score}                           \nBody Weight                              29463-7           76.30 kg                                \nBody mass index (BMI) [Ratio]            39156-5           27.79 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            71.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6           14.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            2.00 {score}                           \nTotal score [DAST-10]                    82667-7            0.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was evaluated and discharged on March 25, 2025. During the encounter, the patient presented with several active diagnoses including received higher education, limited social contact, past pregnancy history of miscarriage, victim of intimate partner abuse, chronic pain, chronic low back pain, chronic sinusitis, has a criminal record, loss of teeth, stress, medication review due, and full-time employment. \n\nVital signs were assessed, revealing a heart rate of 71.00 /min, which is within the normal range of 60.0-100.0. The respiratory rate was recorded at 15.00 /min, also within the normal range of 12.0-20.0. \n\nThe patient's body height was measured at 165.70 cm and body weight at 76.30 kg, resulting in a body mass index (BMI) of 27.79 kg/m2, which is classified as elevated, as the reference range is 18.5-24.9. Pain severity was reported with a score of 4.00 on a 0-10 verbal numeric rating scale. The Generalized Anxiety Disorder 7-item (GAD-7) total score was 14.00, indicating moderate anxiety. The Patient Health Questionnaire 2-item (PHQ-2) total score was 2.00, suggesting the presence of depressive symptoms. The total score for the Drug Abuse Screening Test (DAST-10) was 0.00, indicating no drug abuse issues. \n\nNo current medications were documented for the patient at the time of discharge. The patient is advised to follow up for further evaluation and management of their chronic conditions and to address the psychosocial factors impacting their health. A medication review is due, and the patient is encouraged to seek support for their stress and chronic pain management.",
+    "word_count": 249,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 165.7,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 4.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 76.3,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 27.79,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 71.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 15.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 14.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [DAST-10]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Limited social contact"
+        },
+        {
+          "name": "Past pregnancy history of miscarriage"
+        },
+        {
+          "name": "Victim of intimate partner abuse"
+        },
+        {
+          "name": "Chronic pain"
+        },
+        {
+          "name": "Chronic low back pain"
+        },
+        {
+          "name": "Chronic sinusitis"
+        },
+        {
+          "name": "Has a criminal record"
+        },
+        {
+          "name": "Loss of teeth"
+        },
+        {
+          "name": "Stress"
+        },
+        {
+          "name": "Medication review due"
+        },
+        {
+          "name": "Full-time employment"
+        }
+      ],
+      "medications": []
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Received higher education (SNOMED: 224299000)\n- Limited social contact (SNOMED: 423315002)\n- Past pregnancy history of miscarriage (SNOMED: 161744009)\n- Victim of intimate partner abuse (SNOMED: 706893006)\n- Chronic pain (SNOMED: 82423001)\n- Chronic low back pain (SNOMED: 278860009)\n- Chronic sinusitis (SNOMED: 40055000)\n- Has a criminal record (SNOMED: 266948004)\n- Loss of teeth (SNOMED: 37320007)\n- Stress (SNOMED: 73595000)\n- Medication review due (SNOMED: 314529007)\n- Full-time employment (SNOMED: 160903007)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-03-25):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           165.70 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            4.00 {score}                           \nBody Weight                              29463-7           76.30 kg                                \nBody mass index (BMI) [Ratio]            39156-5           27.79 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            71.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6           14.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            2.00 {score}                           \nTotal score [DAST-10]                    82667-7            0.00 {score}                           \n\nCURRENT MEDICATIONS:\nNone documented\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

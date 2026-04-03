@@ -1,0 +1,212 @@
+{
+  "test_case_id": "Marcelino726_Crona25_e239a7ad",
+  "patient_id": "Marcelino726_Crona259_e239a7ad-afe9-8a23-21f1-87934e4a54fb",
+  "anchor_encounter_ref": "urn:uuid:e239a7ad-afe9-8a23-de8d-e46896e9b820",
+  "anchor_date": "2025-12-21",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:43:37.426433",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "e239a7ad-afe9-8a23-beb0-4bbfcd9c2d30",
+        "patient_ref": "urn:uuid:e239a7ad-afe9-8a23-21f1-87934e4a54fb",
+        "encounter_ref": "urn:uuid:e239a7ad-afe9-8a23-de8d-e46896e9b820",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 55.3,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-21T07:10:57-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "e239a7ad-afe9-8a23-32aa-223e6e8fe74c",
+        "patient_ref": "urn:uuid:e239a7ad-afe9-8a23-21f1-87934e4a54fb",
+        "encounter_ref": "urn:uuid:e239a7ad-afe9-8a23-de8d-e46896e9b820",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 4,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-21T07:10:57-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "e239a7ad-afe9-8a23-7e03-28937ff2438f",
+        "patient_ref": "urn:uuid:e239a7ad-afe9-8a23-21f1-87934e4a54fb",
+        "encounter_ref": "urn:uuid:e239a7ad-afe9-8a23-de8d-e46896e9b820",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 4.4,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-21T07:10:57-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "e239a7ad-afe9-8a23-5825-f037c7f0a3a8",
+        "patient_ref": "urn:uuid:e239a7ad-afe9-8a23-21f1-87934e4a54fb",
+        "encounter_ref": "urn:uuid:e239a7ad-afe9-8a23-de8d-e46896e9b820",
+        "loinc_code": "77606-2",
+        "display": "Weight-for-length Per age and sex",
+        "value": 21.966,
+        "unit": "%",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-21T07:10:57-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "e239a7ad-afe9-8a23-7231-be012a15cc79",
+        "patient_ref": "urn:uuid:e239a7ad-afe9-8a23-21f1-87934e4a54fb",
+        "encounter_ref": "urn:uuid:e239a7ad-afe9-8a23-de8d-e46896e9b820",
+        "loinc_code": "8289-1",
+        "display": "Head Occipital-frontal circumference Percentile",
+        "value": 32.87,
+        "unit": "%",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-21T07:10:57-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "e239a7ad-afe9-8a23-85ba-f89f23d3893b",
+        "patient_ref": "urn:uuid:e239a7ad-afe9-8a23-21f1-87934e4a54fb",
+        "encounter_ref": "urn:uuid:e239a7ad-afe9-8a23-de8d-e46896e9b820",
+        "loinc_code": "9843-4",
+        "display": "Head Occipital-frontal circumference",
+        "value": 38.48,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-21T07:10:57-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "e239a7ad-afe9-8a23-93ed-8d22f726b892",
+        "patient_ref": "urn:uuid:e239a7ad-afe9-8a23-21f1-87934e4a54fb",
+        "encounter_ref": "urn:uuid:e239a7ad-afe9-8a23-de8d-e46896e9b820",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 99,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-12-21T07:10:57-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "e239a7ad-afe9-8a23-4489-6911a9ef3a68",
+        "patient_ref": "urn:uuid:e239a7ad-afe9-8a23-21f1-87934e4a54fb",
+        "encounter_ref": "urn:uuid:e239a7ad-afe9-8a23-de8d-e46896e9b820",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 15,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-12-21T07:10:57-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      }
+    ],
+    "conditions": [],
+    "medications": []
+  },
+  "input": {
+    "observation_count": 8,
+    "condition_count": 0,
+    "medication_count": 0,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2            55.30 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            4.00 {score}                           \nBody Weight                              29463-7            4.40 kg                                \nWeight-for-length Per age and sex        77606-2           21.97 %                                 \nHead Occipital-frontal circumference Percentile 8289-1            32.87 %                                 \nHead Occipital-frontal circumference     9843-4            38.48 cm                                \nHeart rate                               8867-4            99.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N"
+  },
+  "output": {
+    "narrative": "The patient was evaluated on December 21, 2025, with no active diagnoses documented. The following laboratory and vital sign results were obtained during the encounter. The patient's body height was measured at 55.30 cm, and the body weight was recorded at 4.40 kg. The weight-for-length percentile for age and sex was determined to be 21.97%, indicating a low weight-for-length status. The head occipital-frontal circumference was measured at 38.48 cm, with a corresponding percentile of 32.87%, which is within normal limits. The patient's heart rate was recorded at 99.00 beats per minute, which is within the normal reference range of 60.0-100.0 beats per minute. The respiratory rate was noted to be 15.00 breaths per minute, also within the normal range of 12.0-20.0 breaths per minute. Pain severity was reported by the patient as 4.00 on a 0-10 verbal numeric rating scale. No current medications were documented at the time of discharge. The patient is advised to follow up as needed and to seek medical attention if any concerning symptoms arise.",
+    "word_count": 169,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 55.3,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 4.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 4.4,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Weight-for-length Per age and sex",
+          "value": 21.97,
+          "unit": "%",
+          "interpretation": "low"
+        },
+        {
+          "test_name": "Head Occipital-frontal circumference Percentile",
+          "value": 32.87,
+          "unit": "%",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Head Occipital-frontal circumference",
+          "value": 38.48,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 99.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 15.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [],
+      "medications": []
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\nNone documented\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-12-21):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2            55.30 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            4.00 {score}                           \nBody Weight                              29463-7            4.40 kg                                \nWeight-for-length Per age and sex        77606-2           21.97 %                                 \nHead Occipital-frontal circumference Percentile 8289-1            32.87 %                                 \nHead Occipital-frontal circumference     9843-4            38.48 cm                                \nHeart rate                               8867-4            99.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N\n\nCURRENT MEDICATIONS:\nNone documented\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

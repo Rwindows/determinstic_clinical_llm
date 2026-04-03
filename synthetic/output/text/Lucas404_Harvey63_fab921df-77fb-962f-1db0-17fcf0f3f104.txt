@@ -1,0 +1,444 @@
+Lucas404 Harvey63
+=================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              M
+Age:                 26
+Birth Date:          1999-12-22
+Marital Status:      S
+--------------------------------------------------------------------------------
+ALLERGIES:
+  2000-12-18 -            : Peanut (substance)
+  2000-12-18 -            : Aspirin
+  2000-12-18 -            : Animal dander (substance)
+  2000-12-18 -            : Allergic disposition (finding)
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-02-16[STOPPED] : Acetaminophen 325 MG Oral Tablet for Acute bronchitis (disorder)
+  2021-12-29[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2021-12-22[STOPPED] : Penicillin V Potassium 500 MG Oral Tablet for Streptococcal sore throat (disorder)
+  2000-12-18[CURRENT] : NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector
+  2000-12-18[CURRENT] : Fexofenadine hydrochloride 30 MG Oral Tablet
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-03-05 -            : Medication review due (situation)
+  2025-02-26 -            : Full-time employment (finding)
+  2025-02-26 - 2025-02-26 : Medication review due (situation)
+  2025-02-16 - 2025-03-06 : Acute bronchitis (disorder)
+  2022-02-23 - 2025-02-26 : Part-time employment (finding)
+  2021-12-22 - 2022-01-04 : Streptococcal sore throat (disorder)
+  2021-12-15 - 2021-12-29 : Gingivitis (disorder)
+  2021-12-15 - 2022-02-23 : Medication review due (situation)
+  2019-02-20 -            : Has a criminal record (finding)
+  2019-02-20 - 2022-02-23 : Full-time employment (finding)
+  2018-02-14 - 2018-02-28 : Gingivitis (disorder)
+  2018-02-14 - 2021-12-15 : Unhealthy alcohol drinking behavior (finding)
+  2018-02-14 - 2025-02-26 : Stress (finding)
+  2018-02-14 - 2019-02-20 : Social isolation (finding)
+  2018-02-14 - 2019-02-20 : Unemployed (finding)
+  2018-02-14 -            : Educated to high school level (finding)
+  2018-02-14 -            : Housing unsatisfactory (finding)
+  2018-02-14 - 2019-02-20 : Medication review due (situation)
+  2017-02-22 - 2017-02-22 : Gingival disease (disorder)
+  2017-02-08 - 2017-02-22 : Gingivitis (disorder)
+  2015-03-25 - 2017-02-08 : Medication review due (situation)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2025-02-16[CURRENT] : Respiratory therapy (procedure)
+                         Activity: Recommendation to avoid exercise (procedure)
+                         Activity: Deep breathing and coughing exercises (regime/therapy)
+  2012-12-26[STOPPED] : Allergic disorder monitoring (regime/therapy)
+                         Activity: Allergen immunotherapy (regime/therapy)
+  2000-12-06[CURRENT] : Self-care interventions (procedure)
+                         Activity: Food allergy diet (finding)
+                         Activity: Allergy education (procedure)
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-02-26 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2022-02-23 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    0.0 {score}
+  2022-02-23 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2022-02-23 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2021-12-15 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2021-12-15 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2021-12-15 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2021-12-15 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 4.1 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.7 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        15.9 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 48.1 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 92.9 fL
+           - MCH [Entitic mass] by Automated count    31.8 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.9 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 43.0 fL
+           - Platelets [#/volume] in Blood by Automated count 191.8 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 354.1 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.5 fL
+  2019-02-20 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2018-02-14 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    9.0 {score}
+  2018-02-14 : PHQ-9 quick depression assessment panel [Reported.PHQ]
+           - Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 12.0 {score}
+  2018-02-14 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 6.0 {score}
+  2018-02-14 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2017-02-08 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-02-26 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2025-02-26 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 20538 /a
+           - Primary insurance                        Medicaid 
+           - Employment status - current              Full-time work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  541 Dicki Club 
+           - Are you worried about losing your housing [PRAPARE] Yes 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2025-02-26 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-02-26 : Respiratory rate                         13.0 /min
+  2025-02-26 : Heart rate                               92.0 /min
+  2025-02-26 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 80.0 mm[Hg]
+           - Systolic Blood Pressure                  145.0 mm[Hg]
+  2025-02-26 : Body mass index (BMI) [Ratio]            24.7 kg/m2
+  2025-02-26 : Body Weight                              86.5 kg
+  2025-02-26 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2025-02-26 : Body Height                              187.3 cm
+  2022-02-23 : Total score [DAST-10]                    0.0 {score}
+  2022-02-23 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2022-02-23 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2022-02-23 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 20538 /a
+           - Primary insurance                        Medicaid 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  541 Dicki Club 
+           - Are you worried about losing your housing [PRAPARE] Yes 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2022-02-23 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-02-23 : Respiratory rate                         12.0 /min
+  2022-02-23 : Heart rate                               72.0 /min
+  2022-02-23 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 79.0 mm[Hg]
+           - Systolic Blood Pressure                  146.0 mm[Hg]
+  2022-02-23 : Body mass index (BMI) [Ratio]            23.5 kg/m2
+  2022-02-23 : Body Weight                              82.4 kg
+  2022-02-23 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2022-02-23 : Body Height                              187.3 cm
+  2021-12-22 : Body temperature                         37.5 Cel
+  2021-12-15 : Total score [AUDIT-C]                    1.0 {score}
+  2021-12-15 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2021-12-15 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2021-12-15 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Quite a bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Utilities 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 20538 /a
+           - Primary insurance                        Medicaid 
+           - Employment status - current              Full-time work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  541 Dicki Club 
+           - Are you worried about losing your housing [PRAPARE] Yes 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2021-12-15 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2021-12-15 : Platelet [Entitic mean volume] in Blood by Automated count 10.5 fL
+  2021-12-15 : Platelet distribution width [Entitic volume] in Blood by Automated count 354.1 fL
+  2021-12-15 : Platelets [#/volume] in Blood by Automated count 191.8 10*3/uL
+  2021-12-15 : Erythrocyte [DistWidth] in Blood by Automated count 43.0 fL
+  2021-12-15 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.9 g/dL
+  2021-12-15 : MCH [Entitic mass] by Automated count    31.8 pg
+  2021-12-15 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 92.9 fL
+  2021-12-15 : Hematocrit [Volume Fraction] of Blood by Automated count 48.1 %
+  2021-12-15 : Hemoglobin [Mass/volume] in Blood        15.9 g/dL
+  2021-12-15 : Erythrocytes [#/volume] in Blood by Automated count 4.7 10*6/uL
+  2021-12-15 : Leukocytes [#/volume] in Blood by Automated count 4.1 10*3/uL
+  2021-12-15 : Respiratory rate                         13.0 /min
+  2021-12-15 : Heart rate                               78.0 /min
+  2021-12-15 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 78.0 mm[Hg]
+           - Systolic Blood Pressure                  133.0 mm[Hg]
+  2021-12-15 : Body mass index (BMI) [Ratio]            23.0 kg/m2
+  2021-12-15 : Body Weight                              80.7 kg
+  2021-12-15 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2021-12-15 : Body Height                              187.3 cm
+  2019-02-20 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2019-02-20 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Utilities 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 20538 /a
+           - Primary insurance                        Medicaid 
+           - Employment status - current              Full-time work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  541 Dicki Club 
+           - Are you worried about losing your housing [PRAPARE] Yes 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2019-02-20 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-02-20 : Respiratory rate                         15.0 /min
+  2019-02-20 : Heart rate                               83.0 /min
+  2019-02-20 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 81.0 mm[Hg]
+           - Systolic Blood Pressure                  137.0 mm[Hg]
+  2019-02-20 : Body mass index (BMI) [Percentile] Per age and sex 39.1 %
+  2019-02-20 : Body mass index (BMI) [Ratio]            21.8 kg/m2
+  2019-02-20 : Body Weight                              76.2 kg
+  2019-02-20 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2019-02-20 : Body Height                              187.1 cm
+  2018-02-14 : Total score [AUDIT-C]                    9.0 {score}
+  2018-02-14 : Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 12.0 {score}
+  2018-02-14 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 6.0 {score}
+  2018-02-14 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2018-02-14 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Quite a bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 20538 /a
+           - Primary insurance                        Medicaid 
+           - Employment status - current              Unemployed 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  541 Dicki Club 
+           - Are you worried about losing your housing [PRAPARE] Yes 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2018-02-14 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-02-14 : Respiratory rate                         13.0 /min
+  2018-02-14 : Heart rate                               98.0 /min
+  2018-02-14 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 74.0 mm[Hg]
+           - Systolic Blood Pressure                  135.0 mm[Hg]
+  2018-02-14 : Body mass index (BMI) [Percentile] Per age and sex 37.6 %
+  2018-02-14 : Body mass index (BMI) [Ratio]            21.1 kg/m2
+  2018-02-14 : Body Weight                              73.5 kg
+  2018-02-14 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2018-02-14 : Body Height                              186.7 cm
+  2017-02-08 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2017-02-08 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-02-08 : Respiratory rate                         13.0 /min
+  2017-02-08 : Heart rate                               93.0 /min
+  2017-02-08 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 76.0 mm[Hg]
+           - Systolic Blood Pressure                  143.0 mm[Hg]
+  2017-02-08 : Body mass index (BMI) [Percentile] Per age and sex 38.6 %
+  2017-02-08 : Body mass index (BMI) [Ratio]            20.5 kg/m2
+  2017-02-08 : Body Weight                              70.9 kg
+  2017-02-08 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2017-02-08 : Body Height                              185.9 cm
+  2017-01-27 : Latex IgE Ab [Units/volume] in Serum     0.1 kU/L
+  2017-01-27 : Honey bee IgE Ab [Units/volume] in Serum 0.3 kU/L
+  2017-01-27 : Cladosporium herbarum IgE Ab [Units/volume] in Serum 0.3 kU/L
+  2017-01-27 : American house dust mite IgE Ab [Units/volume] in Serum 0.3 kU/L
+  2017-01-27 : Cat dander IgE Ab [Units/volume] in Serum 0.1 kU/L
+  2017-01-27 : Common Ragweed IgE Ab [Units/volume] in Serum 0.3 kU/L
+  2017-01-27 : White oak IgE Ab [Units/volume] in Serum 0.2 kU/L
+  2017-01-27 : Cow milk IgE Ab [Units/volume] in Serum  0.1 kU/L
+  2017-01-27 : Soybean IgE Ab [Units/volume] in Serum   0.2 kU/L
+  2017-01-27 : Egg white IgE Ab [Units/volume] in Serum 0.1 kU/L
+  2017-01-27 : Wheat IgE Ab [Units/volume] in Serum     0.3 kU/L
+  2017-01-27 : Shrimp IgE Ab [Units/volume] in Serum    0.3 kU/L
+  2017-01-27 : Codfish IgE Ab [Units/volume] in Serum   0.2 kU/L
+  2017-01-27 : Walnut IgE Ab [Units/volume] in Serum    0.3 kU/L
+  2017-01-27 : Peanut IgE Ab [Units/volume] in Serum    0.2 kU/L
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-02-26 : Assessment of anxiety (procedure)
+  2025-02-26 : Assessment of health and social care needs (procedure)
+  2025-02-26 : Medication reconciliation (procedure)
+  2025-02-16 : Measurement of respiratory function (procedure) for Acute bronchitis (disorder)
+  2022-02-23 : Screening for drug abuse (procedure)
+  2022-02-23 : Assessment of substance use (procedure)
+  2022-02-23 : Depression screening (procedure)
+  2022-02-23 : Depression screening (procedure)
+  2022-02-23 : Assessment of anxiety (procedure)
+  2022-02-23 : Assessment of health and social care needs (procedure)
+  2022-02-23 : Medication reconciliation (procedure)
+  2021-12-29 : Oral health education (procedure) for Gingivitis (disorder)
+  2021-12-29 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2021-12-29 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2021-12-29 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2021-12-29 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2021-12-29 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2021-12-29 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2021-12-22 : Throat culture (procedure) for Streptococcal sore throat (disorder)
+  2021-12-15 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2021-12-15 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2021-12-15 : Assessment of substance use (procedure)
+  2021-12-15 : Depression screening (procedure)
+  2021-12-15 : Depression screening (procedure)
+  2021-12-15 : Assessment of anxiety (procedure)
+  2021-12-15 : Assessment of health and social care needs (procedure)
+  2019-02-20 : Depression screening (procedure)
+  2019-02-20 : Depression screening (procedure)
+  2019-02-20 : Assessment of health and social care needs (procedure)
+  2019-02-20 : Medication reconciliation (procedure)
+  2018-02-28 : Oral health education (procedure) for Gingivitis (disorder)
+  2018-02-28 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2018-02-28 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-02-28 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-02-28 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2018-02-28 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2018-02-14 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2018-02-14 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2018-02-14 : Assessment of substance use (procedure)
+  2018-02-14 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2018-02-14 : Depression screening (procedure)
+  2018-02-14 : Depression screening (procedure)
+  2018-02-14 : Assessment of anxiety (procedure)
+  2018-02-14 : Assessment of health and social care needs (procedure)
+  2017-02-22 : Oral health education (procedure) for Gingivitis (disorder)
+  2017-02-22 : Postoperative care for dental procedure (regime/therapy)
+  2017-02-22 : Gingivectomy or gingivoplasty, per tooth (procedure) for Gingival disease (disorder)
+  2017-02-22 : Dental application of desensitizing medicament (procedure) for Gingival disease (disorder)
+  2017-02-22 : Dental surgical procedure (procedure) for Gingival disease (disorder)
+  2017-02-22 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2017-02-22 : Dental plain X-ray bitewing (procedure)
+  2017-02-22 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2017-02-22 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2017-02-22 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2017-02-22 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2017-02-08 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2017-02-08 : Anticipatory guidance (procedure)
+  2017-02-08 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2017-02-08 : Assessment of substance use (procedure)
+  2017-02-08 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2017-02-08 : Depression screening (procedure)
+  2017-02-08 : Medication reconciliation (procedure)
+  2017-01-27 : Allergy screening test (procedure)
+  2017-01-04 : Subcutaneous immunotherapy (procedure)
+  2016-12-10 : Subcutaneous immunotherapy (procedure)
+  2016-11-15 : Subcutaneous immunotherapy (procedure)
+  2016-10-21 : Subcutaneous immunotherapy (procedure)
+  2016-09-30 : Subcutaneous immunotherapy (procedure)
+  2016-09-05 : Subcutaneous immunotherapy (procedure)
+  2016-08-14 : Subcutaneous immunotherapy (procedure)
+  2016-07-23 : Subcutaneous immunotherapy (procedure)
+  2016-07-01 : Subcutaneous immunotherapy (procedure)
+  2016-06-06 : Subcutaneous immunotherapy (procedure)
+  2016-05-14 : Subcutaneous immunotherapy (procedure)
+  2016-04-23 : Subcutaneous immunotherapy (procedure)
+  2016-04-02 : Subcutaneous immunotherapy (procedure)
+  2016-03-08 : Subcutaneous immunotherapy (procedure)
+  2016-02-10 : Subcutaneous immunotherapy (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-03-05 : Influenza, split virus, trivalent, PF
+  2025-02-26 : Influenza, split virus, trivalent, PF
+  2022-02-23 : Hep B, adult
+  2022-02-23 : Influenza, split virus, trivalent, PF
+  2021-12-15 : meningococcal MCV4P
+  2021-12-15 : Hep B, adult
+  2021-12-15 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2021-12-15 : Influenza, split virus, trivalent, PF
+  2021-05-12 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2021-04-14 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2019-02-20 : Influenza, split virus, trivalent, PF
+  2018-02-14 : Influenza, split virus, trivalent, PF
+  2017-02-08 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-03-05 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER
+2025-02-26 (Dr. Corazon138 Bogan287) : Encounter at CONNECTICUT RIVER INTERNISTS. LLP
+2025-02-16 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Acute bronchitis (disorder)
+2022-02-23 (Dr. Corazon138 Bogan287) : Encounter at CONNECTICUT RIVER INTERNISTS. LLP
+2021-12-29 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Gingivitis (disorder)
+2021-12-22 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Streptococcal sore throat (disorder)
+2021-12-15 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER
+2021-05-12 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER
+2021-04-14 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER
+2019-02-20 (Dr. Corazon138 Bogan287) : Encounter at CONNECTICUT RIVER INTERNISTS. LLP
+2018-02-28 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Gingivitis (disorder)
+2018-02-14 (Dr. Corazon138 Bogan287) : Encounter at CONNECTICUT RIVER INTERNISTS. LLP
+2017-02-22 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Gingivitis (disorder)
+2017-02-08 (Dr. Corazon138 Bogan287) : Encounter at CONNECTICUT RIVER INTERNISTS. LLP
+2017-01-27 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-01-04 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-12-10 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-11-15 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-10-21 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-09-30 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-09-05 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-08-14 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-07-23 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-07-01 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-06-06 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-05-14 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-04-23 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-04-02 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-03-08 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-02-10 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2015-03-25 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER
+2012-12-26 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2000-12-18 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2000-12-06 (Dr. Erick204 Mayer370) : Encounter at BAYSTATE FRANKLIN MEDICAL CENTER : Encounter for Peanut (substance)
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2017-02-22 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+--------------------------------------------------------------------------------

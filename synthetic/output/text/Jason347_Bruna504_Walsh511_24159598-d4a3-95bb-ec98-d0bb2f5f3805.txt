@@ -1,0 +1,620 @@
+Jason347 Bruna504 Walsh511
+==========================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              F
+Age:                 31
+Birth Date:          1994-07-17
+Marital Status:      M
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2026-01-12[CURRENT] : {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Jolivette 28 Day]
+  2025-09-28[CURRENT] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2025-09-28[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2025-01-17[STOPPED] : {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day]
+  2022-10-09[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2019-10-29[STOPPED] : Acetaminophen 325 MG Oral Tablet
+  2018-08-05[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2018-07-12[STOPPED] : Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution for Acute bronchitis (disorder)
+  2015-06-10[STOPPED] : {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day]
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-09-28 -            : Stress (finding)
+  2025-09-28 -            : Full-time employment (finding)
+  2025-09-28 -            : Essential hypertension (disorder)
+  2024-04-14 - 2024-11-17 : Normal pregnancy (finding)
+  2024-01-07 - 2024-01-26 : Viral sinusitis (disorder)
+  2022-10-09 - 2022-10-09 : Fractured dental filling (finding)
+  2022-09-25 - 2022-10-09 : Gingivitis (disorder)
+  2022-09-25 - 2025-09-28 : Victim of intimate partner abuse (finding)
+  2022-09-25 - 2025-09-28 : Part-time employment (finding)
+  2021-11-28 - 2021-12-14 : Normal pregnancy (finding)
+  2020-05-17 - 2020-12-20 : Normal pregnancy (finding)
+  2019-10-29 - 2022-09-25 : Otitis media (disorder)
+  2019-09-22 - 2022-09-25 : Social isolation (finding)
+  2019-06-09 - 2019-06-23 : Eclampsia in pregnancy (disorder)
+  2018-11-25 - 2019-06-23 : Normal pregnancy (finding)
+  2018-08-05 - 2018-08-05 : Primary dental caries (disorder)
+  2018-07-22 - 2018-08-05 : Gingivitis (disorder)
+  2018-07-22 - 2022-09-25 : Full-time employment (finding)
+  2018-07-12 - 2018-07-22 : Acute bronchitis (disorder)
+  2017-03-26 - 2017-04-27 : Normal pregnancy (finding)
+  2016-09-18 - 2022-09-25 : Stress (finding)
+  2016-09-18 - 2018-07-22 : Social isolation (finding)
+  2016-09-18 - 2018-07-22 : Part-time employment (finding)
+  2016-09-18 - 2025-09-28 : Medication review due (situation)
+  2013-09-15 - 2019-09-22 : Victim of intimate partner abuse (finding)
+  2012-09-09 - 2016-09-18 : Full-time employment (finding)
+  2012-09-09 -            : Only received primary school education (finding)
+  2010-08-29 -            : Risk activity involvement (finding)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2025-09-28[CURRENT] : Lifestyle education regarding hypertension (procedure)
+                         Reason: Essential hypertension (disorder)
+                         Activity: Prescribed activity/exercise education (procedure)
+                         Activity: Counseling about alcohol consumption (procedure)
+                         Activity: Dietary Approaches to Stop Hypertension diet (regime/therapy)
+                         Activity: Smoking cessation education (procedure)
+  2024-04-14[STOPPED] : Routine antenatal care (regime/therapy)
+                         Activity: Antenatal education (procedure)
+                         Activity: Antenatal risk assessment (procedure)
+                         Activity: Antenatal blood tests (procedure)
+  2020-05-17[STOPPED] : Routine antenatal care (regime/therapy)
+                         Activity: Antenatal education (procedure)
+                         Activity: Antenatal risk assessment (procedure)
+                         Activity: Antenatal blood tests (procedure)
+  2018-11-25[STOPPED] : Routine antenatal care (regime/therapy)
+                         Activity: Antenatal education (procedure)
+                         Activity: Antenatal risk assessment (procedure)
+                         Activity: Antenatal blood tests (procedure)
+  2018-07-12[STOPPED] : Respiratory therapy (procedure)
+                         Activity: Recommendation to avoid exercise (procedure)
+                         Activity: Deep breathing and coughing exercises (regime/therapy)
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-09-28 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    0.0 {score}
+  2025-09-28 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2025-09-28 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 0.0 {score}
+  2025-09-28 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 180.4 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 132.0 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 94.5 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 59.4 mg/dL
+  2022-09-25 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2022-09-25 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2022-09-25 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 4.7 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.4 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        16.3 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 48.7 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 86.3 fL
+           - MCH [Entitic mass] by Automated count    27.2 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.1 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 40.0 fL
+           - Platelets [#/volume] in Blood by Automated count 223.7 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 512.0 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 12.2 fL
+  2019-09-22 : PHQ-9 quick depression assessment panel [Reported.PHQ]
+           - Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 26.0 {score}
+  2019-09-22 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 4.0 {score}
+  2019-09-22 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2018-07-22 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    2.0 {score}
+  2018-07-22 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2016-09-18 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2016-09-18 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 5.2 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.1 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        17.4 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 45.2 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 83.0 fL
+           - MCH [Entitic mass] by Automated count    32.3 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.6 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 40.1 fL
+           - Platelets [#/volume] in Blood by Automated count 241.3 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 373.6 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 11.2 fL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-12-27 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 101.0 mm[Hg]
+           - Systolic Blood Pressure                  132.0 mm[Hg]
+  2025-10-28 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 100.0 mm[Hg]
+           - Systolic Blood Pressure                  139.0 mm[Hg]
+  2025-09-28 : Total score [AUDIT-C]                    0.0 {score}
+  2025-09-28 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2025-09-28 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 0.0 {score}
+  2025-09-28 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 135184 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  991 Collins Grove 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2025-09-28 : Tobacco smoking status                   Ex-smoker (finding) 
+  2025-09-28 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 59.4 mg/dL
+  2025-09-28 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 94.5 mg/dL
+  2025-09-28 : Triglyceride [Mass/volume] in Serum or Plasma 132.0 mg/dL
+  2025-09-28 : Cholesterol [Mass/volume] in Serum or Plasma 180.4 mg/dL
+  2025-09-28 : Respiratory rate                         15.0 /min
+  2025-09-28 : Heart rate                               95.0 /min
+  2025-09-28 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 112.0 mm[Hg]
+           - Systolic Blood Pressure                  141.0 mm[Hg]
+  2025-09-28 : Body mass index (BMI) [Ratio]            29.5 kg/m2
+  2025-09-28 : Body Weight                              86.7 kg
+  2025-09-28 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2025-09-28 : Body Height                              171.6 cm
+  2024-02-18 : Pregnancy status                         Pregnant 
+  2022-09-25 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2022-09-25 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2022-09-25 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner Yes 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 135184 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  991 Collins Grove 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2022-09-25 : Tobacco smoking status                   Ex-smoker (finding) 
+  2022-09-25 : Platelet [Entitic mean volume] in Blood by Automated count 12.2 fL
+  2022-09-25 : Platelet distribution width [Entitic volume] in Blood by Automated count 512.0 fL
+  2022-09-25 : Platelets [#/volume] in Blood by Automated count 223.7 10*3/uL
+  2022-09-25 : Erythrocyte [DistWidth] in Blood by Automated count 40.0 fL
+  2022-09-25 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.1 g/dL
+  2022-09-25 : MCH [Entitic mass] by Automated count    27.2 pg
+  2022-09-25 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 86.3 fL
+  2022-09-25 : Hematocrit [Volume Fraction] of Blood by Automated count 48.7 %
+  2022-09-25 : Hemoglobin [Mass/volume] in Blood        16.3 g/dL
+  2022-09-25 : Erythrocytes [#/volume] in Blood by Automated count 5.4 10*6/uL
+  2022-09-25 : Leukocytes [#/volume] in Blood by Automated count 4.7 10*3/uL
+  2022-09-25 : Respiratory rate                         13.0 /min
+  2022-09-25 : Heart rate                               92.0 /min
+  2022-09-25 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 86.0 mm[Hg]
+           - Systolic Blood Pressure                  130.0 mm[Hg]
+  2022-09-25 : Body mass index (BMI) [Ratio]            27.8 kg/m2
+  2022-09-25 : Body Weight                              81.7 kg
+  2022-09-25 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2022-09-25 : Body Height                              171.6 cm
+  2021-10-03 : Pregnancy status                         Pregnant 
+  2020-03-22 : Pregnancy status                         Pregnant 
+  2019-09-22 : Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 26.0 {score}
+  2019-09-22 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 4.0 {score}
+  2019-09-22 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2019-09-22 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 135184 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  991 Collins Grove 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2019-09-22 : Tobacco smoking status                   Ex-smoker (finding) 
+  2019-09-22 : Respiratory rate                         15.0 /min
+  2019-09-22 : Heart rate                               74.0 /min
+  2019-09-22 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 87.0 mm[Hg]
+           - Systolic Blood Pressure                  126.0 mm[Hg]
+  2019-09-22 : Body mass index (BMI) [Ratio]            26.1 kg/m2
+  2019-09-22 : Body Weight                              76.9 kg
+  2019-09-22 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2019-09-22 : Body Height                              171.6 cm
+  2018-09-30 : Pregnancy status                         Pregnant 
+  2018-07-22 : Total score [AUDIT-C]                    2.0 {score}
+  2018-07-22 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2018-07-22 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner Yes 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 135184 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  991 Collins Grove 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2018-07-22 : Tobacco smoking status                   Ex-smoker (finding) 
+  2018-07-22 : Respiratory rate                         16.0 /min
+  2018-07-22 : Heart rate                               80.0 /min
+  2018-07-22 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 85.0 mm[Hg]
+           - Systolic Blood Pressure                  136.0 mm[Hg]
+  2018-07-22 : Body mass index (BMI) [Ratio]            25.8 kg/m2
+  2018-07-22 : Body Weight                              75.8 kg
+  2018-07-22 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2018-07-22 : Body Height                              171.6 cm
+  2017-01-29 : Pregnancy status                         Pregnant 
+  2016-09-18 : Total score [HARK]                       0.0 {score}
+  2016-09-18 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 135184 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  991 Collins Grove 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2016-09-18 : Tobacco smoking status                   Ex-smoker (finding) 
+  2016-09-18 : Platelet [Entitic mean volume] in Blood by Automated count 11.2 fL
+  2016-09-18 : Platelet distribution width [Entitic volume] in Blood by Automated count 373.6 fL
+  2016-09-18 : Platelets [#/volume] in Blood by Automated count 241.3 10*3/uL
+  2016-09-18 : Erythrocyte [DistWidth] in Blood by Automated count 40.1 fL
+  2016-09-18 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.6 g/dL
+  2016-09-18 : MCH [Entitic mass] by Automated count    32.3 pg
+  2016-09-18 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 83.0 fL
+  2016-09-18 : Hematocrit [Volume Fraction] of Blood by Automated count 45.2 %
+  2016-09-18 : Hemoglobin [Mass/volume] in Blood        17.4 g/dL
+  2016-09-18 : Erythrocytes [#/volume] in Blood by Automated count 5.1 10*6/uL
+  2016-09-18 : Leukocytes [#/volume] in Blood by Automated count 5.2 10*3/uL
+  2016-09-18 : Respiratory rate                         15.0 /min
+  2016-09-18 : Heart rate                               68.0 /min
+  2016-09-18 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 89.0 mm[Hg]
+           - Systolic Blood Pressure                  123.0 mm[Hg]
+  2016-09-18 : Body mass index (BMI) [Ratio]            24.6 kg/m2
+  2016-09-18 : Body Weight                              72.4 kg
+  2016-09-18 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2016-09-18 : Body Height                              171.6 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-09-28 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2025-09-28 : Assessment of substance use (procedure)
+  2025-09-28 : Depression screening (procedure)
+  2025-09-28 : Depression screening (procedure)
+  2025-09-28 : Assessment of anxiety (procedure)
+  2025-09-28 : Assessment of health and social care needs (procedure)
+  2025-09-28 : Medication reconciliation (procedure)
+  2024-12-29 : Depression screening (procedure)
+  2024-12-29 : Physical examination procedure (procedure)
+  2024-11-17 : Cesarean section (procedure) for Normal pregnancy (finding)
+  2024-11-17 : Medical induction of labor (procedure) for Normal pregnancy (finding)
+  2024-11-10 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-11-10 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-10-27 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-10-27 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-10-27 : Streptococcus pneumoniae group B antigen assay (procedure) for Normal pregnancy (finding)
+  2024-09-29 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-09-29 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-09-01 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-09-01 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-09-01 : Urine screening for glucose (procedure) for Normal pregnancy (finding)
+  2024-09-01 : Administration of vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens (procedure) for Normal pregnancy (finding)
+  2024-09-01 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2024-08-04 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-08-04 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-07-07 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-07-07 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-06-09 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-06-09 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-06-09 : Alpha-fetoprotein test - antenatal (procedure) for Normal pregnancy (finding)
+  2024-06-09 : Fetal anatomy study (procedure) for Normal pregnancy (finding)
+  2024-05-12 : Detection of chromosomal aneuploidy in prenatal amniotic fluid specimen using fluorescence in situ hybridization screening technique (procedure) for Normal pregnancy (finding)
+  2024-05-12 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-05-12 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Urinalysis, protein, qualitative (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Skin test for tuberculosis, Tine test (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Measurement of Varicella-zoster virus antibody (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Rubella screening test (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Hepatitis C antibody, confirmatory test (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Urine screening test for diabetes (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Cytopathology procedure, preparation of smear, genital source (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Urine culture (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Syphilis infectious titer test (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Gonorrhea infection titer test (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Chlamydia antigen test (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Human immunodeficiency virus antigen test (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Hepatitis B surface antigen measurement (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Blood group typing (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2024-04-14 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2022-10-09 : Oral health education (procedure) for Gingivitis (disorder)
+  2022-10-09 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2022-10-09 : Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) for Fractured dental filling (finding)
+  2022-10-09 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2022-10-09 : Dental plain X-ray bitewing (procedure)
+  2022-10-09 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2022-10-09 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2022-10-09 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2022-10-09 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2022-09-25 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2022-09-25 : Depression screening (procedure)
+  2022-09-25 : Depression screening (procedure)
+  2022-09-25 : Assessment of anxiety (procedure)
+  2022-09-25 : Assessment of health and social care needs (procedure)
+  2021-12-14 : Depression screening (procedure) for Normal pregnancy (finding)
+  2021-12-14 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2021-12-14 : Pregnancy termination care (regime/therapy) for Normal pregnancy (finding)
+  2021-12-07 : Induced termination of pregnancy (procedure) for Normal pregnancy (finding)
+  2021-12-07 : Counseling for termination of pregnancy (procedure) for Normal pregnancy (finding)
+  2021-11-28 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2021-11-28 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2021-01-31 : Depression screening (procedure)
+  2021-01-31 : Physical examination procedure (procedure)
+  2020-12-20 : Human parturition, function (observable entity) for Normal pregnancy (finding)
+  2020-12-13 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2020-12-13 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2020-11-29 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2020-11-29 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2020-11-29 : Streptococcus pneumoniae group B antigen assay (procedure) for Normal pregnancy (finding)
+  2020-11-01 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2020-11-01 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2020-10-04 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2020-10-04 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2020-10-04 : Urine screening for glucose (procedure) for Normal pregnancy (finding)
+  2020-10-04 : Administration of vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens (procedure) for Normal pregnancy (finding)
+  2020-10-04 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2020-09-06 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2020-09-06 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2020-08-09 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2020-08-09 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2020-07-12 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2020-07-12 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2020-07-12 : Alpha-fetoprotein test - antenatal (procedure) for Normal pregnancy (finding)
+  2020-07-12 : Fetal anatomy study (procedure) for Normal pregnancy (finding)
+  2020-06-14 : Detection of chromosomal aneuploidy in prenatal amniotic fluid specimen using fluorescence in situ hybridization screening technique (procedure) for Normal pregnancy (finding)
+  2020-06-14 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2020-06-14 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Urinalysis, protein, qualitative (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Skin test for tuberculosis, Tine test (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Measurement of Varicella-zoster virus antibody (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Rubella screening test (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Hepatitis C antibody, confirmatory test (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Urine screening test for diabetes (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Cytopathology procedure, preparation of smear, genital source (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Urine culture (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Syphilis infectious titer test (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Gonorrhea infection titer test (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Chlamydia antigen test (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Human immunodeficiency virus antigen test (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Hepatitis B surface antigen measurement (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Blood group typing (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2020-05-17 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2019-10-06 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2019-10-06 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2019-10-06 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2019-10-06 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2019-10-06 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2019-10-06 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2019-09-22 : Patient referral for dental care (procedure)
+  2019-09-22 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2019-09-22 : Depression screening (procedure)
+  2019-09-22 : Depression screening (procedure)
+  2019-09-22 : Assessment of anxiety (procedure)
+  2019-09-22 : Assessment of health and social care needs (procedure)
+  2019-08-04 : Depression screening (procedure)
+  2019-08-04 : Physical examination procedure (procedure)
+  2019-06-23 : Human parturition, function (observable entity) for Normal pregnancy (finding)
+  2019-06-23 : Spontaneous breech delivery (procedure) for Normal pregnancy (finding)
+  2019-06-09 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2019-06-09 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2019-06-09 : Streptococcus pneumoniae group B antigen assay (procedure) for Normal pregnancy (finding)
+  2019-05-12 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2019-05-12 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2019-04-14 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2019-04-14 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2019-04-14 : Urine screening for glucose (procedure) for Normal pregnancy (finding)
+  2019-04-14 : Administration of vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens (procedure) for Normal pregnancy (finding)
+  2019-04-14 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2019-03-17 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2019-03-17 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2019-02-17 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2019-02-17 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2019-01-20 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2019-01-20 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2019-01-20 : Alpha-fetoprotein test - antenatal (procedure) for Normal pregnancy (finding)
+  2019-01-20 : Fetal anatomy study (procedure) for Normal pregnancy (finding)
+  2018-12-23 : Detection of chromosomal aneuploidy in prenatal amniotic fluid specimen using fluorescence in situ hybridization screening technique (procedure) for Normal pregnancy (finding)
+  2018-12-23 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2018-12-23 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Urinalysis, protein, qualitative (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Skin test for tuberculosis, Tine test (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Measurement of Varicella-zoster virus antibody (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Rubella screening test (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Hepatitis C antibody, confirmatory test (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Urine screening test for diabetes (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Cytopathology procedure, preparation of smear, genital source (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Urine culture (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Syphilis infectious titer test (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Gonorrhea infection titer test (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Chlamydia antigen test (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Human immunodeficiency virus antigen test (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Hepatitis B surface antigen measurement (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Blood group typing (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2018-11-25 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2018-08-05 : Oral health education (procedure) for Gingivitis (disorder)
+  2018-08-05 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2018-08-05 : Restoration of tooth with coverage of all cusps using dental filling material (procedure) for Primary dental caries (disorder)
+  2018-08-05 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2018-08-05 : Dental plain X-ray bitewing (procedure)
+  2018-08-05 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-08-05 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-08-05 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2018-08-05 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2018-07-22 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2018-07-22 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2018-07-22 : Assessment of substance use (procedure)
+  2018-07-22 : Depression screening (procedure)
+  2018-07-22 : Depression screening (procedure)
+  2018-07-22 : Assessment of health and social care needs (procedure)
+  2017-04-27 : Depression screening (procedure) for Normal pregnancy (finding)
+  2017-04-27 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2017-04-27 : Pregnancy termination care (regime/therapy) for Normal pregnancy (finding)
+  2017-04-15 : Induced termination of pregnancy (procedure) for Normal pregnancy (finding)
+  2017-04-15 : Counseling for termination of pregnancy (procedure) for Normal pregnancy (finding)
+  2017-03-26 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2017-03-26 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2016-09-18 : Screening for domestic abuse (procedure)
+  2016-09-18 : Assessment of health and social care needs (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-09-28 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2025-09-28 : Influenza, split virus, trivalent, PF
+  2022-09-25 : Influenza, split virus, trivalent, PF
+  2021-08-22 : COVID-19 vaccine, vector-nr, rS-Ad26, PF, 0.5 mL
+  2019-09-22 : Influenza, split virus, trivalent, PF
+  2018-07-22 : Hep B, adult
+  2018-07-22 : Influenza, split virus, trivalent, PF
+  2016-09-18 : meningococcal MCV4P
+  2016-09-18 : Hep B, adult
+  2016-09-18 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2016-09-18 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2026-01-12 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Contraception care (regime/therapy)
+2025-12-27 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Essential hypertension (disorder)
+2025-10-28 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Essential hypertension (disorder)
+2025-09-28 (Dr. Beverlee316 Haag279) : Encounter at GREATER LOWELL FAMILY PRACTICE PC
+2025-01-17 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Contraception care (regime/therapy)
+2024-12-29 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL
+2024-11-17 (Dr. Magdalena964 Aguayo104) : Encounter at HORIZON HOME CARE, LLC : Encounter for Normal pregnancy (finding)
+2024-11-10 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2024-10-27 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2024-09-29 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2024-09-01 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2024-08-04 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2024-07-07 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2024-06-09 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2024-05-12 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2024-04-14 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2024-01-07 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Viral sinusitis (disorder)
+2022-10-09 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Gingivitis (disorder)
+2022-09-25 (Dr. Beverlee316 Haag279) : Encounter at GREATER LOWELL FAMILY PRACTICE PC
+2021-12-14 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2021-12-07 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2021-11-28 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2021-08-22 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL
+2021-01-31 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL
+2020-12-20 (Dr. Magdalena964 Aguayo104) : Encounter at HORIZON HOME CARE, LLC : Encounter for Normal pregnancy (finding)
+2020-12-13 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2020-11-29 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2020-11-01 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2020-10-04 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2020-09-06 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2020-08-09 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2020-07-12 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2020-06-14 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2020-05-17 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2019-10-29 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Otitis media (disorder)
+2019-10-06 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Patient referral for dental care (procedure)
+2019-09-22 (Dr. Beverlee316 Haag279) : Encounter at GREATER LOWELL FAMILY PRACTICE PC
+2019-08-04 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL
+2019-06-23 (Dr. Magdalena964 Aguayo104) : Encounter at HORIZON HOME CARE, LLC : Encounter for Normal pregnancy (finding)
+2019-06-09 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2019-05-12 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2019-04-14 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2019-03-17 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2019-02-17 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2019-01-20 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2018-12-23 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2018-11-25 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2018-08-05 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Gingivitis (disorder)
+2018-07-22 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL
+2018-07-12 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Acute bronchitis (disorder)
+2017-04-27 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2017-04-15 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2017-03-26 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Normal pregnancy (finding)
+2016-09-18 (Dr. Beverlee316 Haag279) : Encounter at GREATER LOWELL FAMILY PRACTICE PC
+2015-06-10 (Dr. Carlton317 Koch169) : Encounter at TEWKSBURY HOSPITAL : Encounter for Contraception care (regime/therapy)
+2013-09-15 (Dr. Beverlee316 Haag279) : Encounter at GREATER LOWELL FAMILY PRACTICE PC
+2012-09-09 (Dr. Beverlee316 Haag279) : Encounter at GREATER LOWELL FAMILY PRACTICE PC
+2010-08-29 (Dr. Beverlee316 Haag279) : Encounter at GREATER LOWELL FAMILY PRACTICE PC
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2022-10-09 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2018-08-05 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+--------------------------------------------------------------------------------

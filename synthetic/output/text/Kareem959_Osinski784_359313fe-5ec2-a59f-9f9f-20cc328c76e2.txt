@@ -1,0 +1,368 @@
+Kareem959 Osinski784
+====================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              M
+Age:                 11
+Birth Date:          2014-04-25
+Marital Status:      S
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-12-17[STOPPED] : Acetaminophen 160 MG Chewable Tablet
+  2019-04-12[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2017-04-28[STOPPED] : Acetaminophen 160 MG Chewable Tablet
+  2017-04-28[STOPPED] : Amoxicillin 500 MG Oral Tablet
+  2016-06-13[STOPPED] : Ibuprofen 100 MG Oral Tablet
+  2016-06-13[STOPPED] : Amoxicillin 500 MG Oral Tablet
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-12-17 - 2026-01-11 : Laceration of thigh (disorder)
+  2025-12-17 - 2026-01-11 : Laceration - injury (disorder)
+  2025-05-09 -            : Medication review due (situation)
+  2024-05-03 - 2024-05-10 : Gingivitis (disorder)
+  2024-05-03 - 2024-05-03 : Medication review due (situation)
+  2023-04-28 - 2023-05-05 : Gingivitis (disorder)
+  2023-04-28 - 2023-04-28 : Medication review due (situation)
+  2022-04-22 - 2022-04-29 : Gingivitis (disorder)
+  2022-04-22 - 2022-04-22 : Medication review due (situation)
+  2021-01-09 - 2021-02-21 : Concussion with no loss of consciousness (disorder)
+  2021-01-09 - 2021-02-21 : Concussion injury of brain (disorder)
+  2019-11-28 - 2019-12-12 : Acute viral pharyngitis (disorder)
+  2018-03-30 - 2021-04-16 : Medication review due (situation)
+  2017-09-29 - 2017-09-29 : Medication review due (situation)
+  2017-04-28 - 2017-09-29 : Otitis media (disorder)
+  2017-04-07 - 2017-04-07 : Gingival disease (disorder)
+  2016-09-30 - 2017-03-31 : Medication review due (situation)
+  2016-06-13 - 2016-09-30 : Otitis media (disorder)
+  2015-10-02 - 2016-04-01 : Medication review due (situation)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2025-12-17[STOPPED] : Wound care (regime/therapy)
+                         Reason: Laceration of thigh (disorder)
+                         Activity: Dressing change management (procedure)
+                         Activity: Behavior to prevent infection (observable entity)
+  2021-01-09[STOPPED] : Head injury rehabilitation (regime/therapy)
+                         Reason: Concussion with no loss of consciousness (disorder)
+                         Activity: Recommendation to rest (procedure)
+                         Activity: Alcohol-free diet (finding)
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-05-09 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 8.8 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.1 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        15.2 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 44.2 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 94.2 fL
+           - MCH [Entitic mass] by Automated count    29.4 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.9 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 44.5 fL
+           - Platelets [#/volume] in Blood by Automated count 297.9 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 208.2 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.2 fL
+  2020-04-10 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 7.8 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.0 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        12.3 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 37.9 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 88.0 fL
+           - MCH [Entitic mass] by Automated count    31.5 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.0 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 40.1 fL
+           - Platelets [#/volume] in Blood by Automated count 315.5 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 353.8 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.1 fL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-05-09 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-05-09 : Platelet [Entitic mean volume] in Blood by Automated count 10.2 fL
+  2025-05-09 : Platelet distribution width [Entitic volume] in Blood by Automated count 208.2 fL
+  2025-05-09 : Platelets [#/volume] in Blood by Automated count 297.9 10*3/uL
+  2025-05-09 : Erythrocyte [DistWidth] in Blood by Automated count 44.5 fL
+  2025-05-09 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.9 g/dL
+  2025-05-09 : MCH [Entitic mass] by Automated count    29.4 pg
+  2025-05-09 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 94.2 fL
+  2025-05-09 : Hematocrit [Volume Fraction] of Blood by Automated count 44.2 %
+  2025-05-09 : Hemoglobin [Mass/volume] in Blood        15.2 g/dL
+  2025-05-09 : Erythrocytes [#/volume] in Blood by Automated count 5.1 10*6/uL
+  2025-05-09 : Leukocytes [#/volume] in Blood by Automated count 8.8 10*3/uL
+  2025-05-09 : Respiratory rate                         14.0 /min
+  2025-05-09 : Heart rate                               69.0 /min
+  2025-05-09 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 85.0 mm[Hg]
+           - Systolic Blood Pressure                  106.0 mm[Hg]
+  2025-05-09 : Body mass index (BMI) [Percentile] Per age and sex 81.9 %
+  2025-05-09 : Body mass index (BMI) [Ratio]            19.7 kg/m2
+  2025-05-09 : Body Weight                              36.1 kg
+  2025-05-09 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2025-05-09 : Body Height                              135.2 cm
+  2024-05-03 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-05-03 : Respiratory rate                         16.0 /min
+  2024-05-03 : Heart rate                               76.0 /min
+  2024-05-03 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 84.0 mm[Hg]
+           - Systolic Blood Pressure                  109.0 mm[Hg]
+  2024-05-03 : Body mass index (BMI) [Percentile] Per age and sex 75.1 %
+  2024-05-03 : Body mass index (BMI) [Ratio]            18.3 kg/m2
+  2024-05-03 : Body Weight                              31.2 kg
+  2024-05-03 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2024-05-03 : Body Height                              130.8 cm
+  2023-04-28 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2023-04-28 : Respiratory rate                         13.0 /min
+  2023-04-28 : Heart rate                               68.0 /min
+  2023-04-28 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 80.0 mm[Hg]
+           - Systolic Blood Pressure                  104.0 mm[Hg]
+  2023-04-28 : Body mass index (BMI) [Percentile] Per age and sex 59.3 %
+  2023-04-28 : Body mass index (BMI) [Ratio]            16.6 kg/m2
+  2023-04-28 : Body Weight                              26.5 kg
+  2023-04-28 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2023-04-28 : Body Height                              126.3 cm
+  2022-04-22 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-04-22 : Respiratory rate                         13.0 /min
+  2022-04-22 : Heart rate                               82.0 /min
+  2022-04-22 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 83.0 mm[Hg]
+           - Systolic Blood Pressure                  110.0 mm[Hg]
+  2022-04-22 : Body mass index (BMI) [Percentile] Per age and sex 50.0 %
+  2022-04-22 : Body mass index (BMI) [Ratio]            15.8 kg/m2
+  2022-04-22 : Body Weight                              22.9 kg
+  2022-04-22 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2022-04-22 : Body Height                              120.7 cm
+  2021-04-16 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2021-04-16 : Respiratory rate                         16.0 /min
+  2021-04-16 : Heart rate                               81.0 /min
+  2021-04-16 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 85.0 mm[Hg]
+           - Systolic Blood Pressure                  107.0 mm[Hg]
+  2021-04-16 : Body mass index (BMI) [Percentile] Per age and sex 46.7 %
+  2021-04-16 : Body mass index (BMI) [Ratio]            15.4 kg/m2
+  2021-04-16 : Body Weight                              20.3 kg
+  2021-04-16 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2021-04-16 : Body Height                              114.9 cm
+  2020-04-10 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2020-04-10 : Platelet [Entitic mean volume] in Blood by Automated count 10.1 fL
+  2020-04-10 : Platelet distribution width [Entitic volume] in Blood by Automated count 353.8 fL
+  2020-04-10 : Platelets [#/volume] in Blood by Automated count 315.5 10*3/uL
+  2020-04-10 : Erythrocyte [DistWidth] in Blood by Automated count 40.1 fL
+  2020-04-10 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.0 g/dL
+  2020-04-10 : MCH [Entitic mass] by Automated count    31.5 pg
+  2020-04-10 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 88.0 fL
+  2020-04-10 : Hematocrit [Volume Fraction] of Blood by Automated count 37.9 %
+  2020-04-10 : Hemoglobin [Mass/volume] in Blood        12.3 g/dL
+  2020-04-10 : Erythrocytes [#/volume] in Blood by Automated count 5.0 10*6/uL
+  2020-04-10 : Leukocytes [#/volume] in Blood by Automated count 7.8 10*3/uL
+  2020-04-10 : Respiratory rate                         15.0 /min
+  2020-04-10 : Heart rate                               91.0 /min
+  2020-04-10 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 84.0 mm[Hg]
+           - Systolic Blood Pressure                  115.0 mm[Hg]
+  2020-04-10 : Body mass index (BMI) [Percentile] Per age and sex 29.7 %
+  2020-04-10 : Body mass index (BMI) [Ratio]            14.8 kg/m2
+  2020-04-10 : Body Weight                              17.5 kg
+  2020-04-10 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2020-04-10 : Body Height                              108.9 cm
+  2019-11-28 : Body temperature                         37.3 Cel
+  2019-04-05 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-04-05 : Respiratory rate                         14.0 /min
+  2019-04-05 : Heart rate                               99.0 /min
+  2019-04-05 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 84.0 mm[Hg]
+           - Systolic Blood Pressure                  110.0 mm[Hg]
+  2019-04-05 : Body mass index (BMI) [Percentile] Per age and sex 27.2 %
+  2019-04-05 : Body mass index (BMI) [Ratio]            14.8 kg/m2
+  2019-04-05 : Body Weight                              15.7 kg
+  2019-04-05 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2019-04-05 : Body Height                              102.9 cm
+  2018-03-30 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-03-30 : Respiratory rate                         16.0 /min
+  2018-03-30 : Heart rate                               81.0 /min
+  2018-03-30 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 80.0 mm[Hg]
+           - Systolic Blood Pressure                  108.0 mm[Hg]
+  2018-03-30 : Body mass index (BMI) [Percentile] Per age and sex 23.1 %
+  2018-03-30 : Body mass index (BMI) [Ratio]            14.9 kg/m2
+  2018-03-30 : Head Occipital-frontal circumference     47.9 cm
+  2018-03-30 : Head Occipital-frontal circumference Percentile 13.8 %
+  2018-03-30 : Weight-for-length Per age and sex        14.8 %
+  2018-03-30 : Body Weight                              13.9 kg
+  2018-03-30 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2018-03-30 : Body Height                              96.8 cm
+  2017-09-29 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-09-29 : Respiratory rate                         15.0 /min
+  2017-09-29 : Heart rate                               97.0 /min
+  2017-09-29 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 81.0 mm[Hg]
+           - Systolic Blood Pressure                  114.0 mm[Hg]
+  2017-09-29 : Body mass index (BMI) [Percentile] Per age and sex 22.2 %
+  2017-09-29 : Body mass index (BMI) [Ratio]            15.0 kg/m2
+  2017-09-29 : Head Occipital-frontal circumference     47.9 cm
+  2017-09-29 : Head Occipital-frontal circumference Percentile 13.8 %
+  2017-09-29 : Weight-for-length Per age and sex        14.8 %
+  2017-09-29 : Body Weight                              13.1 kg
+  2017-09-29 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2017-09-29 : Body Height                              93.6 cm
+  2017-03-31 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-03-31 : Respiratory rate                         14.0 /min
+  2017-03-31 : Heart rate                               70.0 /min
+  2017-03-31 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 83.0 mm[Hg]
+           - Systolic Blood Pressure                  107.0 mm[Hg]
+  2017-03-31 : Body mass index (BMI) [Percentile] Per age and sex 20.1 %
+  2017-03-31 : Body mass index (BMI) [Ratio]            15.1 kg/m2
+  2017-03-31 : Head Occipital-frontal circumference     47.8 cm
+  2017-03-31 : Head Occipital-frontal circumference Percentile 13.8 %
+  2017-03-31 : Weight-for-length Per age and sex        18.1 %
+  2017-03-31 : Body Weight                              12.3 kg
+  2017-03-31 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2017-03-31 : Body Height                              90.1 cm
+  2016-09-30 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-09-30 : Respiratory rate                         13.0 /min
+  2016-09-30 : Heart rate                               69.0 /min
+  2016-09-30 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 82.0 mm[Hg]
+           - Systolic Blood Pressure                  107.0 mm[Hg]
+  2016-09-30 : Body mass index (BMI) [Percentile] Per age and sex 16.9 %
+  2016-09-30 : Body mass index (BMI) [Ratio]            15.2 kg/m2
+  2016-09-30 : Head Occipital-frontal circumference     47.6 cm
+  2016-09-30 : Head Occipital-frontal circumference Percentile 13.8 %
+  2016-09-30 : Weight-for-length Per age and sex        13.8 %
+  2016-09-30 : Body Weight                              11.3 kg
+  2016-09-30 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2016-09-30 : Body Height                              86.2 cm
+  2016-04-01 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-04-01 : Respiratory rate                         15.0 /min
+  2016-04-01 : Heart rate                               68.0 /min
+  2016-04-01 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 85.0 mm[Hg]
+           - Systolic Blood Pressure                  101.0 mm[Hg]
+  2016-04-01 : Head Occipital-frontal circumference     47.1 cm
+  2016-04-01 : Head Occipital-frontal circumference Percentile 13.8 %
+  2016-04-01 : Weight-for-length Per age and sex        9.3 %
+  2016-04-01 : Body Weight                              10.5 kg
+  2016-04-01 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2016-04-01 : Body Height                              82.6 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-12-17 : Suture open wound (procedure) for Laceration of thigh (disorder)
+  2025-05-16 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2025-05-16 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2025-05-16 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2025-05-16 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2025-05-16 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2025-05-16 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2025-05-09 : Patient referral for dental care (procedure)
+  2024-05-10 : Oral health education (procedure) for Gingivitis (disorder)
+  2024-05-10 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2024-05-10 : Dental plain X-ray bitewing (procedure)
+  2024-05-10 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2024-05-10 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2024-05-10 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2024-05-10 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2024-05-03 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2024-05-03 : Medication reconciliation (procedure)
+  2023-05-05 : Oral health education (procedure) for Gingivitis (disorder)
+  2023-05-05 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2023-05-05 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2023-05-05 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2023-05-05 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2023-05-05 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2023-04-28 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2023-04-28 : Medication reconciliation (procedure)
+  2022-04-29 : Oral health education (procedure) for Gingivitis (disorder)
+  2022-04-29 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2022-04-29 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2022-04-29 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2022-04-29 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2022-04-29 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2022-04-22 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2022-04-22 : Medication reconciliation (procedure)
+  2021-04-16 : Medication reconciliation (procedure)
+  2019-11-28 : Throat culture (procedure) for Acute viral pharyngitis (disorder)
+  2019-04-12 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2019-04-12 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2019-04-12 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2019-04-12 : Dental plain X-ray bitewing (procedure)
+  2019-04-12 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2019-04-12 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2019-04-12 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2019-04-12 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2019-04-05 : Patient referral for dental care (procedure)
+  2017-10-06 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2017-10-06 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2017-10-06 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2017-10-06 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2017-10-06 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2017-10-06 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2017-09-29 : Patient referral for dental care (procedure)
+  2017-09-29 : Medication reconciliation (procedure)
+  2017-04-07 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2017-04-07 : Postoperative care for dental procedure (regime/therapy)
+  2017-04-07 : Gingivectomy or gingivoplasty, per tooth (procedure) for Gingival disease (disorder)
+  2017-04-07 : Dental application of desensitizing medicament (procedure) for Gingival disease (disorder)
+  2017-04-07 : Dental surgical procedure (procedure) for Gingival disease (disorder)
+  2017-04-07 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2017-04-07 : Dental plain X-ray bitewing (procedure)
+  2017-04-07 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2017-04-07 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2017-04-07 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2017-04-07 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2017-03-31 : Patient referral for dental care (procedure)
+  2017-03-31 : Medication reconciliation (procedure)
+  2016-04-01 : Medication reconciliation (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-05-09 : meningococcal MCV4P
+  2025-05-09 : HPV, quadrivalent
+  2025-05-09 : Influenza, split virus, trivalent, PF
+  2025-05-09 : Tdap
+  2024-05-03 : Influenza, split virus, trivalent, PF
+  2023-04-28 : Influenza, split virus, trivalent, PF
+  2022-04-22 : Influenza, split virus, trivalent, PF
+  2021-04-16 : Influenza, split virus, trivalent, PF
+  2020-04-10 : Influenza, split virus, trivalent, PF
+  2019-04-05 : MMR
+  2019-04-05 : DTaP
+  2019-04-05 : Influenza, split virus, trivalent, PF
+  2019-04-05 : IPV
+  2019-04-05 : varicella
+  2018-03-30 : Influenza, split virus, trivalent, PF
+  2017-03-31 : Influenza, split virus, trivalent, PF
+  2016-09-30 : Hep A, ped/adol, 2 dose
+  2016-04-01 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-12-17 (Dr. Dustin31 Mayert710) : Encounter at COUNTRY CENTER FOR HEALTH & REHABILITATION : Encounter for Laceration - injury (disorder)
+2025-05-16 (Dr. Hunter736 Lesch175) : Encounter at ANNA JAQUES HOSPITAL SUBACUTE UNIT : Encounter for Patient referral for dental care (procedure)
+2025-05-09 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2024-05-10 (Dr. Hunter736 Lesch175) : Encounter at ANNA JAQUES HOSPITAL SUBACUTE UNIT : Encounter for Gingivitis (disorder)
+2024-05-03 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2023-05-05 (Dr. Hunter736 Lesch175) : Encounter at ANNA JAQUES HOSPITAL SUBACUTE UNIT : Encounter for Gingivitis (disorder)
+2023-04-28 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2022-04-29 (Dr. Hunter736 Lesch175) : Encounter at ANNA JAQUES HOSPITAL SUBACUTE UNIT : Encounter for Gingivitis (disorder)
+2022-04-22 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2021-04-16 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2021-02-21 (Dr. Hunter736 Lesch175) : Encounter at ANNA JAQUES HOSPITAL SUBACUTE UNIT : Encounter for Concussion with no loss of consciousness (disorder)
+2021-01-09 (Dr. Dustin31 Mayert710) : Encounter at COUNTRY CENTER FOR HEALTH & REHABILITATION : Encounter for Concussion injury of brain (disorder)
+2020-04-10 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2019-11-28 (Dr. Hunter736 Lesch175) : Encounter at ANNA JAQUES HOSPITAL SUBACUTE UNIT : Encounter for Acute viral pharyngitis (disorder)
+2019-04-12 (Dr. Hunter736 Lesch175) : Encounter at ANNA JAQUES HOSPITAL SUBACUTE UNIT : Encounter for Patient referral for dental care (procedure)
+2019-04-05 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2018-03-30 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2017-10-06 (Dr. Hunter736 Lesch175) : Encounter at ANNA JAQUES HOSPITAL SUBACUTE UNIT : Encounter for Patient referral for dental care (procedure)
+2017-09-29 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2017-04-28 (Dr. Hunter736 Lesch175) : Encounter at ANNA JAQUES HOSPITAL SUBACUTE UNIT : Encounter for Otitis media (disorder)
+2017-04-07 (Dr. Hunter736 Lesch175) : Encounter at ANNA JAQUES HOSPITAL SUBACUTE UNIT : Encounter for Patient referral for dental care (procedure)
+2017-03-31 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2016-09-30 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2016-06-13 (Dr. Hunter736 Lesch175) : Encounter at ANNA JAQUES HOSPITAL SUBACUTE UNIT : Encounter for Otitis media (disorder)
+2016-04-01 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+2015-10-02 (Dr. Patty600 Bashirian201) : Encounter at GARDEN STATE HEALTHCARE ASSOCIATES LLC
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2024-05-10 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2019-04-12 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2017-04-07 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+--------------------------------------------------------------------------------

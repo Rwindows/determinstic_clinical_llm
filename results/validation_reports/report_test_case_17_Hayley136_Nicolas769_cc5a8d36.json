@@ -1,0 +1,354 @@
+{
+  "test_case_id": "Hayley136_Nicolas769_cc5a8d36",
+  "timestamp": "2026-03-31T15:45:03.567231",
+  "anchor_date": "2026-01-07",
+  "narrative_word_count": 490,
+  "oracle_counts": {
+    "observations": 32,
+    "conditions": 18,
+    "medications": 7
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 32,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.8125,
+      "interpretation_correctness": 0.8889,
+      "matched": [
+        {
+          "loinc": "2345-7",
+          "display": "Glucose [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "3094-0",
+          "display": "Urea nitrogen [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2160-0",
+          "display": "Creatinine [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "17861-6",
+          "display": "Calcium [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2951-2",
+          "display": "Sodium [Moles/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2823-3",
+          "display": "Potassium [Moles/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2075-0",
+          "display": "Chloride [Moles/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2028-9",
+          "display": "Carbon dioxide, total [Moles/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "33914-3",
+          "display": "Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M"
+        },
+        {
+          "loinc": "5792-7",
+          "display": "Glucose [Mass/volume] in Urine by Test strip"
+        },
+        {
+          "loinc": "20505-4",
+          "display": "Bilirubin.total [Mass/volume] in Urine by Test strip"
+        },
+        {
+          "loinc": "5797-6",
+          "display": "Ketones [Mass/volume] in Urine by Test strip"
+        },
+        {
+          "loinc": "5811-5",
+          "display": "Specific gravity of Urine by Test strip"
+        },
+        {
+          "loinc": "5803-2",
+          "display": "pH of Urine by Test strip"
+        },
+        {
+          "loinc": "5804-0",
+          "display": "Protein [Mass/volume] in Urine by Test strip"
+        },
+        {
+          "loinc": "4548-4",
+          "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+        },
+        {
+          "loinc": "2339-0",
+          "display": "Glucose [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "6299-2",
+          "display": "Urea nitrogen [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "38483-4",
+          "display": "Creatinine [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "2947-0",
+          "display": "Sodium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "6298-4",
+          "display": "Potassium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "2069-3",
+          "display": "Chloride [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "20565-8",
+          "display": "Carbon dioxide, total [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        },
+        {
+          "loinc": "70274-6",
+          "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]"
+        },
+        {
+          "loinc": "55758-7",
+          "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "17861-6",
+          "display": "Calcium [Mass/volume] in Serum or Plasma",
+          "oracle_value": 9.72,
+          "claimed_value": 25.5,
+          "unit": "mmol/L",
+          "relative_diff_pct": 162.35
+        },
+        {
+          "loinc": "2160-0",
+          "display": "Creatinine [Mass/volume] in Serum or Plasma",
+          "oracle_value": 1.6322,
+          "claimed_value": 140.74,
+          "unit": "mL/min/{1.73_m2}",
+          "relative_diff_pct": 8522.72
+        },
+        {
+          "loinc": "2345-7",
+          "display": "Glucose [Mass/volume] in Serum or Plasma",
+          "oracle_value": 98.73,
+          "claimed_value": 0.63,
+          "unit": "mg/dL",
+          "relative_diff_pct": 99.36
+        },
+        {
+          "loinc": "2160-0",
+          "display": "Creatinine [Mass/volume] in Serum or Plasma",
+          "oracle_value": 1.6322,
+          "claimed_value": 0.85,
+          "unit": "mg/dL",
+          "relative_diff_pct": 47.92
+        },
+        {
+          "loinc": "17861-6",
+          "display": "Calcium [Mass/volume] in Serum or Plasma",
+          "oracle_value": 9.72,
+          "claimed_value": 25.5,
+          "unit": "mmol/L",
+          "relative_diff_pct": 162.35
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 72.7,
+          "claimed_value": 28.38,
+          "unit": "kg/m2",
+          "relative_diff_pct": 60.96
+        }
+      ],
+      "interpretation_errors": [
+        {
+          "test": "Creatinine [Mass/volume] in Serum or Plasma",
+          "loinc": "2160-0",
+          "value": 1.6322,
+          "ref_range": "0.6\u20131.2",
+          "actual_interpretation": "high",
+          "stated_interpretation": "normal",
+          "correct": false
+        },
+        {
+          "test": "Creatinine [Mass/volume] in Serum or Plasma",
+          "loinc": "2160-0",
+          "value": 1.6322,
+          "ref_range": "0.6\u20131.2",
+          "actual_interpretation": "high",
+          "stated_interpretation": "normal",
+          "correct": false
+        }
+      ]
+    },
+    "conditions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 18,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "snomed_code": "224295006",
+          "display": "Only received primary school education"
+        },
+        {
+          "snomed_code": "714628002",
+          "display": "Prediabetes"
+        },
+        {
+          "snomed_code": "271737000",
+          "display": "Anemia"
+        },
+        {
+          "snomed_code": "91302008",
+          "display": "Sepsis"
+        },
+        {
+          "snomed_code": "59621000",
+          "display": "Essential hypertension"
+        },
+        {
+          "snomed_code": "162864005",
+          "display": "Body mass index 30+ - obesity"
+        },
+        {
+          "snomed_code": "237602007",
+          "display": "Metabolic syndrome X"
+        },
+        {
+          "snomed_code": "239872002",
+          "display": "Osteoarthritis of hip"
+        },
+        {
+          "snomed_code": "82423001",
+          "display": "Chronic pain"
+        },
+        {
+          "snomed_code": "1121000119107",
+          "display": "Chronic neck pain"
+        },
+        {
+          "snomed_code": "60234000",
+          "display": "Aortic valve regurgitation"
+        },
+        {
+          "snomed_code": "26929004",
+          "display": "Alzheimer's disease"
+        },
+        {
+          "snomed_code": "1231000119100",
+          "display": "History of aortic valve replacement"
+        },
+        {
+          "snomed_code": "431855005",
+          "display": "Chronic kidney disease stage 1"
+        },
+        {
+          "snomed_code": "127013003",
+          "display": "Disorder of kidney due to diabetes mellitus"
+        },
+        {
+          "snomed_code": "160903007",
+          "display": "Full-time employment"
+        },
+        {
+          "snomed_code": "423315002",
+          "display": "Limited social contact"
+        },
+        {
+          "snomed_code": "73595000",
+          "display": "Stress"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 7,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "rxnorm_code": "1599803",
+          "display": "24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule"
+        },
+        {
+          "rxnorm_code": "106892",
+          "display": "insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]"
+        },
+        {
+          "rxnorm_code": "310798",
+          "display": "Hydrochlorothiazide 25 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "206905",
+          "display": "Ibuprofen 400 MG Oral Tablet [Ibu]"
+        },
+        {
+          "rxnorm_code": "314076",
+          "display": "lisinopril 10 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "2563431",
+          "display": "aspirin 81 MG Oral Capsule [Vazalore]"
+        },
+        {
+          "rxnorm_code": "308136",
+          "display": "amLODIPine 2.5 MG Oral Tablet"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  }
+}

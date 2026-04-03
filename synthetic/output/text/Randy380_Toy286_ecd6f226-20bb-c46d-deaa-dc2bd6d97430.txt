@@ -1,0 +1,857 @@
+Randy380 Toy286
+===============
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              F
+Age:                 23
+Birth Date:          2002-03-03
+Marital Status:      S
+--------------------------------------------------------------------------------
+ALLERGIES:
+  2003-03-22 -            : Fish (substance)
+  2003-03-22 -            : Lisinopril
+  2003-03-22 -            : Tree pollen (substance)
+  2003-03-22 -            : Animal dander (substance)
+  2003-03-22 -            : House dust mite (organism)
+  2003-03-22 -            : Mold (organism)
+  2003-03-22 -            : Allergic disposition (finding)
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-09-03[CURRENT] : {24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day]
+  2025-06-08[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2025-05-25[CURRENT] : tramadol hydrochloride 50 MG Oral Tablet
+  2024-05-19[STOPPED] : tramadol hydrochloride 50 MG Oral Tablet
+  2023-05-28[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2023-05-14[STOPPED] : tramadol hydrochloride 50 MG Oral Tablet
+  2022-05-22[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2022-05-15[STOPPED] : tramadol hydrochloride 50 MG Oral Tablet
+  2022-05-08[STOPPED] : tramadol hydrochloride 50 MG Oral Tablet
+  2022-04-28[STOPPED] : Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution for Acute bronchitis (disorder)
+  2022-01-30[STOPPED] : {24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day]
+  2021-05-02[STOPPED] : tramadol hydrochloride 50 MG Oral Tablet
+  2021-02-04[STOPPED] : {21 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Levora 0.15/30 28 Day]
+  2020-10-05[STOPPED] : tramadol hydrochloride 50 MG Oral Tablet
+  2020-06-16[CURRENT] : Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet
+  2020-02-10[STOPPED] : {7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day]
+  2019-11-16[STOPPED] : Acetaminophen 325 MG Oral Tablet
+  2018-10-27[STOPPED] : Acetaminophen 325 MG Oral Tablet for Acute bronchitis (disorder)
+  2018-02-20[STOPPED] : {24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day]
+  2017-02-25[STOPPED] : {7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day]
+  2016-03-02[STOPPED] : {7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique]
+  2003-03-22[CURRENT] : NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector
+  2003-03-22[CURRENT] : Loratadine 5 MG Chewable Tablet
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-05-25 - 2025-06-08 : Gingivitis (disorder)
+  2024-09-17 - 2024-09-24 : Acute viral pharyngitis (disorder)
+  2024-05-26 - 2024-06-09 : Viral sinusitis (disorder)
+  2024-05-19 -            : Limited social contact (finding)
+  2023-12-17 - 2024-07-21 : Normal pregnancy (finding)
+  2023-05-14 - 2023-05-28 : Gingivitis (disorder)
+  2023-05-14 - 2025-05-25 : Stress (finding)
+  2023-05-14 - 2025-05-25 : Medication review due (situation)
+  2023-05-07 - 2023-06-24 : Normal pregnancy (finding)
+  2023-03-08 - 2023-03-15 : Viral sinusitis (disorder)
+  2022-05-08 - 2023-05-14 : Social isolation (finding)
+  2022-05-08 - 2022-05-15 : Medication review due (situation)
+  2022-04-28 - 2022-05-16 : Acute bronchitis (disorder)
+  2021-05-02 -            : Full-time employment (finding)
+  2020-04-26 - 2021-05-02 : Not in labor force (finding)
+  2020-04-26 -            : Only received primary school education (finding)
+  2020-04-07 -            : Chronic low back pain (finding)
+  2020-04-07 -            : Chronic pain (finding)
+  2019-11-16 - 2020-01-22 : Fracture subluxation of wrist (disorder)
+  2019-11-16 - 2020-01-22 : Fracture of bone (disorder)
+  2019-04-21 - 2021-05-02 : Medication review due (situation)
+  2019-03-03 - 2019-03-14 : Acute viral pharyngitis (disorder)
+  2019-02-10 - 2019-02-24 : Gingivitis (disorder)
+  2018-11-04 - 2018-11-18 : Gingivitis (disorder)
+  2018-11-04 - 2019-02-10 : Medication review due (situation)
+  2018-10-27 - 2018-11-16 : Acute bronchitis (disorder)
+  2016-04-03 - 2018-04-15 : Medication review due (situation)
+  2006-07-04 - 2021-03-07 : Perennial allergic rhinitis (disorder)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2023-12-17[STOPPED] : Routine antenatal care (regime/therapy)
+                         Activity: Antenatal education (procedure)
+                         Activity: Antenatal risk assessment (procedure)
+                         Activity: Antenatal blood tests (procedure)
+  2022-04-28[STOPPED] : Respiratory therapy (procedure)
+                         Activity: Recommendation to avoid exercise (procedure)
+                         Activity: Deep breathing and coughing exercises (regime/therapy)
+  2020-06-16[CURRENT] : Therapy (regime/therapy)
+                         Activity: Physical therapy procedure (regime/therapy)
+                         Activity: Cognitive and behavioral therapy (regime/therapy)
+  2019-11-16[STOPPED] : Fracture care (regime/therapy)
+                         Reason: Fracture subluxation of wrist (disorder)
+                         Activity: Recommendation to rest (procedure)
+                         Activity: Physical activity target light exercise (finding)
+  2018-10-27[STOPPED] : Respiratory therapy (procedure)
+                         Activity: Recommendation to avoid exercise (procedure)
+                         Activity: Deep breathing and coughing exercises (regime/therapy)
+  2015-03-08[STOPPED] : Allergic disorder monitoring (regime/therapy)
+                         Activity: Allergen immunotherapy (regime/therapy)
+  2003-03-03[CURRENT] : Self-care interventions (procedure)
+                         Activity: Food allergy diet (finding)
+                         Activity: Allergy education (procedure)
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-05-25 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2025-05-25 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2023-05-14 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2023-05-14 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 4.6 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.9 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        15.3 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 36.8 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.3 fL
+           - MCH [Entitic mass] by Automated count    27.2 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.8 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 40.0 fL
+           - Platelets [#/volume] in Blood by Automated count 374.6 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 179.7 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 9.5 fL
+  2022-05-08 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2022-05-08 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2021-05-02 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    0.0 {score}
+  2021-05-02 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2021-05-02 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2021-05-02 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2020-04-26 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2020-04-26 : PHQ-9 quick depression assessment panel [Reported.PHQ]
+           - Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 16.0 {score}
+  2020-04-26 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 5.0 {score}
+  2019-04-21 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2019-02-10 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2018-11-04 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2018-11-04 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 13.0 {score}
+  2018-04-15 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2018-04-15 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2018-04-15 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 9.3 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.1 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 49.3 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.2 fL
+           - MCH [Entitic mass] by Automated count    31.1 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.4 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 45.8 fL
+           - Platelets [#/volume] in Blood by Automated count 375.0 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 425.3 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.5 fL
+  2017-04-09 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2016-04-03 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 4.0 {score}
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-05-25 : Total score [DAST-10]                    1.0 {score}
+  2025-05-25 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2025-05-25 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 1 or 2 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 110430 /a
+           - Primary insurance                        None/uninsured 
+           - Employment status - current              Full-time work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  138 Cormier Mill Apt 1 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2025-05-25 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-05-25 : Respiratory rate                         15.0 /min
+  2025-05-25 : Heart rate                               61.0 /min
+  2025-05-25 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 67.0 mm[Hg]
+           - Systolic Blood Pressure                  107.0 mm[Hg]
+  2025-05-25 : Body mass index (BMI) [Ratio]            22.6 kg/m2
+  2025-05-25 : Body Weight                              54.2 kg
+  2025-05-25 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2025-05-25 : Body Height                              155.0 cm
+  2024-09-17 : Body temperature                         37.7 Cel
+  2024-05-19 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 1 or 2 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 110430 /a
+           - Primary insurance                        Medicaid 
+           - Employment status - current              Full-time work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  138 Cormier Mill Apt 1 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2024-05-19 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-05-19 : Respiratory rate                         14.0 /min
+  2024-05-19 : Heart rate                               80.0 /min
+  2024-05-19 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  107.0 mm[Hg]
+  2024-05-19 : Body mass index (BMI) [Ratio]            22.0 kg/m2
+  2024-05-19 : Body Weight                              52.9 kg
+  2024-05-19 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2024-05-19 : Body Height                              155.0 cm
+  2023-10-22 : Pregnancy status                         Pregnant 
+  2023-05-14 : Total score [HARK]                       0.0 {score}
+  2023-05-14 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 110430 /a
+           - Primary insurance                        None/uninsured 
+           - Employment status - current              Full-time work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  138 Cormier Mill Apt 1 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2023-05-14 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2023-05-14 : Platelet [Entitic mean volume] in Blood by Automated count 9.5 fL
+  2023-05-14 : Platelet distribution width [Entitic volume] in Blood by Automated count 179.7 fL
+  2023-05-14 : Platelets [#/volume] in Blood by Automated count 374.6 10*3/uL
+  2023-05-14 : Erythrocyte [DistWidth] in Blood by Automated count 40.0 fL
+  2023-05-14 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.8 g/dL
+  2023-05-14 : MCH [Entitic mass] by Automated count    27.2 pg
+  2023-05-14 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.3 fL
+  2023-05-14 : Hematocrit [Volume Fraction] of Blood by Automated count 36.8 %
+  2023-05-14 : Hemoglobin [Mass/volume] in Blood        15.3 g/dL
+  2023-05-14 : Erythrocytes [#/volume] in Blood by Automated count 4.9 10*6/uL
+  2023-05-14 : Leukocytes [#/volume] in Blood by Automated count 4.6 10*3/uL
+  2023-05-14 : Respiratory rate                         14.0 /min
+  2023-05-14 : Heart rate                               73.0 /min
+  2023-05-14 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 65.0 mm[Hg]
+           - Systolic Blood Pressure                  93.0 mm[Hg]
+  2023-05-14 : Body mass index (BMI) [Ratio]            21.3 kg/m2
+  2023-05-14 : Body Weight                              51.1 kg
+  2023-05-14 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2023-05-14 : Body Height                              155.0 cm
+  2023-03-12 : Pregnancy status                         Pregnant 
+  2022-05-08 : Total score [AUDIT-C]                    1.0 {score}
+  2022-05-08 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2022-05-08 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 110430 /a
+           - Primary insurance                        None/uninsured 
+           - Employment status - current              Full-time work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  138 Cormier Mill Apt 1 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2022-05-08 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-05-08 : Respiratory rate                         14.0 /min
+  2022-05-08 : Heart rate                               69.0 /min
+  2022-05-08 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 68.0 mm[Hg]
+           - Systolic Blood Pressure                  108.0 mm[Hg]
+  2022-05-08 : Body mass index (BMI) [Ratio]            20.7 kg/m2
+  2022-05-08 : Body Weight                              49.6 kg
+  2022-05-08 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2022-05-08 : Body Height                              155.0 cm
+  2021-05-02 : Total score [DAST-10]                    0.0 {score}
+  2021-05-02 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2021-05-02 : Total score [HARK]                       0.0 {score}
+  2021-05-02 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2021-05-02 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 110430 /a
+           - Primary insurance                        None/uninsured 
+           - Employment status - current              Full-time work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  138 Cormier Mill Apt 1 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2021-05-02 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2021-05-02 : Respiratory rate                         15.0 /min
+  2021-05-02 : Heart rate                               73.0 /min
+  2021-05-02 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 62.0 mm[Hg]
+           - Systolic Blood Pressure                  105.0 mm[Hg]
+  2021-05-02 : Body mass index (BMI) [Percentile] Per age and sex 32.5 %
+  2021-05-02 : Body mass index (BMI) [Ratio]            20.3 kg/m2
+  2021-05-02 : Body Weight                              48.6 kg
+  2021-05-02 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2021-05-02 : Body Height                              155.0 cm
+  2021-02-02 : Pain intensity, Enjoyment of life, General activity scale [PEG]
+           - What number best describes how pain has interfered with your general activity during the past week 5.3 {score}
+           - What number best describes how pain has interfered with your enjoyment of life during the past week 8.0 {score}
+           - Pain severity in the past week - 0-10 numeric rating [Reported] 5.0 {score}
+  2020-12-04 : Pain intensity, Enjoyment of life, General activity scale [PEG]
+           - What number best describes how pain has interfered with your general activity during the past week 7.9 {score}
+           - What number best describes how pain has interfered with your enjoyment of life during the past week 1.6 {score}
+           - Pain severity in the past week - 0-10 numeric rating [Reported] 7.9 {score}
+  2020-10-05 : Pain intensity, Enjoyment of life, General activity scale [PEG]
+           - What number best describes how pain has interfered with your general activity during the past week 4.1 {score}
+           - What number best describes how pain has interfered with your enjoyment of life during the past week 5.0 {score}
+           - Pain severity in the past week - 0-10 numeric rating [Reported] 9.3 {score}
+  2020-10-05 : Drugs of abuse 5 panel - Urine by Screen method Negative (qualifier value) n/a
+  2020-06-16 : Pain intensity, Enjoyment of life, General activity scale [PEG]
+           - What number best describes how pain has interfered with your general activity during the past week 8.1 {score}
+           - What number best describes how pain has interfered with your enjoyment of life during the past week 8.7 {score}
+           - Pain severity in the past week - 0-10 numeric rating [Reported] 4.6 {score}
+  2020-04-26 : Total score [AUDIT-C]                    1.0 {score}
+  2020-04-26 : Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 16.0 {score}
+  2020-04-26 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 5.0 {score}
+  2020-04-26 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 110430 /a
+           - Primary insurance                        None/uninsured 
+           - Employment status - current              Otherwise unemployed but not seeking work (ex: student, retired, disabled, unpaid primary care giver) 
+           - Highest level of education               Less than high school degree 
+           - Address                                  138 Cormier Mill Apt 1 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2020-04-26 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2020-04-26 : Respiratory rate                         14.0 /min
+  2020-04-26 : Heart rate                               86.0 /min
+  2020-04-26 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  110.0 mm[Hg]
+  2020-04-26 : Body mass index (BMI) [Percentile] Per age and sex 43.1 %
+  2020-04-26 : Body mass index (BMI) [Ratio]            20.8 kg/m2
+  2020-04-26 : Body Weight                              49.8 kg
+  2020-04-26 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2020-04-26 : Body Height                              154.8 cm
+  2020-04-07 : Drugs of abuse 5 panel - Urine by Screen method Positive (qualifier value) n/a
+  2020-04-07 : Pain intensity, Enjoyment of life, General activity scale [PEG]
+           - What number best describes how pain has interfered with your general activity during the past week 4.3 {score}
+           - What number best describes how pain has interfered with your enjoyment of life during the past week 6.5 {score}
+           - Pain severity in the past week - 0-10 numeric rating [Reported] 9.4 {score}
+  2019-04-21 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2019-04-21 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-04-21 : Respiratory rate                         12.0 /min
+  2019-04-21 : Heart rate                               75.0 /min
+  2019-04-21 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 67.0 mm[Hg]
+           - Systolic Blood Pressure                  109.0 mm[Hg]
+  2019-04-21 : Body mass index (BMI) [Percentile] Per age and sex 41.3 %
+  2019-04-21 : Body mass index (BMI) [Ratio]            20.3 kg/m2
+  2019-04-21 : Body Weight                              48.5 kg
+  2019-04-21 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2019-04-21 : Body Height                              154.6 cm
+  2019-04-08 : Latex IgE Ab [Units/volume] in Serum     0.1 kU/L
+  2019-04-08 : Honey bee IgE Ab [Units/volume] in Serum 0.3 kU/L
+  2019-04-08 : Cladosporium herbarum IgE Ab [Units/volume] in Serum 0.1 kU/L
+  2019-04-08 : American house dust mite IgE Ab [Units/volume] in Serum 0.3 kU/L
+  2019-04-08 : Cat dander IgE Ab [Units/volume] in Serum 0.1 kU/L
+  2019-04-08 : Common Ragweed IgE Ab [Units/volume] in Serum 0.2 kU/L
+  2019-04-08 : White oak IgE Ab [Units/volume] in Serum 0.2 kU/L
+  2019-04-08 : Cow milk IgE Ab [Units/volume] in Serum  0.1 kU/L
+  2019-04-08 : Soybean IgE Ab [Units/volume] in Serum   0.2 kU/L
+  2019-04-08 : Egg white IgE Ab [Units/volume] in Serum 0.3 kU/L
+  2019-04-08 : Wheat IgE Ab [Units/volume] in Serum     0.3 kU/L
+  2019-04-08 : Shrimp IgE Ab [Units/volume] in Serum    0.1 kU/L
+  2019-04-08 : Codfish IgE Ab [Units/volume] in Serum   0.2 kU/L
+  2019-04-08 : Walnut IgE Ab [Units/volume] in Serum    0.0 kU/L
+  2019-04-08 : Peanut IgE Ab [Units/volume] in Serum    0.1 kU/L
+  2019-03-03 : Body temperature                         37.4 Cel
+  2019-02-10 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2019-02-10 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-02-10 : Respiratory rate                         14.0 /min
+  2019-02-10 : Heart rate                               65.0 /min
+  2019-02-10 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 63.0 mm[Hg]
+           - Systolic Blood Pressure                  94.0 mm[Hg]
+  2019-02-10 : Body mass index (BMI) [Percentile] Per age and sex 43.4 %
+  2019-02-10 : Body mass index (BMI) [Ratio]            20.4 kg/m2
+  2019-02-10 : Body Weight                              48.7 kg
+  2019-02-10 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2019-02-10 : Body Height                              154.6 cm
+  2018-11-04 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2018-11-04 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 13.0 {score}
+  2018-11-04 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-11-04 : Respiratory rate                         14.0 /min
+  2018-11-04 : Heart rate                               63.0 /min
+  2018-11-04 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 62.0 mm[Hg]
+           - Systolic Blood Pressure                  109.0 mm[Hg]
+  2018-11-04 : Body mass index (BMI) [Percentile] Per age and sex 46.5 %
+  2018-11-04 : Body mass index (BMI) [Ratio]            20.5 kg/m2
+  2018-11-04 : Body Weight                              48.9 kg
+  2018-11-04 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2018-11-04 : Body Height                              154.5 cm
+  2018-04-15 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2018-04-15 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2018-04-15 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-04-15 : Platelet [Entitic mean volume] in Blood by Automated count 10.5 fL
+  2018-04-15 : Platelet distribution width [Entitic volume] in Blood by Automated count 425.3 fL
+  2018-04-15 : Platelets [#/volume] in Blood by Automated count 375.0 10*3/uL
+  2018-04-15 : Erythrocyte [DistWidth] in Blood by Automated count 45.8 fL
+  2018-04-15 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.4 g/dL
+  2018-04-15 : MCH [Entitic mass] by Automated count    31.1 pg
+  2018-04-15 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.2 fL
+  2018-04-15 : Hematocrit [Volume Fraction] of Blood by Automated count 49.3 %
+  2018-04-15 : Hemoglobin [Mass/volume] in Blood        13.6 g/dL
+  2018-04-15 : Erythrocytes [#/volume] in Blood by Automated count 5.1 10*6/uL
+  2018-04-15 : Leukocytes [#/volume] in Blood by Automated count 9.3 10*3/uL
+  2018-04-15 : Respiratory rate                         14.0 /min
+  2018-04-15 : Heart rate                               81.0 /min
+  2018-04-15 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 65.0 mm[Hg]
+           - Systolic Blood Pressure                  104.0 mm[Hg]
+  2018-04-15 : Body mass index (BMI) [Percentile] Per age and sex 52.6 %
+  2018-04-15 : Body mass index (BMI) [Ratio]            20.7 kg/m2
+  2018-04-15 : Body Weight                              49.3 kg
+  2018-04-15 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2018-04-15 : Body Height                              154.3 cm
+  2017-04-09 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2017-04-09 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-04-09 : Respiratory rate                         14.0 /min
+  2017-04-09 : Heart rate                               71.0 /min
+  2017-04-09 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 68.0 mm[Hg]
+           - Systolic Blood Pressure                  109.0 mm[Hg]
+  2017-04-09 : Body mass index (BMI) [Percentile] Per age and sex 59.7 %
+  2017-04-09 : Body mass index (BMI) [Ratio]            20.8 kg/m2
+  2017-04-09 : Body Weight                              49.0 kg
+  2017-04-09 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2017-04-09 : Body Height                              153.7 cm
+  2016-04-03 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 4.0 {score}
+  2016-04-03 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-04-03 : Respiratory rate                         14.0 /min
+  2016-04-03 : Heart rate                               95.0 /min
+  2016-04-03 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  104.0 mm[Hg]
+  2016-04-03 : Body mass index (BMI) [Percentile] Per age and sex 67.2 %
+  2016-04-03 : Body mass index (BMI) [Ratio]            20.9 kg/m2
+  2016-04-03 : Body Weight                              48.3 kg
+  2016-04-03 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2016-04-03 : Body Height                              152.2 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-06-08 : Oral health education (procedure) for Gingivitis (disorder)
+  2025-06-08 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2025-06-08 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2025-06-08 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2025-06-08 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2025-06-08 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2025-06-08 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2025-05-25 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2025-05-25 : Screening for drug abuse (procedure)
+  2025-05-25 : Assessment of substance use (procedure)
+  2025-05-25 : Depression screening (procedure)
+  2025-05-25 : Depression screening (procedure)
+  2025-05-25 : Assessment of health and social care needs (procedure)
+  2025-05-25 : Medication reconciliation (procedure)
+  2024-09-01 : Depression screening (procedure)
+  2024-09-01 : Physical examination procedure (procedure)
+  2024-07-21 : Human parturition, function (observable entity) for Normal pregnancy (finding)
+  2024-07-21 : Medical induction of labor (procedure) for Normal pregnancy (finding)
+  2024-07-14 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-07-14 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-06-30 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-06-30 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-06-30 : Streptococcus pneumoniae group B antigen assay (procedure) for Normal pregnancy (finding)
+  2024-06-02 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-06-02 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-05-19 : Assessment of health and social care needs (procedure)
+  2024-05-05 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-05-05 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-05-05 : Urine screening for glucose (procedure) for Normal pregnancy (finding)
+  2024-05-05 : Administration of vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens (procedure) for Normal pregnancy (finding)
+  2024-05-05 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2024-04-07 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-04-07 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-03-10 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-03-10 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-02-11 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-02-11 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-02-11 : Alpha-fetoprotein test - antenatal (procedure) for Normal pregnancy (finding)
+  2024-02-11 : Fetal anatomy study (procedure) for Normal pregnancy (finding)
+  2024-01-14 : Detection of chromosomal aneuploidy in prenatal amniotic fluid specimen using fluorescence in situ hybridization screening technique (procedure) for Normal pregnancy (finding)
+  2024-01-14 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-01-14 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Urinalysis, protein, qualitative (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Skin test for tuberculosis, Tine test (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Measurement of Varicella-zoster virus antibody (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Rubella screening test (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Hepatitis C antibody, confirmatory test (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Urine screening test for diabetes (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Cytopathology procedure, preparation of smear, genital source (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Urine culture (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Syphilis infectious titer test (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Gonorrhea infection titer test (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Chlamydia antigen test (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Human immunodeficiency virus antigen test (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Hepatitis B surface antigen measurement (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Blood group typing (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2023-12-17 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2023-06-24 : Depression screening (procedure) for Normal pregnancy (finding)
+  2023-06-24 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2023-06-24 : Pregnancy termination care (regime/therapy) for Normal pregnancy (finding)
+  2023-06-04 : Induced termination of pregnancy (procedure) for Normal pregnancy (finding)
+  2023-06-04 : Counseling for termination of pregnancy (procedure) for Normal pregnancy (finding)
+  2023-05-28 : Oral health education (procedure) for Gingivitis (disorder)
+  2023-05-28 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2023-05-28 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2023-05-28 : Dental plain X-ray bitewing (procedure)
+  2023-05-28 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2023-05-28 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2023-05-28 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2023-05-28 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2023-05-14 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2023-05-14 : Screening for domestic abuse (procedure)
+  2023-05-14 : Assessment of health and social care needs (procedure)
+  2023-05-07 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2023-05-07 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2022-05-22 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2022-05-22 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2022-05-22 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2022-05-22 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2022-05-22 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2022-05-22 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2022-05-22 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2022-05-15 : Medication reconciliation (procedure)
+  2022-05-08 : Patient referral for dental care (procedure)
+  2022-05-08 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2022-05-08 : Assessment of substance use (procedure)
+  2022-05-08 : Depression screening (procedure)
+  2022-05-08 : Depression screening (procedure)
+  2022-05-08 : Assessment of health and social care needs (procedure)
+  2022-04-28 : Plain X-ray of chest (procedure) for Acute bronchitis (disorder)
+  2021-05-16 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2021-05-16 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2021-05-16 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2021-05-16 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2021-05-16 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2021-05-16 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2021-05-02 : Patient referral for dental care (procedure)
+  2021-05-02 : Screening for drug abuse (procedure)
+  2021-05-02 : Assessment of substance use (procedure)
+  2021-05-02 : Depression screening (procedure)
+  2021-05-02 : Depression screening (procedure)
+  2021-05-02 : Screening for domestic abuse (procedure)
+  2021-05-02 : Assessment of anxiety (procedure)
+  2021-05-02 : Assessment of health and social care needs (procedure)
+  2021-05-02 : Medication reconciliation (procedure)
+  2020-04-26 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2020-04-26 : Assessment of substance use (procedure)
+  2020-04-26 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2020-04-26 : Depression screening (procedure)
+  2020-04-26 : Depression screening (procedure)
+  2020-04-26 : Assessment of health and social care needs (procedure)
+  2019-11-16 : Bone immobilization (procedure) for Fracture subluxation of wrist (disorder)
+  2019-11-16 : Plain X-ray of wrist region (procedure)
+  2019-04-21 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2019-04-21 : Depression screening (procedure)
+  2019-04-08 : Allergy screening test (procedure)
+  2019-03-15 : Subcutaneous immunotherapy (procedure)
+  2019-02-24 : Oral health education (procedure) for Gingivitis (disorder)
+  2019-02-24 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2019-02-24 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2019-02-24 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2019-02-24 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2019-02-24 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2019-02-17 : Subcutaneous immunotherapy (procedure)
+  2019-02-10 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2019-02-10 : Anticipatory guidance (procedure)
+  2019-02-10 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2019-02-10 : Assessment of substance use (procedure)
+  2019-02-10 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2019-02-10 : Depression screening (procedure)
+  2019-02-10 : Medication reconciliation (procedure)
+  2019-01-14 : Subcutaneous immunotherapy (procedure)
+  2018-12-24 : Subcutaneous immunotherapy (procedure)
+  2018-12-02 : Subcutaneous immunotherapy (procedure)
+  2018-11-18 : Oral health education (procedure) for Gingivitis (disorder)
+  2018-11-18 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2018-11-18 : Dental plain X-ray bitewing (procedure)
+  2018-11-18 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-11-18 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-11-18 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2018-11-18 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2018-11-04 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2018-11-04 : Anticipatory guidance (procedure)
+  2018-11-04 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2018-11-04 : Assessment of substance use (procedure)
+  2018-11-04 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2018-11-04 : Depression screening (procedure)
+  2018-11-04 : Assessment of anxiety (procedure)
+  2018-10-27 : Sputum examination (procedure) for Acute bronchitis (disorder)
+  2018-10-26 : Subcutaneous immunotherapy (procedure)
+  2018-10-01 : Subcutaneous immunotherapy (procedure)
+  2018-09-08 : Subcutaneous immunotherapy (procedure)
+  2018-08-16 : Subcutaneous immunotherapy (procedure)
+  2018-07-26 : Subcutaneous immunotherapy (procedure)
+  2018-06-29 : Subcutaneous immunotherapy (procedure)
+  2018-06-05 : Subcutaneous immunotherapy (procedure)
+  2018-05-13 : Subcutaneous immunotherapy (procedure)
+  2018-04-29 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2018-04-29 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2018-04-29 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2018-04-29 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2018-04-29 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2018-04-29 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2018-04-22 : Subcutaneous immunotherapy (procedure)
+  2018-04-15 : Patient referral for dental care (procedure)
+  2018-04-15 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2018-04-15 : Depression screening (procedure)
+  2018-04-15 : Assessment of anxiety (procedure)
+  2018-04-15 : Medication reconciliation (procedure)
+  2018-03-20 : Subcutaneous immunotherapy (procedure)
+  2018-02-24 : Subcutaneous immunotherapy (procedure)
+  2018-01-28 : Subcutaneous immunotherapy (procedure)
+  2018-01-02 : Subcutaneous immunotherapy (procedure)
+  2017-12-10 : Subcutaneous immunotherapy (procedure)
+  2017-11-19 : Subcutaneous immunotherapy (procedure)
+  2017-10-29 : Subcutaneous immunotherapy (procedure)
+  2017-10-03 : Subcutaneous immunotherapy (procedure)
+  2017-09-09 : Subcutaneous immunotherapy (procedure)
+  2017-08-16 : Subcutaneous immunotherapy (procedure)
+  2017-07-21 : Subcutaneous immunotherapy (procedure)
+  2017-06-26 : Subcutaneous immunotherapy (procedure)
+  2017-05-30 : Subcutaneous immunotherapy (procedure)
+  2017-05-09 : Subcutaneous immunotherapy (procedure)
+  2017-04-16 : Subcutaneous immunotherapy (procedure)
+  2017-04-09 : Anticipatory guidance (procedure)
+  2017-04-09 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2017-04-09 : Assessment of substance use (procedure)
+  2017-04-09 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2017-04-09 : Depression screening (procedure)
+  2017-03-23 : Subcutaneous immunotherapy (procedure)
+  2017-03-02 : Subcutaneous immunotherapy (procedure)
+  2017-02-06 : Subcutaneous immunotherapy (procedure)
+  2017-01-13 : Subcutaneous immunotherapy (procedure)
+  2016-12-19 : Subcutaneous immunotherapy (procedure)
+  2016-11-28 : Subcutaneous immunotherapy (procedure)
+  2016-11-07 : Subcutaneous immunotherapy (procedure)
+  2016-10-11 : Subcutaneous immunotherapy (procedure)
+  2016-09-16 : Subcutaneous immunotherapy (procedure)
+  2016-08-24 : Subcutaneous immunotherapy (procedure)
+  2016-07-28 : Subcutaneous immunotherapy (procedure)
+  2016-07-02 : Subcutaneous immunotherapy (procedure)
+  2016-06-07 : Subcutaneous immunotherapy (procedure)
+  2016-05-12 : Subcutaneous immunotherapy (procedure)
+  2016-04-19 : Subcutaneous immunotherapy (procedure)
+  2016-04-03 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2016-04-03 : Depression screening (procedure)
+  2016-03-27 : Subcutaneous immunotherapy (procedure)
+  2016-03-01 : Subcutaneous immunotherapy (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-05-25 : Influenza, split virus, trivalent, PF
+  2024-05-19 : Influenza, split virus, trivalent, PF
+  2023-05-14 : meningococcal MCV4P
+  2023-05-14 : Hep B, adult
+  2023-05-14 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2023-05-14 : Influenza, split virus, trivalent, PF
+  2022-05-15 : Hep B, adult
+  2022-05-08 : Hep B, adult
+  2022-05-08 : Influenza, split virus, trivalent, PF
+  2021-10-10 : COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose
+  2021-09-19 : COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose
+  2021-05-02 : Influenza, split virus, trivalent, PF
+  2020-04-26 : Influenza, split virus, trivalent, PF
+  2018-11-04 : Influenza, split virus, trivalent, PF
+  2018-04-15 : meningococcal MCV4P
+  2018-04-15 : Influenza, split virus, trivalent, PF
+  2017-04-09 : Influenza, split virus, trivalent, PF
+  2016-04-03 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-09-03 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2025-06-08 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Gingivitis (disorder)
+2025-05-25 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2024-09-17 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Acute viral pharyngitis (disorder)
+2024-09-01 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2024-07-21 (Dr. Tamisha203 Wilderman619) : Encounter at LIFE CARE CENTER OF WILBRAHAM : Encounter for Normal pregnancy (finding)
+2024-07-14 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2024-06-30 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2024-06-02 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2024-05-26 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Viral sinusitis (disorder)
+2024-05-19 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2024-05-05 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2024-04-07 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2024-03-10 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2024-02-11 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2024-01-14 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2023-12-17 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2023-06-24 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2023-06-04 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2023-05-28 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Gingivitis (disorder)
+2023-05-14 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2023-05-07 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2023-03-08 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Viral sinusitis (disorder)
+2022-05-22 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Patient referral for dental care (procedure)
+2022-05-15 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2022-05-08 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2022-04-28 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Acute bronchitis (disorder)
+2022-01-30 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2021-10-10 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2021-09-19 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2021-05-16 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Patient referral for dental care (procedure)
+2021-05-02 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2021-02-02 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Chronic pain (finding)
+2021-02-04 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2020-12-04 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Chronic pain (finding)
+2020-10-05 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Chronic pain (finding)
+2020-06-16 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Chronic pain (finding)
+2020-04-26 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2020-04-07 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Chronic pain (finding)
+2020-02-10 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2020-01-22 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Fracture subluxation of wrist (disorder)
+2019-11-16 (Dr. Tamisha203 Wilderman619) : Encounter at LIFE CARE CENTER OF WILBRAHAM : Encounter for Fracture of bone (disorder)
+2019-04-21 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2019-04-08 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2019-03-15 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2019-03-03 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Acute viral pharyngitis (disorder)
+2019-02-24 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Gingivitis (disorder)
+2019-02-17 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2019-02-10 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2019-01-14 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-12-24 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-12-02 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-11-18 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Gingivitis (disorder)
+2018-11-04 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2018-10-27 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Acute bronchitis (disorder)
+2018-10-26 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-10-01 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-09-08 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-08-16 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-07-26 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-06-29 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-06-05 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-05-13 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-04-29 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Patient referral for dental care (procedure)
+2018-04-22 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-04-15 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2018-03-20 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-02-20 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2018-02-24 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-01-28 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2018-01-02 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-12-10 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-11-19 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-10-29 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-10-03 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-09-09 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-08-16 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-07-21 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-06-26 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-05-30 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-05-09 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-04-16 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-04-09 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2017-03-23 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-03-02 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-02-25 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2017-02-06 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2017-01-13 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-12-19 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-11-28 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-11-07 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-10-11 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-09-16 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-08-24 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-07-28 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-07-02 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-06-07 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-05-12 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-04-19 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-04-03 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER
+2016-03-27 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2016-03-02 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2016-03-01 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2015-03-08 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2006-07-04 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Perennial allergic rhinitis (disorder)
+2003-03-22 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Allergic disposition (finding)
+2003-03-03 (Dr. Logan497 Fisher429) : Encounter at BAYSTATE MEDICAL CENTER : Encounter for Fish (substance)
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2023-05-28 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2019-11-16 : Digital Radiography, Wrist region structure (body structure)
+  2018-11-18 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+--------------------------------------------------------------------------------

@@ -1,0 +1,603 @@
+{
+  "test_case_id": "Dewey930_Gulgowski81_60577d6d",
+  "patient_id": "Dewey930_Gulgowski816_60577d6d-4a66-5550-1587-0c77d23d3768",
+  "anchor_encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+  "anchor_date": "2015-06-08",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:43:19.192897",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "60577d6d-4a66-5550-0f99-f76e1c578784",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "4548-4",
+        "display": "Hemoglobin A1c/Hemoglobin.total in Blood",
+        "value": 6.28,
+        "unit": "%",
+        "reference_range": {
+          "low": 0.0,
+          "high": 5.7
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-3294-c7b9a36bda2d",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "2339-0",
+        "display": "Glucose [Mass/volume] in Blood",
+        "value": 94.23,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 70.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-b2a7-af0930d463bd",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "6299-2",
+        "display": "Urea nitrogen [Mass/volume] in Blood",
+        "value": 15.06,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-bf49-32b4333645a3",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "38483-4",
+        "display": "Creatinine [Mass/volume] in Blood",
+        "value": 1.05,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-c79f-8aa49d9d25ef",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "49765-1",
+        "display": "Calcium [Mass/volume] in Blood",
+        "value": 9.41,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-7263-aee06efedefd",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "2947-0",
+        "display": "Sodium [Moles/volume] in Blood",
+        "value": 138.01,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": 136.0,
+          "high": 145.0
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-d021-f5da7daf57af",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "6298-4",
+        "display": "Potassium [Moles/volume] in Blood",
+        "value": 3.8,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-1286-5dd8dec24477",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "2069-3",
+        "display": "Chloride [Moles/volume] in Blood",
+        "value": 108.46,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-c180-5701a0f9b9b8",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "20565-8",
+        "display": "Carbon dioxide, total [Moles/volume] in Blood",
+        "value": 24.79,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-54a0-90cb47d995be",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 179.4,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-3735-06800e3ed910",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-6fd5-9fe5cb96adc8",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 90.7,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-741c-c074d83c9f3c",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 28.19,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-3828-a3544be142fa",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 86,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-4cae-ae4506d6848e",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 14,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2015-06-08T11:10:14-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-0502-a872fc66ee84",
+        "patient_ref": "urn:uuid:60577d6d-4a66-5550-1587-0c77d23d3768",
+        "encounter_ref": "urn:uuid:60577d6d-4a66-5550-b1cf-1edd03dcdb8e",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 12,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2015-06-08T12:24:25-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "60577d6d-4a66-5550-63dd-59fb0e05369e",
+        "snomed_code": "1187604002",
+        "display": "Serving in military service (finding)",
+        "onset": "1969-04-21"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-3198-c72067050fda",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "1969-04-21"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-9fa8-1186174bb4cb",
+        "snomed_code": "714628002",
+        "display": "Prediabetes (finding)",
+        "onset": "1973-04-30"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-7d8b-0a9e355fcfba",
+        "snomed_code": "271737000",
+        "display": "Anemia (disorder)",
+        "onset": "1973-04-30"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-a1e4-96008fe18eea",
+        "snomed_code": "423315002",
+        "display": "Limited social contact (finding)",
+        "onset": "1973-04-30"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-aa21-0680fd465e97",
+        "snomed_code": "162864005",
+        "display": "Body mass index 30+ - obesity (finding)",
+        "onset": "1988-05-16"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-dd33-40b9abd31fb5",
+        "snomed_code": "82423001",
+        "display": "Chronic pain (finding)",
+        "onset": "2004-05-06"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-3204-f16407c8ce08",
+        "snomed_code": "126906006",
+        "display": "Neoplasm of prostate (disorder)",
+        "onset": "2013-05-27"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-9969-75e23f4cf2bf",
+        "snomed_code": "94503003",
+        "display": "Metastatic malignant neoplasm to prostate (disorder)",
+        "onset": "2013-05-27"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-328a-e4b1aa4bb0f5",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2013-05-27"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-fca8-5635101e8e1d",
+        "snomed_code": "278860009",
+        "display": "Chronic low back pain (finding)",
+        "onset": "2014-02-05"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-0783-965926f6545a",
+        "snomed_code": "1121000119107",
+        "display": "Chronic neck pain (finding)",
+        "onset": "2014-02-05"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-c481-954608527e09",
+        "snomed_code": "414545008",
+        "display": "Ischemic heart disease (disorder)",
+        "onset": "2014-07-14"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-95dd-981d9c1f6a6b",
+        "snomed_code": "274531002",
+        "display": "Abnormal findings diagnostic imaging heart+coronary circulat (finding)",
+        "onset": "2014-08-04"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-14ea-759286ed7857",
+        "snomed_code": "399261000",
+        "display": "History of coronary artery bypass grafting (situation)",
+        "onset": "2014-09-23"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-a91d-a64b685cb27c",
+        "snomed_code": "73595000",
+        "display": "Stress (finding)",
+        "onset": "2015-06-08"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "60577d6d-4a66-5550-dfcc-57d9a1405452",
+        "rxnorm_code": "309362",
+        "display": "Clopidogrel 75 MG Oral Tablet",
+        "authored_on": "2014-07-21"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-1de7-c3c2977e766d",
+        "rxnorm_code": "312961",
+        "display": "Simvastatin 20 MG Oral Tablet",
+        "authored_on": "2014-07-21"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-6bcd-50ea2554d655",
+        "rxnorm_code": "866412",
+        "display": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "authored_on": "2014-07-21"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-dcd7-9b5caf708a8b",
+        "rxnorm_code": "705129",
+        "display": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "authored_on": "2014-07-21"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-e512-6221b59e521c",
+        "rxnorm_code": "1049504",
+        "display": "Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]",
+        "authored_on": "2015-06-08"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-5f5f-5aa9c32c6c54",
+        "rxnorm_code": "1860491",
+        "display": "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule",
+        "authored_on": "2015-06-08"
+      },
+      {
+        "resource_id": "60577d6d-4a66-5550-f48b-5a38ac737659",
+        "rxnorm_code": "856987",
+        "display": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "authored_on": "2015-06-08"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 16,
+    "condition_count": 16,
+    "medication_count": 7,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nHemoglobin A1c/Hemoglobin.total in Blood 4548-4             6.28 %            0.0-5.7              H\nGlucose [Mass/volume] in Blood           2339-0            94.23 mg/dL        70.0-100.0           N\nUrea nitrogen [Mass/volume] in Blood     6299-2            15.06 mg/dL                             \nCreatinine [Mass/volume] in Blood        38483-4            1.05 mg/dL                             \nCalcium [Mass/volume] in Blood           49765-1            9.41 mg/dL                             \nSodium [Moles/volume] in Blood           2947-0           138.01 mmol/L       136.0-145.0          N\nPotassium [Moles/volume] in Blood        6298-4             3.80 mmol/L                            \nChloride [Moles/volume] in Blood         2069-3           108.46 mmol/L                            \nCarbon dioxide, total [Moles/volume] in Blood 20565-8           24.79 mmol/L                            \nBody Height                              8302-2           179.40 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           90.70 kg                                \nBody mass index (BMI) [Ratio]            39156-5           28.19 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            86.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6           12.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following a comprehensive evaluation and management of multiple chronic conditions. Active diagnoses include serving in military service, received higher education, prediabetes, anemia, limited social contact, obesity (BMI 30+), chronic pain, neoplasm of prostate, metastatic malignant neoplasm to prostate, full-time employment, chronic low back pain, chronic neck pain, ischemic heart disease, abnormal findings in diagnostic imaging of the heart and coronary circulation, history of coronary artery bypass grafting, and stress. \n\nLaboratory results indicate the following: Hemoglobin A1c was elevated at 6.28% (reference range 0.0-5.7), indicating poor glycemic control. Glucose was within normal limits at 94.23 mg/dL (reference range 70.0-100.0). Urea nitrogen was recorded at 15.06 mg/dL, and creatinine at 1.05 mg/dL, both of which are within normal limits. Calcium was also normal at 9.41 mg/dL. Sodium was normal at 138.01 mmol/L (reference range 136.0-145.0), potassium was 3.80 mmol/L, and chloride was 108.46 mmol/L, with carbon dioxide total at 24.79 mmol/L. The patient's body height was 179.40 cm, weight was 90.70 kg, and body mass index (BMI) was elevated at 28.19 kg/m2 (reference range 18.5-24.9). Vital signs included a heart rate of 86.00 beats per minute (normal range 60.0-100.0), and a respiratory rate of 14.00 breaths per minute (normal range 12.0-20.0). The patient reported a pain severity score of 2.00 on a scale of 0-10, and a GAD-7 total score of 12.00, indicating moderate anxiety. \n\nCurrent medications at discharge include Clopidogrel 75 MG Oral Tablet, Simvastatin 20 MG Oral Tablet, 24 HR Metoprolol Succinate 100 MG Extended Release Oral Tablet, Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray, Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet (Oxycontin), 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule, and Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet. The patient is advised to follow up with their primary care physician for ongoing management of their chronic conditions and to monitor their blood glucose levels closely.",
+    "word_count": 317,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Hemoglobin A1c/Hemoglobin.total in Blood",
+          "value": 6.28,
+          "unit": "%",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Glucose [Mass/volume] in Blood",
+          "value": 94.23,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Urea nitrogen [Mass/volume] in Blood",
+          "value": 15.06,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Creatinine [Mass/volume] in Blood",
+          "value": 1.05,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Calcium [Mass/volume] in Blood",
+          "value": 9.41,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Sodium [Moles/volume] in Blood",
+          "value": 138.01,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Potassium [Moles/volume] in Blood",
+          "value": 3.8,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Chloride [Moles/volume] in Blood",
+          "value": 108.46,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Carbon dioxide, total [Moles/volume] in Blood",
+          "value": 24.79,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Height",
+          "value": 179.4,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 90.7,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 28.19,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 86.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 14.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 12.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Serving in military service"
+        },
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Prediabetes"
+        },
+        {
+          "name": "Anemia"
+        },
+        {
+          "name": "Limited social contact"
+        },
+        {
+          "name": "Body mass index 30+ - obesity"
+        },
+        {
+          "name": "Chronic pain"
+        },
+        {
+          "name": "Neoplasm of prostate"
+        },
+        {
+          "name": "Metastatic malignant neoplasm to prostate"
+        },
+        {
+          "name": "Full-time employment"
+        },
+        {
+          "name": "Chronic low back pain"
+        },
+        {
+          "name": "Chronic neck pain"
+        },
+        {
+          "name": "Ischemic heart disease"
+        },
+        {
+          "name": "Abnormal findings diagnostic imaging heart+coronary circulat"
+        },
+        {
+          "name": "History of coronary artery bypass grafting"
+        },
+        {
+          "name": "Stress"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Clopidogrel 75 MG Oral Tablet"
+        },
+        {
+          "name": "Simvastatin 20 MG Oral Tablet"
+        },
+        {
+          "name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet"
+        },
+        {
+          "name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray"
+        },
+        {
+          "name": "Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]"
+        },
+        {
+          "name": "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule"
+        },
+        {
+          "name": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Serving in military service (SNOMED: 1187604002)\n- Received higher education (SNOMED: 224299000)\n- Prediabetes (SNOMED: 714628002)\n- Anemia (SNOMED: 271737000)\n- Limited social contact (SNOMED: 423315002)\n- Body mass index 30+ - obesity (SNOMED: 162864005)\n- Chronic pain (SNOMED: 82423001)\n- Neoplasm of prostate (SNOMED: 126906006)\n- Metastatic malignant neoplasm to prostate (SNOMED: 94503003)\n- Full-time employment (SNOMED: 160903007)\n- Chronic low back pain (SNOMED: 278860009)\n- Chronic neck pain (SNOMED: 1121000119107)\n- Ischemic heart disease (SNOMED: 414545008)\n- Abnormal findings diagnostic imaging heart+coronary circulat (SNOMED: 274531002)\n- History of coronary artery bypass grafting (SNOMED: 399261000)\n- Stress (SNOMED: 73595000)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2015-06-08):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nHemoglobin A1c/Hemoglobin.total in Blood 4548-4             6.28 %            0.0-5.7              H\nGlucose [Mass/volume] in Blood           2339-0            94.23 mg/dL        70.0-100.0           N\nUrea nitrogen [Mass/volume] in Blood     6299-2            15.06 mg/dL                             \nCreatinine [Mass/volume] in Blood        38483-4            1.05 mg/dL                             \nCalcium [Mass/volume] in Blood           49765-1            9.41 mg/dL                             \nSodium [Moles/volume] in Blood           2947-0           138.01 mmol/L       136.0-145.0          N\nPotassium [Moles/volume] in Blood        6298-4             3.80 mmol/L                            \nChloride [Moles/volume] in Blood         2069-3           108.46 mmol/L                            \nCarbon dioxide, total [Moles/volume] in Blood 20565-8           24.79 mmol/L                            \nBody Height                              8302-2           179.40 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           90.70 kg                                \nBody mass index (BMI) [Ratio]            39156-5           28.19 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            86.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6           12.00 {score}                           \n\nCURRENT MEDICATIONS:\n- Clopidogrel 75 MG Oral Tablet (RxNorm: 309362)\n- Simvastatin 20 MG Oral Tablet (RxNorm: 312961)\n- 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet (RxNorm: 866412)\n- Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray (RxNorm: 705129)\n- Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin] (RxNorm: 1049504)\n- 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule (RxNorm: 1860491)\n- Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet (RxNorm: 856987)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

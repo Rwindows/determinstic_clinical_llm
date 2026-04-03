@@ -1,0 +1,324 @@
+Pat3 Lavera253 Ferry570
+=======================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              F
+Age:                 47
+Birth Date:          1978-02-24
+Marital Status:      M
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-04-09[CURRENT] : {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Jolivette 28 Day]
+  2024-04-14[STOPPED] : {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day]
+  2023-04-20[STOPPED] : {7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day]
+  2022-07-25[STOPPED] : Naproxen sodium 220 MG Oral Tablet
+  2020-05-05[STOPPED] : {24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day]
+  2017-05-21[STOPPED] : Etonogestrel 68 MG Drug Implant
+  2016-05-26[STOPPED] : Etonogestrel 68 MG Drug Implant
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2024-03-15 -            : Part-time employment (finding)
+  2024-03-15 - 2024-03-15 : Medication review due (situation)
+  2022-07-25 - 2022-11-03 : Fracture of rib (disorder)
+  2022-07-25 - 2022-11-03 : Fracture of bone (disorder)
+  2022-03-11 - 2024-03-15 : Reports of violence in the environment (finding)
+  2022-03-11 - 2024-03-15 : Social isolation (finding)
+  2022-03-11 - 2022-03-11 : Medication review due (situation)
+  2020-03-06 -            : Stress (finding)
+  2020-03-06 -            : Body mass index 30+ - obesity (finding)
+  2019-02-15 - 2019-03-02 : Complete miscarriage (disorder)
+  2019-02-15 - 2019-03-02 : Miscarriage in first trimester (disorder)
+  2019-02-15 - 2019-03-02 : Normal pregnancy (finding)
+  2018-03-02 - 2020-03-06 : Victim of intimate partner abuse (finding)
+  2018-03-02 - 2020-03-06 : Medication review due (situation)
+  2017-03-01 - 2017-03-10 : Acute viral pharyngitis (disorder)
+  2015-05-22 - 2018-03-02 : Limited social contact (finding)
+  2014-02-02 -            : Fibromyalgia (disorder)
+  2014-02-02 -            : Chronic low back pain (finding)
+  2014-02-02 -            : Chronic pain (finding)
+  2012-05-18 - 2024-03-15 : Full-time employment (finding)
+  2003-08-26 -            : Past pregnancy history of miscarriage (situation)
+  1996-04-19 - 2018-03-02 : Stress (finding)
+  1996-04-19 -            : Only received primary school education (finding)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2022-07-25[STOPPED] : Fracture care (regime/therapy)
+                         Reason: Fracture of rib (disorder)
+                         Activity: Recommendation to rest (procedure)
+                         Activity: Physical activity target light exercise (finding)
+--------------------------------------------------------------------------------
+REPORTS:
+  2024-03-15 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2024-03-15 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 4.3 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.3 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        16.8 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 44.5 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.1 fL
+           - MCH [Entitic mass] by Automated count    30.4 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 36.0 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 43.0 fL
+           - Platelets [#/volume] in Blood by Automated count 344.4 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 481.4 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 11.2 fL
+  2024-03-15 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 143.0 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 121.1 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 67.4 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 51.4 mg/dL
+  2022-03-11 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    2.0 {score}
+  2020-03-06 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2020-03-06 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 98.8 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 101.8 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 24.6 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 53.9 mg/dL
+  2018-03-02 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2018-03-02 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 7.0 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.6 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        16.8 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 37.8 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 91.6 fL
+           - MCH [Entitic mass] by Automated count    31.6 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.1 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 42.0 fL
+           - Platelets [#/volume] in Blood by Automated count 239.9 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 452.3 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 12.3 fL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2024-03-15 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2024-03-15 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Very much 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 40218 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  757 Moore Wall 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 2.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2024-03-15 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-03-15 : Platelet [Entitic mean volume] in Blood by Automated count 11.2 fL
+  2024-03-15 : Platelet distribution width [Entitic volume] in Blood by Automated count 481.4 fL
+  2024-03-15 : Platelets [#/volume] in Blood by Automated count 344.4 10*3/uL
+  2024-03-15 : Erythrocyte [DistWidth] in Blood by Automated count 43.0 fL
+  2024-03-15 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 36.0 g/dL
+  2024-03-15 : MCH [Entitic mass] by Automated count    30.4 pg
+  2024-03-15 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.1 fL
+  2024-03-15 : Hematocrit [Volume Fraction] of Blood by Automated count 44.5 %
+  2024-03-15 : Hemoglobin [Mass/volume] in Blood        16.8 g/dL
+  2024-03-15 : Erythrocytes [#/volume] in Blood by Automated count 4.3 10*6/uL
+  2024-03-15 : Leukocytes [#/volume] in Blood by Automated count 4.3 10*3/uL
+  2024-03-15 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 51.4 mg/dL
+  2024-03-15 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 67.4 mg/dL
+  2024-03-15 : Triglyceride [Mass/volume] in Serum or Plasma 121.1 mg/dL
+  2024-03-15 : Cholesterol [Mass/volume] in Serum or Plasma 143.0 mg/dL
+  2024-03-15 : Respiratory rate                         12.0 /min
+  2024-03-15 : Heart rate                               85.0 /min
+  2024-03-15 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 78.0 mm[Hg]
+           - Systolic Blood Pressure                  133.0 mm[Hg]
+  2024-03-15 : Body mass index (BMI) [Ratio]            29.3 kg/m2
+  2024-03-15 : Body Weight                              68.3 kg
+  2024-03-15 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2024-03-15 : Body Height                              152.6 cm
+  2022-03-11 : Total score [AUDIT-C]                    2.0 {score}
+  2022-03-11 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] No 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Very much 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 40218 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  757 Moore Wall 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 2.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2022-03-11 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-03-11 : Respiratory rate                         13.0 /min
+  2022-03-11 : Heart rate                               75.0 /min
+  2022-03-11 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 75.0 mm[Hg]
+           - Systolic Blood Pressure                  124.0 mm[Hg]
+  2022-03-11 : Body mass index (BMI) [Ratio]            27.9 kg/m2
+  2022-03-11 : Body Weight                              65.1 kg
+  2022-03-11 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2022-03-11 : Body Height                              152.6 cm
+  2020-03-06 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2020-03-06 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 40218 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  757 Moore Wall 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 2.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2020-03-06 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2020-03-06 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 53.9 mg/dL
+  2020-03-06 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 24.6 mg/dL
+  2020-03-06 : Triglyceride [Mass/volume] in Serum or Plasma 101.8 mg/dL
+  2020-03-06 : Cholesterol [Mass/volume] in Serum or Plasma 98.8 mg/dL
+  2020-03-06 : Respiratory rate                         14.0 /min
+  2020-03-06 : Heart rate                               96.0 /min
+  2020-03-06 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 76.0 mm[Hg]
+           - Systolic Blood Pressure                  131.0 mm[Hg]
+  2020-03-06 : Body mass index (BMI) [Ratio]            30.0 kg/m2
+  2020-03-06 : Body Weight                              69.9 kg
+  2020-03-06 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2020-03-06 : Body Height                              152.6 cm
+  2018-12-21 : Pregnancy status                         Pregnant 
+  2018-03-02 : Total score [AUDIT-C]                    1.0 {score}
+  2018-03-02 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner Yes 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Medicine or Any Health Care (Medical, Dental, Mental Health, Vision) 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 40218 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               Less than high school degree 
+           - Address                                  757 Moore Wall 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 2.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2018-03-02 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-03-02 : Platelet [Entitic mean volume] in Blood by Automated count 12.3 fL
+  2018-03-02 : Platelet distribution width [Entitic volume] in Blood by Automated count 452.3 fL
+  2018-03-02 : Platelets [#/volume] in Blood by Automated count 239.9 10*3/uL
+  2018-03-02 : Erythrocyte [DistWidth] in Blood by Automated count 42.0 fL
+  2018-03-02 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.1 g/dL
+  2018-03-02 : MCH [Entitic mass] by Automated count    31.6 pg
+  2018-03-02 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 91.6 fL
+  2018-03-02 : Hematocrit [Volume Fraction] of Blood by Automated count 37.8 %
+  2018-03-02 : Hemoglobin [Mass/volume] in Blood        16.8 g/dL
+  2018-03-02 : Erythrocytes [#/volume] in Blood by Automated count 4.6 10*6/uL
+  2018-03-02 : Leukocytes [#/volume] in Blood by Automated count 7.0 10*3/uL
+  2018-03-02 : Respiratory rate                         15.0 /min
+  2018-03-02 : Heart rate                               98.0 /min
+  2018-03-02 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 76.0 mm[Hg]
+           - Systolic Blood Pressure                  128.0 mm[Hg]
+  2018-03-02 : Body mass index (BMI) [Ratio]            28.6 kg/m2
+  2018-03-02 : Body Weight                              66.6 kg
+  2018-03-02 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2018-03-02 : Body Height                              152.6 cm
+  2017-03-01 : Body temperature                         38.0 Cel
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2024-03-15 : Depression screening (procedure)
+  2024-03-15 : Depression screening (procedure)
+  2024-03-15 : Assessment of health and social care needs (procedure)
+  2024-03-15 : Medication reconciliation (procedure)
+  2022-07-25 : Bone immobilization (procedure) for Fracture of rib (disorder)
+  2022-07-25 : Plain X-ray of chest (procedure)
+  2022-03-11 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2022-03-11 : Assessment of substance use (procedure)
+  2022-03-11 : Assessment of health and social care needs (procedure)
+  2022-03-11 : Medication reconciliation (procedure)
+  2020-03-06 : Depression screening (procedure)
+  2020-03-06 : Depression screening (procedure)
+  2020-03-06 : Assessment of health and social care needs (procedure)
+  2020-03-06 : Medication reconciliation (procedure)
+  2019-03-02 : Depression screening (procedure) for Complete miscarriage (disorder)
+  2019-03-02 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2019-02-15 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2019-02-15 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2018-12-28 : Removal of subcutaneous contraceptive (procedure)
+  2018-03-02 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2018-03-02 : Assessment of substance use (procedure)
+  2018-03-02 : Assessment of health and social care needs (procedure)
+  2017-05-21 : Implantation of subcutaneous contraceptive (procedure)
+  2017-03-01 : Throat culture (procedure) for Acute viral pharyngitis (disorder)
+  2016-05-26 : Implantation of subcutaneous contraceptive (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2024-03-15 : Influenza, split virus, trivalent, PF
+  2022-03-11 : Influenza, split virus, trivalent, PF
+  2020-03-06 : Hep A, adult
+  2020-03-06 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2020-03-06 : Influenza, split virus, trivalent, PF
+  2018-03-02 : Hep A, adult
+  2018-03-02 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-04-09 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Contraception care (regime/therapy)
+2024-04-14 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Contraception care (regime/therapy)
+2024-03-15 (Dr. Christeen33 Toy286) : Encounter at JEWISH FAMILY SERVICE OF WESTERN MASSACHUSETTS INC.
+2023-04-20 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Contraception care (regime/therapy)
+2022-11-03 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Fracture of rib (disorder)
+2022-07-25 (Dr. Irvin970 Emard19) : Encounter at SPECTRUM HOME HEALTH AND HOSPICE CARE : Encounter for Fracture of bone (disorder)
+2022-03-11 (Dr. Christeen33 Toy286) : Encounter at JEWISH FAMILY SERVICE OF WESTERN MASSACHUSETTS INC.
+2020-05-05 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Contraception care (regime/therapy)
+2020-03-06 (Dr. Christeen33 Toy286) : Encounter at JEWISH FAMILY SERVICE OF WESTERN MASSACHUSETTS INC.
+2019-03-02 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Complete miscarriage (disorder)
+2019-02-15 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Normal pregnancy (finding)
+2018-12-28 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Contraception care (regime/therapy)
+2018-03-02 (Dr. Christeen33 Toy286) : Encounter at JEWISH FAMILY SERVICE OF WESTERN MASSACHUSETTS INC.
+2017-05-21 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Contraception care (regime/therapy)
+2017-03-01 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Acute viral pharyngitis (disorder)
+2016-05-26 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Contraception care (regime/therapy)
+2015-05-22 (Dr. Christeen33 Toy286) : Encounter at JEWISH FAMILY SERVICE OF WESTERN MASSACHUSETTS INC.
+2014-02-02 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Chronic pain (finding)
+2012-05-18 (Dr. Christeen33 Toy286) : Encounter at JEWISH FAMILY SERVICE OF WESTERN MASSACHUSETTS INC.
+2003-08-26 (Dr. Domenic627 Blick895) : Encounter at VIBRA HOSPITAL OF WESTERN MASS - CENTRAL CAMPUS : Encounter for Complete miscarriage (disorder)
+1996-04-19 (Dr. Christeen33 Toy286) : Encounter at JEWISH FAMILY SERVICE OF WESTERN MASSACHUSETTS INC.
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2022-07-25 : Digital Radiography, Thoracic structure (body structure)
+--------------------------------------------------------------------------------

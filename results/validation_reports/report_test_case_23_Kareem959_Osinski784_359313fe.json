@@ -1,0 +1,188 @@
+{
+  "test_case_id": "Kareem959_Osinski784_359313fe",
+  "timestamp": "2026-03-31T15:45:02.774704",
+  "anchor_date": "2025-05-09",
+  "narrative_word_count": 285,
+  "oracle_counts": {
+    "observations": 18,
+    "conditions": 1,
+    "medications": 0
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 18,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.7222,
+      "interpretation_correctness": 0.9231,
+      "matched": [
+        {
+          "loinc": "6690-2",
+          "display": "Leukocytes [#/volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "4544-3",
+          "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+        },
+        {
+          "loinc": "787-2",
+          "display": "MCV [Entitic mean volume] in Red Blood Cells by Automated count"
+        },
+        {
+          "loinc": "785-6",
+          "display": "MCH [Entitic mass] by Automated count"
+        },
+        {
+          "loinc": "786-4",
+          "display": "MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count"
+        },
+        {
+          "loinc": "788-0",
+          "display": "Erythrocyte [DistWidth] in Blood by Automated count"
+        },
+        {
+          "loinc": "777-3",
+          "display": "Platelets [#/volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "32207-3",
+          "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "32623-1",
+          "display": "Platelet [Entitic mean volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "59576-9",
+          "display": "Body mass index (BMI) [Percentile] Per age and sex"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count",
+          "oracle_value": 5.1437,
+          "claimed_value": 94.17,
+          "unit": "fL",
+          "relative_diff_pct": 1730.78
+        },
+        {
+          "loinc": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count",
+          "oracle_value": 5.1437,
+          "claimed_value": 33.88,
+          "unit": "g/dL",
+          "relative_diff_pct": 558.67
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 36.1,
+          "claimed_value": 19.74,
+          "unit": "kg/m2",
+          "relative_diff_pct": 45.32
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 36.1,
+          "claimed_value": 81.94,
+          "unit": "%",
+          "relative_diff_pct": 126.98
+        },
+        {
+          "loinc": "788-0",
+          "display": "Erythrocyte [DistWidth] in Blood by Automated count",
+          "oracle_value": 44.506,
+          "claimed_value": 69.0,
+          "unit": "/min",
+          "relative_diff_pct": 55.04
+        }
+      ],
+      "interpretation_errors": [
+        {
+          "test": "Erythrocyte [DistWidth] in Blood by Automated count",
+          "loinc": "788-0",
+          "value": 44.506,
+          "ref_range": "11.5\u201314.5",
+          "actual_interpretation": "high",
+          "stated_interpretation": "normal",
+          "correct": false
+        }
+      ]
+    },
+    "conditions": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp_spurious": 1,
+      "fn_missing": 1,
+      "matched": [],
+      "missing": [
+        {
+          "snomed_code": "314529007",
+          "display": "Medication review due"
+        }
+      ],
+      "spurious": [
+        {
+          "name": "Medication review due (SNOMED: 314529007)"
+        }
+      ]
+    },
+    "medications": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 0.3333,
+    "recall": 0.3333,
+    "f1": 0.5
+  }
+}

@@ -1,0 +1,871 @@
+Kathey482 McKenzie376
+=====================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              F
+Age:                 DECEASED
+Birth Date:          1929-04-18
+Marital Status:      S
+--------------------------------------------------------------------------------
+ALLERGIES:
+  1929-12-09 -            : Shellfish (substance)
+  1929-12-09 -            : Aspirin
+  1929-12-09 -            : Lisinopril
+  1929-12-09 -            : Animal dander (substance)
+  1929-12-09 -            : Allergic disposition (finding)
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-02-23[CURRENT] : Alteplase 100 MG Injection
+  2025-01-02[CURRENT] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2025-01-02[CURRENT] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2023-12-28[STOPPED] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2023-12-28[STOPPED] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2022-12-22[STOPPED] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2022-12-22[STOPPED] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2021-12-16[STOPPED] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2021-12-16[STOPPED] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2020-12-10[STOPPED] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2020-12-10[STOPPED] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2019-12-05[STOPPED] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2019-12-05[STOPPED] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2019-06-27[STOPPED] : Acetaminophen 325 MG Oral Tablet
+  2018-11-29[STOPPED] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2018-11-29[STOPPED] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2017-11-23[STOPPED] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2017-11-23[STOPPED] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2017-01-12[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2016-12-29[STOPPED] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2016-12-29[STOPPED] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2016-11-17[STOPPED] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2016-11-17[STOPPED] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2015-11-26[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2015-11-12[STOPPED] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2015-11-12[STOPPED] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2014-11-06[STOPPED] : Alendronic acid 10 MG Oral Tablet for Osteoporosis (disorder)
+  2014-11-06[STOPPED] : losartan potassium 25 MG Oral Tablet for Essential hypertension (disorder)
+  2002-09-05[CURRENT] : Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  2002-09-05[CURRENT] : 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  2002-09-05[CURRENT] : Simvastatin 20 MG Oral Tablet
+  2002-09-05[CURRENT] : Clopidogrel 75 MG Oral Tablet
+  1961-07-06[CURRENT] : Vitamin B12 5 MG/ML Injectable Solution
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-02-23 - 2025-02-23 : Cerebrovascular accident (disorder)
+  2025-01-02 -            : Victim of intimate partner abuse (finding)
+  2025-01-02 -            : Unemployed (finding)
+  2023-12-28 - 2025-01-02 : Limited social contact (finding)
+  2022-12-22 - 2025-01-02 : Full-time employment (finding)
+  2021-12-16 -            : Stress (finding)
+  2021-12-16 - 2022-12-22 : Limited social contact (finding)
+  2021-12-16 - 2022-12-22 : Part-time employment (finding)
+  2020-12-10 - 2021-12-16 : Full-time employment (finding)
+  2020-12-10 - 2025-01-02 : Medication review due (situation)
+  2019-12-05 - 2020-12-10 : Not in labor force (finding)
+  2019-06-27 - 2019-07-31 : Sprain of ankle (disorder)
+  2019-06-27 - 2019-07-31 : Sprain (morphologic abnormality)
+  2018-11-29 - 2018-12-13 : Gingivitis (disorder)
+  2018-11-29 - 2020-12-10 : Stress (finding)
+  2017-11-23 - 2017-12-07 : Gingivitis (disorder)
+  2017-11-23 - 2019-12-05 : Full-time employment (finding)
+  2017-10-07 - 2017-10-29 : Sinusitis (disorder)
+  2017-01-05 - 2017-01-16 : Acute viral pharyngitis (disorder)
+  2016-12-29 - 2017-11-23 : Part-time employment (finding)
+  2016-12-01 - 2016-12-01 : Primary dental caries (disorder)
+  2015-11-26 - 2015-11-26 : Primary dental caries (disorder)
+  2015-11-12 - 2015-11-26 : Gingivitis (disorder)
+  2015-11-12 - 2016-11-17 : Limited social contact (finding)
+  2015-11-12 - 2019-12-05 : Medication review due (situation)
+  2014-11-06 - 2015-11-12 : Stress (finding)
+  2012-10-25 - 2016-12-29 : Full-time employment (finding)
+  2005-10-06 -            : Loss of teeth (disorder)
+  2002-09-10 -            : Abnormal findings diagnostic imaging heart+coronary circulat (finding)
+  2002-08-29 -            : Ischemic heart disease (disorder)
+  2000-08-17 -            : Essential hypertension (disorder)
+  1999-08-12 -            : Osteoporosis (disorder)
+  1969-11-11 -            : Past pregnancy history of miscarriage (situation)
+  1966-07-07 -            : Has a criminal record (finding)
+  1960-06-30 -            : Body mass index 30+ - obesity (finding)
+  1947-06-12 -            : Educated to high school level (finding)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2019-06-27[STOPPED] : Physiotherapy care plan (record artifact)
+                         Reason: Sprain of ankle (disorder)
+                         Activity: Rest, ice, compression and elevation treatment program (regime/therapy)
+                         Activity: Stretching exercises (regime/therapy)
+  2000-08-17[CURRENT] : Lifestyle education regarding hypertension (procedure)
+                         Reason: Essential hypertension (disorder)
+                         Activity: Prescribed activity/exercise education (procedure)
+                         Activity: Counseling about alcohol consumption (procedure)
+                         Activity: Dietary Approaches to Stop Hypertension diet (regime/therapy)
+                         Activity: Smoking cessation education (procedure)
+  1929-11-25[CURRENT] : Self-care interventions (procedure)
+                         Activity: Food allergy diet (finding)
+                         Activity: Allergy education (procedure)
+                         Activity: Allergy education (procedure)
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-03-20 : U.S. standard certificate of death - 2003 revision
+           - Cause of Death [US Standard Certificate of Death] Cerebrovascular accident (disorder) 
+  2025-01-02 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2025-01-02 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2025-01-02 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       2.0 {score}
+  2025-01-02 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 182.2 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 114.8 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 104.8 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 54.4 mg/dL
+  2023-12-28 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2023-12-28 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2023-12-28 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2023-12-28 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       124.0 {#}
+           - Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2022-12-22 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    0.0 {score}
+  2022-12-22 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2021-12-16 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2021-12-16 : PHQ-9 quick depression assessment panel [Reported.PHQ]
+           - Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 23.0 {score}
+  2021-12-16 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 5.0 {score}
+  2021-12-16 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       89.0 {#}
+           - Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2021-12-16 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 5.0 {score}
+  2021-12-16 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 7.1 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.1 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        12.5 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 40.8 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 83.6 fL
+           - MCH [Entitic mass] by Automated count    28.4 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.0 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 39.3 fL
+           - Platelets [#/volume] in Blood by Automated count 273.9 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 166.1 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 9.8 fL
+  2021-12-16 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 156.6 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 112.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 77.4 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 56.7 mg/dL
+  2020-12-10 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    0.0 {score}
+  2020-12-10 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2020-12-10 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2020-12-10 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       51.0 {#}
+           - Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2020-12-10 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2019-12-05 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2019-12-05 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2018-11-29 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2018-11-29 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       101.0 {#}
+           - Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2018-11-29 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 203.5 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 103.1 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 139.0 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 43.8 mg/dL
+  2017-11-23 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       23.0 {#}
+           - Fall risk level [Morse Fall Scale]       Low Risk (MFS Score 0 - 24) 
+  2016-12-29 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2016-12-29 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2016-12-29 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       32.0 {#}
+           - Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2016-12-29 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 9.0 {score}
+  2016-11-17 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    2.0 {score}
+  2016-11-17 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2016-11-17 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       34.0 {#}
+           - Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2016-11-17 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 8.9 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.6 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        17.3 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 45.0 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 94.0 fL
+           - MCH [Entitic mass] by Automated count    30.6 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.2 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 39.7 fL
+           - Platelets [#/volume] in Blood by Automated count 378.7 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 221.3 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.4 fL
+  2015-11-12 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    2.0 {score}
+  2015-11-12 : PHQ-9 quick depression assessment panel [Reported.PHQ]
+           - Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 10.0 {score}
+  2015-11-12 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 4.0 {score}
+  2015-11-12 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 151.5 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 137.3 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 77.1 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 46.9 mg/dL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-03-20 : Cause of Death [US Standard Certificate of Death] Cerebrovascular accident (disorder) 
+  2025-01-02 : Total score [DAST-10]                    1.0 {score}
+  2025-01-02 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2025-01-02 : Total score [HARK]                       2.0 {score}
+  2025-01-02 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Quite a bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 101208 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Unemployed 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  587 Lakin Route 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 4.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    I choose not to answer this question 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2025-01-02 : Tobacco smoking status                   Ex-smoker (finding) 
+  2025-01-02 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 54.4 mg/dL
+  2025-01-02 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 104.8 mg/dL
+  2025-01-02 : Triglyceride [Mass/volume] in Serum or Plasma 114.8 mg/dL
+  2025-01-02 : Cholesterol [Mass/volume] in Serum or Plasma 182.2 mg/dL
+  2025-01-02 : Respiratory rate                         15.0 /min
+  2025-01-02 : Heart rate                               96.0 /min
+  2025-01-02 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 95.0 mm[Hg]
+           - Systolic Blood Pressure                  129.0 mm[Hg]
+  2025-01-02 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2025-01-02 : Body Weight                              77.1 kg
+  2025-01-02 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2025-01-02 : Body Height                              165.7 cm
+  2023-12-28 : Total score [DAST-10]                    1.0 {score}
+  2023-12-28 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2023-12-28 : Total score [HARK]                       0.0 {score}
+  2023-12-28 : Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2023-12-28 : Fall risk total [Morse Fall Scale]       124.0 {#}
+  2023-12-28 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             I choose not to answer this question 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 1 or 2 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 101208 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  587 Lakin Route 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 4.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2023-12-28 : Tobacco smoking status                   Ex-smoker (finding) 
+  2023-12-28 : Respiratory rate                         12.0 /min
+  2023-12-28 : Heart rate                               95.0 /min
+  2023-12-28 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 87.0 mm[Hg]
+           - Systolic Blood Pressure                  130.0 mm[Hg]
+  2023-12-28 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2023-12-28 : Body Weight                              77.1 kg
+  2023-12-28 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2023-12-28 : Body Height                              165.7 cm
+  2022-12-22 : Total score [DAST-10]                    0.0 {score}
+  2022-12-22 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2022-12-22 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Utilities 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 101208 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  587 Lakin Route 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 4.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2022-12-22 : Tobacco smoking status                   Ex-smoker (finding) 
+  2022-12-22 : Respiratory rate                         13.0 /min
+  2022-12-22 : Heart rate                               75.0 /min
+  2022-12-22 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 96.0 mm[Hg]
+           - Systolic Blood Pressure                  127.0 mm[Hg]
+  2022-12-22 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2022-12-22 : Body Weight                              77.1 kg
+  2022-12-22 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2022-12-22 : Body Height                              165.7 cm
+  2021-12-16 : Total score [DAST-10]                    1.0 {score}
+  2021-12-16 : Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 23.0 {score}
+  2021-12-16 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 5.0 {score}
+  2021-12-16 : Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2021-12-16 : Fall risk total [Morse Fall Scale]       89.0 {#}
+  2021-12-16 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 5.0 {score}
+  2021-12-16 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Quite a bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 1 or 2 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 101208 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  587 Lakin Route 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 4.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2021-12-16 : Tobacco smoking status                   Ex-smoker (finding) 
+  2021-12-16 : Platelet [Entitic mean volume] in Blood by Automated count 9.8 fL
+  2021-12-16 : Platelet distribution width [Entitic volume] in Blood by Automated count 166.1 fL
+  2021-12-16 : Platelets [#/volume] in Blood by Automated count 273.9 10*3/uL
+  2021-12-16 : Erythrocyte [DistWidth] in Blood by Automated count 39.3 fL
+  2021-12-16 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.0 g/dL
+  2021-12-16 : MCH [Entitic mass] by Automated count    28.4 pg
+  2021-12-16 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 83.6 fL
+  2021-12-16 : Hematocrit [Volume Fraction] of Blood by Automated count 40.8 %
+  2021-12-16 : Hemoglobin [Mass/volume] in Blood        12.5 g/dL
+  2021-12-16 : Erythrocytes [#/volume] in Blood by Automated count 4.1 10*6/uL
+  2021-12-16 : Leukocytes [#/volume] in Blood by Automated count 7.1 10*3/uL
+  2021-12-16 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 56.7 mg/dL
+  2021-12-16 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 77.4 mg/dL
+  2021-12-16 : Triglyceride [Mass/volume] in Serum or Plasma 112.4 mg/dL
+  2021-12-16 : Cholesterol [Mass/volume] in Serum or Plasma 156.6 mg/dL
+  2021-12-16 : Respiratory rate                         15.0 /min
+  2021-12-16 : Heart rate                               83.0 /min
+  2021-12-16 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 94.0 mm[Hg]
+           - Systolic Blood Pressure                  129.0 mm[Hg]
+  2021-12-16 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2021-12-16 : Body Weight                              77.1 kg
+  2021-12-16 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2021-12-16 : Body Height                              165.7 cm
+  2020-12-10 : Total score [AUDIT-C]                    0.0 {score}
+  2020-12-10 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2020-12-10 : Total score [HARK]                       0.0 {score}
+  2020-12-10 : Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2020-12-10 : Fall risk total [Morse Fall Scale]       51.0 {#}
+  2020-12-10 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2020-12-10 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 101208 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  587 Lakin Route 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 4.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2020-12-10 : Tobacco smoking status                   Ex-smoker (finding) 
+  2020-12-10 : Respiratory rate                         14.0 /min
+  2020-12-10 : Heart rate                               64.0 /min
+  2020-12-10 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 95.0 mm[Hg]
+           - Systolic Blood Pressure                  123.0 mm[Hg]
+  2020-12-10 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2020-12-10 : Body Weight                              77.1 kg
+  2020-12-10 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2020-12-10 : Body Height                              165.7 cm
+  2019-12-05 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2019-12-05 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2019-12-05 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Quite a bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 101208 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Otherwise unemployed but not seeking work (ex: student, retired, disabled, unpaid primary care giver) 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  587 Lakin Route 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 4.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2019-12-05 : Tobacco smoking status                   Ex-smoker (finding) 
+  2019-12-05 : Respiratory rate                         14.0 /min
+  2019-12-05 : Heart rate                               87.0 /min
+  2019-12-05 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 94.0 mm[Hg]
+           - Systolic Blood Pressure                  125.0 mm[Hg]
+  2019-12-05 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2019-12-05 : Body Weight                              77.1 kg
+  2019-12-05 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2019-12-05 : Body Height                              165.7 cm
+  2018-11-29 : Total score [DAST-10]                    1.0 {score}
+  2018-11-29 : Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2018-11-29 : Fall risk total [Morse Fall Scale]       101.0 {#}
+  2018-11-29 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 101208 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  587 Lakin Route 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 4.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2018-11-29 : Tobacco smoking status                   Ex-smoker (finding) 
+  2018-11-29 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 43.8 mg/dL
+  2018-11-29 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 139.0 mg/dL
+  2018-11-29 : Triglyceride [Mass/volume] in Serum or Plasma 103.1 mg/dL
+  2018-11-29 : Cholesterol [Mass/volume] in Serum or Plasma 203.5 mg/dL
+  2018-11-29 : Respiratory rate                         14.0 /min
+  2018-11-29 : Heart rate                               79.0 /min
+  2018-11-29 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 94.0 mm[Hg]
+           - Systolic Blood Pressure                  127.0 mm[Hg]
+  2018-11-29 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2018-11-29 : Body Weight                              77.1 kg
+  2018-11-29 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2018-11-29 : Body Height                              165.7 cm
+  2017-11-23 : Fall risk level [Morse Fall Scale]       Low Risk (MFS Score 0 - 24) 
+  2017-11-23 : Fall risk total [Morse Fall Scale]       23.0 {#}
+  2017-11-23 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 101208 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  587 Lakin Route 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 4.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2017-11-23 : Tobacco smoking status                   Ex-smoker (finding) 
+  2017-11-23 : Respiratory rate                         13.0 /min
+  2017-11-23 : Heart rate                               97.0 /min
+  2017-11-23 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 90.0 mm[Hg]
+           - Systolic Blood Pressure                  131.0 mm[Hg]
+  2017-11-23 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2017-11-23 : Body Weight                              77.1 kg
+  2017-11-23 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2017-11-23 : Body Height                              165.7 cm
+  2017-01-05 : Body temperature                         37.9 Cel
+  2016-12-29 : Total score [AUDIT-C]                    1.0 {score}
+  2016-12-29 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2016-12-29 : Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2016-12-29 : Fall risk total [Morse Fall Scale]       32.0 {#}
+  2016-12-29 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 9.0 {score}
+  2016-12-29 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 101208 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  587 Lakin Route 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 4.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2016-12-29 : Tobacco smoking status                   Ex-smoker (finding) 
+  2016-12-29 : Respiratory rate                         14.0 /min
+  2016-12-29 : Heart rate                               87.0 /min
+  2016-12-29 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 90.0 mm[Hg]
+           - Systolic Blood Pressure                  131.0 mm[Hg]
+  2016-12-29 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2016-12-29 : Body Weight                              77.1 kg
+  2016-12-29 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2016-12-29 : Body Height                              165.7 cm
+  2016-11-17 : Total score [AUDIT-C]                    2.0 {score}
+  2016-11-17 : Total score [HARK]                       0.0 {score}
+  2016-11-17 : Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2016-11-17 : Fall risk total [Morse Fall Scale]       34.0 {#}
+  2016-11-17 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 101208 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  587 Lakin Route 
+           - Are you worried about losing your housing [PRAPARE] I choose not to answer this question 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 4.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2016-11-17 : Tobacco smoking status                   Ex-smoker (finding) 
+  2016-11-17 : Platelet [Entitic mean volume] in Blood by Automated count 10.4 fL
+  2016-11-17 : Platelet distribution width [Entitic volume] in Blood by Automated count 221.3 fL
+  2016-11-17 : Platelets [#/volume] in Blood by Automated count 378.7 10*3/uL
+  2016-11-17 : Erythrocyte [DistWidth] in Blood by Automated count 39.7 fL
+  2016-11-17 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.2 g/dL
+  2016-11-17 : MCH [Entitic mass] by Automated count    30.6 pg
+  2016-11-17 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 94.0 fL
+  2016-11-17 : Hematocrit [Volume Fraction] of Blood by Automated count 45.0 %
+  2016-11-17 : Hemoglobin [Mass/volume] in Blood        17.3 g/dL
+  2016-11-17 : Erythrocytes [#/volume] in Blood by Automated count 4.6 10*6/uL
+  2016-11-17 : Leukocytes [#/volume] in Blood by Automated count 8.9 10*3/uL
+  2016-11-17 : Respiratory rate                         13.0 /min
+  2016-11-17 : Heart rate                               98.0 /min
+  2016-11-17 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 96.0 mm[Hg]
+           - Systolic Blood Pressure                  121.0 mm[Hg]
+  2016-11-17 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2016-11-17 : Body Weight                              77.1 kg
+  2016-11-17 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2016-11-17 : Body Height                              165.7 cm
+  2015-11-12 : Total score [AUDIT-C]                    2.0 {score}
+  2015-11-12 : Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 10.0 {score}
+  2015-11-12 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 4.0 {score}
+  2015-11-12 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 1 or 2 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 101208 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  587 Lakin Route 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 4.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2015-11-12 : Tobacco smoking status                   Ex-smoker (finding) 
+  2015-11-12 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 46.9 mg/dL
+  2015-11-12 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 77.1 mg/dL
+  2015-11-12 : Triglyceride [Mass/volume] in Serum or Plasma 137.3 mg/dL
+  2015-11-12 : Cholesterol [Mass/volume] in Serum or Plasma 151.5 mg/dL
+  2015-11-12 : Respiratory rate                         14.0 /min
+  2015-11-12 : Heart rate                               71.0 /min
+  2015-11-12 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 94.0 mm[Hg]
+           - Systolic Blood Pressure                  126.0 mm[Hg]
+  2015-11-12 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2015-11-12 : Body Weight                              77.1 kg
+  2015-11-12 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2015-11-12 : Body Height                              165.7 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-03-13 : Hospice care (regime/therapy)
+  2025-03-12 : Hospice care (regime/therapy)
+  2025-03-11 : Hospice care (regime/therapy)
+  2025-03-10 : Hospice care (regime/therapy)
+  2025-03-09 : Hospice care (regime/therapy)
+  2025-03-08 : Hospice care (regime/therapy)
+  2025-03-07 : Hospice care (regime/therapy)
+  2025-03-06 : Hospice care (regime/therapy)
+  2025-03-06 : Development of individualized plan of care (procedure)
+  2025-03-06 : Initial patient assessment (procedure)
+  2025-03-06 : Notifications (procedure)
+  2025-03-06 : Certification procedure (procedure)
+  2025-02-23 : Percutaneous mechanical thrombectomy of portal vein using fluoroscopic guidance with contrast (procedure)
+  2025-02-23 : Echocardiography (procedure)
+  2025-01-02 : Screening for drug abuse (procedure)
+  2025-01-02 : Assessment of substance use (procedure)
+  2025-01-02 : Depression screening (procedure)
+  2025-01-02 : Depression screening (procedure)
+  2025-01-02 : Screening for domestic abuse (procedure)
+  2025-01-02 : Assessment of health and social care needs (procedure)
+  2025-01-02 : Medication reconciliation (procedure)
+  2024-01-11 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2024-01-11 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2024-01-11 : Dental plain X-ray bitewing (procedure)
+  2024-01-11 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2024-01-11 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2024-01-11 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2024-01-11 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2023-12-28 : Patient referral for dental care (procedure)
+  2023-12-28 : Screening for drug abuse (procedure)
+  2023-12-28 : Assessment of substance use (procedure)
+  2023-12-28 : Depression screening (procedure)
+  2023-12-28 : Depression screening (procedure)
+  2023-12-28 : Screening for domestic abuse (procedure)
+  2023-12-28 : Assessment using Morse Fall Scale (procedure)
+  2023-12-28 : Assessment of health and social care needs (procedure)
+  2022-12-22 : Screening for drug abuse (procedure)
+  2022-12-22 : Assessment of substance use (procedure)
+  2022-12-22 : Depression screening (procedure)
+  2022-12-22 : Depression screening (procedure)
+  2022-12-22 : Assessment of health and social care needs (procedure)
+  2021-12-16 : Screening for drug abuse (procedure)
+  2021-12-16 : Assessment of substance use (procedure)
+  2021-12-16 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2021-12-16 : Depression screening (procedure)
+  2021-12-16 : Depression screening (procedure)
+  2021-12-16 : Assessment using Morse Fall Scale (procedure)
+  2021-12-16 : Assessment of anxiety (procedure)
+  2021-12-16 : Assessment of health and social care needs (procedure)
+  2020-12-24 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2020-12-24 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2020-12-24 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2020-12-24 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2020-12-24 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2020-12-24 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2020-12-10 : Patient referral for dental care (procedure)
+  2020-12-10 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2020-12-10 : Assessment of substance use (procedure)
+  2020-12-10 : Depression screening (procedure)
+  2020-12-10 : Depression screening (procedure)
+  2020-12-10 : Screening for domestic abuse (procedure)
+  2020-12-10 : Assessment using Morse Fall Scale (procedure)
+  2020-12-10 : Assessment of anxiety (procedure)
+  2020-12-10 : Assessment of health and social care needs (procedure)
+  2019-12-12 : Fitting of denture (procedure) for Loss of teeth (disorder)
+  2019-12-05 : Depression screening (procedure)
+  2019-12-05 : Depression screening (procedure)
+  2019-12-05 : Assessment of anxiety (procedure)
+  2019-12-05 : Assessment of health and social care needs (procedure)
+  2019-12-05 : Medication reconciliation (procedure)
+  2019-11-15 : Take oral or dental impression (procedure) for Loss of teeth (disorder)
+  2019-11-15 : Dental plain X-ray bitewing (procedure)
+  2019-11-15 : Dental consultation and report (procedure) for Loss of teeth (disorder)
+  2018-12-13 : Oral health education (procedure) for Gingivitis (disorder)
+  2018-12-13 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2018-12-13 : Dental plain X-ray bitewing (procedure)
+  2018-12-13 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-12-13 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-12-13 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2018-12-13 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2018-11-29 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2018-11-29 : Screening for drug abuse (procedure)
+  2018-11-29 : Assessment of substance use (procedure)
+  2018-11-29 : Assessment using Morse Fall Scale (procedure)
+  2018-11-29 : Assessment of health and social care needs (procedure)
+  2017-12-07 : Oral health education (procedure) for Gingivitis (disorder)
+  2017-12-07 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2017-12-07 : Dental plain X-ray bitewing (procedure)
+  2017-12-07 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2017-12-07 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2017-12-07 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2017-12-07 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2017-11-23 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2017-11-23 : Assessment using Morse Fall Scale (procedure)
+  2017-11-23 : Assessment of health and social care needs (procedure)
+  2017-01-12 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2017-01-12 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2017-01-12 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2017-01-12 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2017-01-12 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2017-01-12 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2017-01-12 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2016-12-29 : Patient referral for dental care (procedure)
+  2016-12-29 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2016-12-29 : Assessment of substance use (procedure)
+  2016-12-29 : Depression screening (procedure)
+  2016-12-29 : Depression screening (procedure)
+  2016-12-29 : Assessment using Morse Fall Scale (procedure)
+  2016-12-29 : Assessment of anxiety (procedure)
+  2016-12-29 : Assessment of health and social care needs (procedure)
+  2016-12-01 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2016-12-01 : Restoration of tooth with coverage of all cusps using dental filling material (procedure) for Primary dental caries (disorder)
+  2016-12-01 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2016-12-01 : Dental plain X-ray bitewing (procedure)
+  2016-12-01 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2016-12-01 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2016-12-01 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2016-12-01 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2016-11-17 : Patient referral for dental care (procedure)
+  2016-11-17 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2016-11-17 : Assessment of substance use (procedure)
+  2016-11-17 : Screening for domestic abuse (procedure)
+  2016-11-17 : Assessment using Morse Fall Scale (procedure)
+  2016-11-17 : Assessment of health and social care needs (procedure)
+  2015-11-26 : Oral health education (procedure) for Gingivitis (disorder)
+  2015-11-26 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2015-11-26 : Restoration of tooth with coverage of all cusps using dental filling material (procedure) for Primary dental caries (disorder)
+  2015-11-26 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2015-11-26 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2015-11-26 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2015-11-26 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2015-11-26 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2015-11-12 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2015-11-12 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2015-11-12 : Assessment of substance use (procedure)
+  2015-11-12 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2015-11-12 : Depression screening (procedure)
+  2015-11-12 : Depression screening (procedure)
+  2015-11-12 : Assessment of health and social care needs (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-01-02 : Influenza, split virus, trivalent, PF
+  2023-12-28 : Influenza, split virus, trivalent, PF
+  2022-12-22 : Influenza, split virus, trivalent, PF
+  2021-12-16 : Influenza, split virus, trivalent, PF
+  2021-12-02 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2021-11-04 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2020-12-10 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2020-12-10 : Influenza, split virus, trivalent, PF
+  2019-12-05 : Influenza, split virus, trivalent, PF
+  2018-11-29 : Influenza, split virus, trivalent, PF
+  2017-11-23 : Influenza, split virus, trivalent, PF
+  2016-11-17 : Influenza, split virus, trivalent, PF
+  2015-11-12 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-03-20 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC : Encounter for Cerebrovascular accident (disorder)
+2025-03-06 (Dr. Lael572 Kris249) : Encounter at KINDRED  HOSPICE
+2025-02-23 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Cerebrovascular accident (disorder)
+2025-01-02 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2024-01-11 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Patient referral for dental care (procedure)
+2023-12-28 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2022-12-22 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2021-12-16 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2021-12-02 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION
+2021-11-04 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION
+2020-12-24 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Patient referral for dental care (procedure)
+2020-12-10 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2019-12-12 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Loss of teeth (disorder)
+2019-12-05 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2019-11-15 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Loss of teeth (disorder)
+2019-06-27 (Dr. Maude482 Veum823) : Encounter at KINDRED AT HOME : Encounter for Sprain (morphologic abnormality)
+2018-12-13 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Gingivitis (disorder)
+2018-11-29 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2017-12-07 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Gingivitis (disorder)
+2017-11-23 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2017-10-07 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Sinusitis (disorder)
+2017-01-12 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Patient referral for dental care (procedure)
+2017-01-05 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Acute viral pharyngitis (disorder)
+2016-12-29 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION
+2016-12-01 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Patient referral for dental care (procedure)
+2016-11-17 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2015-11-26 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Gingivitis (disorder)
+2015-11-12 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2014-11-06 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2012-10-25 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2005-10-06 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Loss of teeth (disorder)
+2002-09-10 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Ischemic heart disease (disorder)
+2002-08-29 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+2000-08-17 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+1999-08-12 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+1969-11-11 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Tubal pregnancy (disorder)
+1966-07-07 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+1961-07-06 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Anemia (disorder)
+1960-06-30 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+1947-06-12 (Dr. Cody889 Ratke343) : Encounter at HEALTHFIRST FAMILY CARE CENTER INC
+1929-12-09 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Allergic disposition (finding)
+1929-11-25 (Dr. Tabatha105 Roob72) : Encounter at STEWARD ST. ANNES HOSPITAL CORPORATION : Encounter for Shellfish (substance)
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2024-01-11 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2019-11-15 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2018-12-13 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2017-12-07 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2016-12-01 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2005-10-06 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+--------------------------------------------------------------------------------

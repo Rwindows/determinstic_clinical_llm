@@ -1,0 +1,582 @@
+Elsy53 Kuphal363
+================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              F
+Age:                 22
+Birth Date:          2003-05-11
+Marital Status:      S
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2024-04-03[STOPPED] : {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day]
+  2022-11-18[STOPPED] : nitrofurantoin, macrocrystals 25 MG / nitrofurantoin, monohydrate 75 MG Oral Capsule for Acute infective cystitis (disorder)
+  2022-11-18[STOPPED] : amoxicillin 500 MG / clavulanate 125 MG Oral Tablet for Acute infective cystitis (disorder)
+  2022-07-24[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2019-04-30[STOPPED] : {5 (dienogest 2 MG / estradiol valerate 2 MG Oral Tablet) / 17 (dienogest 3 MG / estradiol valerate 2 MG Oral Tablet) / 2 (estradiol valerate 1 MG Oral Tablet) / 2 (estradiol valerate 3 MG Oral Tablet) / 2 (inert ingredients 1 MG Oral Tablet) } Pack [Natazia 28 Day]
+  2017-08-09[STOPPED] : Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution for Acute bronchitis (disorder)
+  2016-07-11[STOPPED] : Acetaminophen 325 MG Oral Tablet
+  2016-06-19[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-07-13 -            : Full-time employment (finding)
+  2022-11-18 - 2022-11-19 : Acute infective cystitis (disorder)
+  2022-07-10 - 2025-07-13 : Part-time employment (finding)
+  2022-07-10 - 2025-07-13 : Medication review due (situation)
+  2021-08-12 - 2021-09-02 : Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder)
+  2021-08-12 - 2021-09-02 : Loss of taste (finding)
+  2021-08-12 - 2021-09-02 : Fever (finding)
+  2021-08-12 - 2021-09-02 : Fatigue (finding)
+  2021-08-12 - 2021-09-02 : Sputum finding (finding)
+  2021-08-12 - 2021-09-02 : Cough (finding)
+  2021-08-12 - 2021-08-12 : Suspected disease caused by Severe acute respiratory coronavirus 2 (situation)
+  2021-07-04 - 2025-07-13 : Stress (finding)
+  2021-07-04 - 2022-07-10 : Limited social contact (finding)
+  2021-07-04 - 2022-07-10 : Full-time employment (finding)
+  2021-07-04 -            : Received higher education (finding)
+  2020-12-13 - 2021-01-15 : Normal pregnancy (finding)
+  2020-06-28 - 2020-07-12 : Gingivitis (disorder)
+  2020-06-28 - 2021-07-04 : Medication review due (situation)
+  2018-06-17 - 2018-07-01 : Gingivitis (disorder)
+  2017-08-09 - 2017-08-17 : Acute bronchitis (disorder)
+  2017-07-31 - 2017-08-13 : Acute viral pharyngitis (disorder)
+  2016-07-11 - 2016-09-11 : Fracture of forearm (disorder)
+  2016-07-11 - 2016-09-11 : Fracture of bone (disorder)
+  2016-06-19 - 2016-06-19 : Primary dental caries (disorder)
+  2016-06-05 - 2016-06-19 : Gingivitis (disorder)
+  2016-06-05 - 2019-06-23 : Medication review due (situation)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2021-08-12[STOPPED] : Infectious disease care plan (record artifact)
+                         Activity: Airborne precautions (procedure)
+                         Activity: Isolation of infected patient (procedure)
+  2021-08-12[STOPPED] : Infectious disease care plan (record artifact)
+                         Activity: Airborne precautions (procedure)
+                         Activity: Personal protective equipment (physical object)
+  2017-08-09[STOPPED] : Respiratory therapy (procedure)
+                         Activity: Recommendation to avoid exercise (procedure)
+                         Activity: Deep breathing and coughing exercises (regime/therapy)
+  2016-07-11[STOPPED] : Fracture care (regime/therapy)
+                         Reason: Fracture of forearm (disorder)
+                         Activity: Recommendation to rest (procedure)
+                         Activity: Physical activity target light exercise (finding)
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-07-13 : PHQ-9 quick depression assessment panel [Reported.PHQ]
+           - Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 3.0 {score}
+  2025-07-13 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 5.0 {score}
+  2025-07-13 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2025-07-13 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 7.6 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.1 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        15.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 49.8 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 84.4 fL
+           - MCH [Entitic mass] by Automated count    29.2 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.9 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 42.1 fL
+           - Platelets [#/volume] in Blood by Automated count 319.4 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 326.4 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.5 fL
+  2022-11-18 : Urinalysis macro (dipstick) panel - Urine
+           - Glucose [Mass/volume] in Urine by Test strip 10.9 mg/dL
+           - Ketones [Presence] in Urine by Test strip Urine ketones not detected (finding) {nominal}
+           - Specific gravity of Urine by Test strip  1.0 {nominal}
+           - pH of Urine by Test strip                6.8 pH
+           - Protein [Mass/volume] in Urine by Test strip 10.3 mg/dL
+           - Nitrite [Presence] in Urine by Test strip Nitrite detected in urine (finding) {nominal}
+           - Hemoglobin [Presence] in Urine by Test strip Urine blood test = + (finding) {nominal}
+           - Leukocyte esterase [Presence] in Urine by Test strip Urine leukocyte test one plus (finding) {nominal}
+           - Leukocytes [#/area] in Urine sediment by Microscopy high power field 39.0 /[HPF]
+           - Erythrocytes [#/area] in Urine sediment by Microscopy high power field 2.8 /[HPF]
+           - Epithelial cells [#/area] in Urine sediment by Microscopy high power field 2.7 /[HPF]
+           - Casts [Presence] in Urine sediment by Light microscopy Urine microscopy: no casts (finding) {nominal}
+           - Mucus [Presence] in Urine sediment by Light microscopy Mucus in urine (finding) {nominal}
+           - Bacteria [#/area] in Urine sediment by Microscopy high power field Finding of presence of bacteria (finding) {nominal}
+  2022-11-18 : Urinalysis macro (dipstick) panel - Urine
+           - Glucose [Mass/volume] in Urine by Test strip 0.1 mg/dL
+           - Ketones [Presence] in Urine by Test strip Urine ketones not detected (finding) {nominal}
+           - Specific gravity of Urine by Test strip  1.0 {nominal}
+           - pH of Urine by Test strip                6.7 pH
+           - Protein [Mass/volume] in Urine by Test strip 1.0 mg/dL
+           - Nitrite [Presence] in Urine by Test strip Nitrite detected in urine (finding) {nominal}
+           - Hemoglobin [Presence] in Urine by Test strip Urine blood test = + (finding) {nominal}
+           - Leukocyte esterase [Presence] in Urine by Test strip Urine leukocyte test one plus (finding) {nominal}
+           - Leukocytes [#/area] in Urine sediment by Microscopy high power field 20.4 /[HPF]
+           - Erythrocytes [#/area] in Urine sediment by Microscopy high power field 2.8 /[HPF]
+           - Epithelial cells [#/area] in Urine sediment by Microscopy high power field 0.2 /[HPF]
+           - Casts [Presence] in Urine sediment by Light microscopy Urine microscopy: no casts (finding) {nominal}
+           - Mucus [Presence] in Urine sediment by Light microscopy Mucus in urine (finding) {nominal}
+           - Bacteria [#/area] in Urine sediment by Microscopy high power field Finding of presence of bacteria (finding) {nominal}
+  2022-07-10 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2022-07-10 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2021-08-12 : SARS-CoV-2 (COVID-19) RNA panel - Respiratory system specimen by NAA with probe detection
+           - SARS-CoV-2 (COVID-19) RNA panel - Respiratory system specimen by NAA with probe detection Detected (qualifier value) 
+  2021-08-12 : Respiratory pathogens DNA and RNA panel - Respiratory system specimen by NAA with probe detection
+           - Influenza virus A RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Influenza virus B RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Respiratory syncytial virus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Parainfluenza virus 1 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Parainfluenza virus 2 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Parainfluenza virus 3 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Rhinovirus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Human metapneumovirus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Adenovirus A+B+C+D+E DNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-07-04 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2021-07-04 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2021-07-04 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2020-06-28 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2019-06-23 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2019-06-23 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 8.7 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.0 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        14.7 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 49.3 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 89.6 fL
+           - MCH [Entitic mass] by Automated count    27.3 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.7 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 44.3 fL
+           - Platelets [#/volume] in Blood by Automated count 333.3 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 393.1 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.3 fL
+  2018-06-17 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2018-06-17 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 0.0 {score}
+  2017-08-20 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2017-06-11 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2017-06-11 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2016-06-05 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-07-13 : Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 3.0 {score}
+  2025-07-13 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 5.0 {score}
+  2025-07-13 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2025-07-13 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 66853 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  317 Hintz Mall Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2025-07-13 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-07-13 : Platelet [Entitic mean volume] in Blood by Automated count 10.5 fL
+  2025-07-13 : Platelet distribution width [Entitic volume] in Blood by Automated count 326.4 fL
+  2025-07-13 : Platelets [#/volume] in Blood by Automated count 319.4 10*3/uL
+  2025-07-13 : Erythrocyte [DistWidth] in Blood by Automated count 42.1 fL
+  2025-07-13 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.9 g/dL
+  2025-07-13 : MCH [Entitic mass] by Automated count    29.2 pg
+  2025-07-13 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 84.4 fL
+  2025-07-13 : Hematocrit [Volume Fraction] of Blood by Automated count 49.8 %
+  2025-07-13 : Hemoglobin [Mass/volume] in Blood        15.6 g/dL
+  2025-07-13 : Erythrocytes [#/volume] in Blood by Automated count 5.1 10*6/uL
+  2025-07-13 : Leukocytes [#/volume] in Blood by Automated count 7.6 10*3/uL
+  2025-07-13 : Respiratory rate                         15.0 /min
+  2025-07-13 : Heart rate                               73.0 /min
+  2025-07-13 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 86.0 mm[Hg]
+           - Systolic Blood Pressure                  136.0 mm[Hg]
+  2025-07-13 : Body mass index (BMI) [Ratio]            19.6 kg/m2
+  2025-07-13 : Body Weight                              57.3 kg
+  2025-07-13 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2025-07-13 : Body Height                              170.9 cm
+  2022-11-18 : Bacteria identified in Urine by Culture  Greater than 100,000 colony forming units per mL Citrobacter freundii complex 
+  2022-11-18 : Bacteria [#/area] in Urine sediment by Microscopy high power field Finding of presence of bacteria (finding) {nominal}
+  2022-11-18 : Mucus [Presence] in Urine sediment by Light microscopy Mucus in urine (finding) {nominal}
+  2022-11-18 : Casts [Presence] in Urine sediment by Light microscopy Urine microscopy: no casts (finding) {nominal}
+  2022-11-18 : Epithelial cells [#/area] in Urine sediment by Microscopy high power field 2.7 /[HPF]
+  2022-11-18 : Erythrocytes [#/area] in Urine sediment by Microscopy high power field 2.8 /[HPF]
+  2022-11-18 : Leukocytes [#/area] in Urine sediment by Microscopy high power field 39.0 /[HPF]
+  2022-11-18 : Leukocyte esterase [Presence] in Urine by Test strip Urine leukocyte test one plus (finding) {nominal}
+  2022-11-18 : Hemoglobin [Presence] in Urine by Test strip Urine blood test = + (finding) {nominal}
+  2022-11-18 : Nitrite [Presence] in Urine by Test strip Nitrite detected in urine (finding) {nominal}
+  2022-11-18 : Protein [Mass/volume] in Urine by Test strip 10.3 mg/dL
+  2022-11-18 : pH of Urine by Test strip                6.8 pH
+  2022-11-18 : Specific gravity of Urine by Test strip  1.0 {nominal}
+  2022-11-18 : Ketones [Presence] in Urine by Test strip Urine ketones not detected (finding) {nominal}
+  2022-11-18 : Glucose [Mass/volume] in Urine by Test strip 10.9 mg/dL
+  2022-11-18 : Bacteria identified in Urine by Culture  Greater than 100,000 colony forming units per mL Escherichia coli 
+  2022-11-18 : Bacteria [#/area] in Urine sediment by Microscopy high power field Finding of presence of bacteria (finding) {nominal}
+  2022-11-18 : Mucus [Presence] in Urine sediment by Light microscopy Mucus in urine (finding) {nominal}
+  2022-11-18 : Casts [Presence] in Urine sediment by Light microscopy Urine microscopy: no casts (finding) {nominal}
+  2022-11-18 : Epithelial cells [#/area] in Urine sediment by Microscopy high power field 0.2 /[HPF]
+  2022-11-18 : Erythrocytes [#/area] in Urine sediment by Microscopy high power field 2.8 /[HPF]
+  2022-11-18 : Leukocytes [#/area] in Urine sediment by Microscopy high power field 20.4 /[HPF]
+  2022-11-18 : Leukocyte esterase [Presence] in Urine by Test strip Urine leukocyte test one plus (finding) {nominal}
+  2022-11-18 : Hemoglobin [Presence] in Urine by Test strip Urine blood test = + (finding) {nominal}
+  2022-11-18 : Nitrite [Presence] in Urine by Test strip Nitrite detected in urine (finding) {nominal}
+  2022-11-18 : Protein [Mass/volume] in Urine by Test strip 1.0 mg/dL
+  2022-11-18 : pH of Urine by Test strip                6.7 pH
+  2022-11-18 : Specific gravity of Urine by Test strip  1.0 {nominal}
+  2022-11-18 : Ketones [Presence] in Urine by Test strip Urine ketones not detected (finding) {nominal}
+  2022-11-18 : Glucose [Mass/volume] in Urine by Test strip 0.1 mg/dL
+  2022-11-18 : Body temperature                         38.4 Cel
+  2022-11-18 : Oxygen saturation in Arterial blood      99.2 %
+  2022-11-18 : Respiratory rate                         17.3 /min
+  2022-11-18 : Heart rate                               85.0 /min
+  2022-11-18 : Blood Pressure panel with all children optional
+           - Diastolic Blood Pressure                 98.1 mm[Hg]
+           - Systolic Blood Pressure                  144.8 mm[Hg]
+  2022-11-18 : Emergency severity index [ESI]           Needs 1 resource 
+  2022-07-10 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2022-07-10 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2022-07-10 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 66853 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  317 Hintz Mall Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2022-07-10 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-07-10 : Respiratory rate                         15.0 /min
+  2022-07-10 : Heart rate                               69.0 /min
+  2022-07-10 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 82.0 mm[Hg]
+           - Systolic Blood Pressure                  127.0 mm[Hg]
+  2022-07-10 : Body mass index (BMI) [Percentile] Per age and sex 8.2 %
+  2022-07-10 : Body mass index (BMI) [Ratio]            18.2 kg/m2
+  2022-07-10 : Body Weight                              53.2 kg
+  2022-07-10 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2022-07-10 : Body Height                              170.9 cm
+  2021-08-12 : SARS-CoV-2 (COVID-19) RNA panel - Respiratory system specimen by NAA with probe detection Detected (qualifier value) 
+  2021-08-12 : Adenovirus A+B+C+D+E DNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-08-12 : Human metapneumovirus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-08-12 : Rhinovirus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-08-12 : Parainfluenza virus 3 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-08-12 : Parainfluenza virus 2 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-08-12 : Parainfluenza virus 1 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-08-12 : Respiratory syncytial virus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-08-12 : Influenza virus B RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-08-12 : Influenza virus A RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-08-12 : Body Weight                              53.0 kg
+  2021-08-12 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 86.0 mm[Hg]
+           - Systolic Blood Pressure                  127.0 mm[Hg]
+  2021-08-12 : Oxygen saturation in Arterial blood      87.9 %
+  2021-08-12 : Heart rate                               139.7 /min
+  2021-08-12 : Respiratory rate                         30.7 /min
+  2021-08-12 : Body temperature                         40.8 Cel
+  2021-07-04 : Total score [DAST-10]                    1.0 {score}
+  2021-07-04 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2021-07-04 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2021-07-04 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 1 or 2 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 66853 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  317 Hintz Mall Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 6.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2021-07-04 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2021-07-04 : Respiratory rate                         16.0 /min
+  2021-07-04 : Heart rate                               87.0 /min
+  2021-07-04 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 92.0 mm[Hg]
+           - Systolic Blood Pressure                  129.0 mm[Hg]
+  2021-07-04 : Body mass index (BMI) [Percentile] Per age and sex 10.0 %
+  2021-07-04 : Body mass index (BMI) [Ratio]            18.2 kg/m2
+  2021-07-04 : Body Weight                              53.1 kg
+  2021-07-04 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2021-07-04 : Body Height                              170.7 cm
+  2020-10-18 : Pregnancy status                         Pregnant 
+  2020-06-28 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2020-06-28 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2020-06-28 : Respiratory rate                         14.0 /min
+  2020-06-28 : Heart rate                               80.0 /min
+  2020-06-28 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 81.0 mm[Hg]
+           - Systolic Blood Pressure                  133.0 mm[Hg]
+  2020-06-28 : Body mass index (BMI) [Percentile] Per age and sex 16.0 %
+  2020-06-28 : Body mass index (BMI) [Ratio]            18.4 kg/m2
+  2020-06-28 : Body Weight                              53.6 kg
+  2020-06-28 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2020-06-28 : Body Height                              170.6 cm
+  2019-06-23 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2019-06-23 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-06-23 : Platelet [Entitic mean volume] in Blood by Automated count 10.3 fL
+  2019-06-23 : Platelet distribution width [Entitic volume] in Blood by Automated count 393.1 fL
+  2019-06-23 : Platelets [#/volume] in Blood by Automated count 333.3 10*3/uL
+  2019-06-23 : Erythrocyte [DistWidth] in Blood by Automated count 44.3 fL
+  2019-06-23 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.7 g/dL
+  2019-06-23 : MCH [Entitic mass] by Automated count    27.3 pg
+  2019-06-23 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 89.6 fL
+  2019-06-23 : Hematocrit [Volume Fraction] of Blood by Automated count 49.3 %
+  2019-06-23 : Hemoglobin [Mass/volume] in Blood        14.7 g/dL
+  2019-06-23 : Erythrocytes [#/volume] in Blood by Automated count 4.0 10*6/uL
+  2019-06-23 : Leukocytes [#/volume] in Blood by Automated count 8.7 10*3/uL
+  2019-06-23 : Respiratory rate                         13.0 /min
+  2019-06-23 : Heart rate                               62.0 /min
+  2019-06-23 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 88.0 mm[Hg]
+           - Systolic Blood Pressure                  124.0 mm[Hg]
+  2019-06-23 : Body mass index (BMI) [Percentile] Per age and sex 25.9 %
+  2019-06-23 : Body mass index (BMI) [Ratio]            18.8 kg/m2
+  2019-06-23 : Body Weight                              54.4 kg
+  2019-06-23 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2019-06-23 : Body Height                              170.2 cm
+  2018-06-17 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2018-06-17 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 0.0 {score}
+  2018-06-17 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-06-17 : Respiratory rate                         16.0 /min
+  2018-06-17 : Heart rate                               99.0 /min
+  2018-06-17 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 83.0 mm[Hg]
+           - Systolic Blood Pressure                  127.0 mm[Hg]
+  2018-06-17 : Body mass index (BMI) [Percentile] Per age and sex 38.0 %
+  2018-06-17 : Body mass index (BMI) [Ratio]            19.1 kg/m2
+  2018-06-17 : Body Weight                              55.0 kg
+  2018-06-17 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2018-06-17 : Body Height                              169.6 cm
+  2017-08-20 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2017-08-20 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-08-20 : Respiratory rate                         13.0 /min
+  2017-08-20 : Heart rate                               84.0 /min
+  2017-08-20 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 85.0 mm[Hg]
+           - Systolic Blood Pressure                  123.0 mm[Hg]
+  2017-08-20 : Body mass index (BMI) [Percentile] Per age and sex 31.8 %
+  2017-08-20 : Body mass index (BMI) [Ratio]            18.2 kg/m2
+  2017-08-20 : Body Weight                              51.9 kg
+  2017-08-20 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2017-08-20 : Body Height                              168.6 cm
+  2017-07-31 : Body temperature                         37.3 Cel
+  2017-06-11 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2017-06-11 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2017-06-11 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-06-11 : Respiratory rate                         13.0 /min
+  2017-06-11 : Heart rate                               74.0 /min
+  2017-06-11 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 81.0 mm[Hg]
+           - Systolic Blood Pressure                  131.0 mm[Hg]
+  2017-06-11 : Body mass index (BMI) [Percentile] Per age and sex 33.6 %
+  2017-06-11 : Body mass index (BMI) [Ratio]            18.3 kg/m2
+  2017-06-11 : Body Weight                              51.8 kg
+  2017-06-11 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2017-06-11 : Body Height                              168.4 cm
+  2016-06-05 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2016-06-05 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-06-05 : Respiratory rate                         15.0 /min
+  2016-06-05 : Heart rate                               67.0 /min
+  2016-06-05 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 82.0 mm[Hg]
+           - Systolic Blood Pressure                  124.0 mm[Hg]
+  2016-06-05 : Body mass index (BMI) [Percentile] Per age and sex 45.6 %
+  2016-06-05 : Body mass index (BMI) [Ratio]            18.4 kg/m2
+  2016-06-05 : Body Weight                              50.4 kg
+  2016-06-05 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2016-06-05 : Body Height                              165.4 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-07-13 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2025-07-13 : Depression screening (procedure)
+  2025-07-13 : Depression screening (procedure)
+  2025-07-13 : Assessment of anxiety (procedure)
+  2025-07-13 : Assessment of health and social care needs (procedure)
+  2025-07-13 : Medication reconciliation (procedure)
+  2022-11-18 : Antibiotic therapy (procedure)
+  2022-11-18 : Urinalysis with reflex to microscopy and culture (procedure)
+  2022-11-18 : Urine specimen collection (procedure)
+  2022-11-18 : Discussion about pregnancy (procedure)
+  2022-11-18 : Evaluation procedure (procedure)
+  2022-11-18 : History and physical examination, limited (procedure)
+  2022-11-18 : Discussion about signs and symptoms (procedure)
+  2022-11-18 : History taking (procedure)
+  2022-11-18 : Patient discharge (procedure)
+  2022-11-18 : Antibiotic therapy (procedure)
+  2022-11-18 : Urinalysis with reflex to microscopy and culture (procedure)
+  2022-11-18 : Urine specimen collection (procedure)
+  2022-11-18 : Urinalysis with reflex to microscopy and culture (procedure)
+  2022-11-18 : History and physical examination with evaluation and management of patient (procedure)
+  2022-11-18 : Taking patient vital signs (procedure)
+  2022-11-18 : Triage: emergency center (procedure)
+  2022-11-18 : Discussion about signs and symptoms (procedure)
+  2022-11-18 : History taking (procedure)
+  2022-07-24 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2022-07-24 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2022-07-24 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2022-07-24 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2022-07-24 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2022-07-24 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2022-07-24 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2022-07-10 : Patient referral for dental care (procedure)
+  2022-07-10 : Depression screening (procedure)
+  2022-07-10 : Depression screening (procedure)
+  2022-07-10 : Assessment of anxiety (procedure)
+  2022-07-10 : Assessment of health and social care needs (procedure)
+  2021-08-12 : Face mask (physical object) for Suspected disease caused by Severe acute respiratory coronavirus 2 (situation)
+  2021-07-04 : Screening for drug abuse (procedure)
+  2021-07-04 : Assessment of substance use (procedure)
+  2021-07-04 : Depression screening (procedure)
+  2021-07-04 : Depression screening (procedure)
+  2021-07-04 : Assessment of anxiety (procedure)
+  2021-07-04 : Assessment of health and social care needs (procedure)
+  2021-07-04 : Medication reconciliation (procedure)
+  2021-01-15 : Depression screening (procedure) for Normal pregnancy (finding)
+  2021-01-15 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2021-01-15 : Pregnancy termination care (regime/therapy) for Normal pregnancy (finding)
+  2020-12-27 : Induced termination of pregnancy (procedure) for Normal pregnancy (finding)
+  2020-12-27 : Counseling for termination of pregnancy (procedure) for Normal pregnancy (finding)
+  2020-12-13 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2020-12-13 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2020-07-12 : Oral health education (procedure) for Gingivitis (disorder)
+  2020-07-12 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2020-07-12 : Dental plain X-ray bitewing (procedure)
+  2020-07-12 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2020-07-12 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2020-07-12 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2020-07-12 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2020-06-28 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2020-06-28 : Anticipatory guidance (procedure)
+  2020-06-28 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2020-06-28 : Assessment of substance use (procedure)
+  2020-06-28 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2020-06-28 : Depression screening (procedure)
+  2019-06-23 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2019-06-23 : Depression screening (procedure)
+  2019-06-23 : Medication reconciliation (procedure)
+  2018-07-01 : Oral health education (procedure) for Gingivitis (disorder)
+  2018-07-01 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2018-07-01 : Dental plain X-ray bitewing (procedure)
+  2018-07-01 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-07-01 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-07-01 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2018-07-01 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2018-06-17 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2018-06-17 : Anticipatory guidance (procedure)
+  2018-06-17 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2018-06-17 : Assessment of substance use (procedure)
+  2018-06-17 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2018-06-17 : Depression screening (procedure)
+  2018-06-17 : Assessment of anxiety (procedure)
+  2017-08-20 : Anticipatory guidance (procedure)
+  2017-08-20 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2017-08-20 : Assessment of substance use (procedure)
+  2017-08-20 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2017-08-20 : Depression screening (procedure)
+  2017-07-31 : Throat culture (procedure) for Acute viral pharyngitis (disorder)
+  2017-06-11 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2017-06-11 : Depression screening (procedure)
+  2017-06-11 : Assessment of anxiety (procedure)
+  2016-07-11 : Bone immobilization (procedure) for Fracture of forearm (disorder)
+  2016-07-11 : Plain X-ray of humerus (procedure)
+  2016-06-19 : Oral health education (procedure) for Gingivitis (disorder)
+  2016-06-19 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2016-06-19 : Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) for Primary dental caries (disorder)
+  2016-06-19 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2016-06-19 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2016-06-19 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2016-06-19 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2016-06-19 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2016-06-05 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2016-06-05 : Anticipatory guidance (procedure)
+  2016-06-05 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2016-06-05 : Assessment of substance use (procedure)
+  2016-06-05 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2016-06-05 : Depression screening (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-07-13 : meningococcal MCV4P
+  2025-07-13 : Hep B, adult
+  2025-07-13 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2025-07-13 : Influenza, split virus, trivalent, PF
+  2022-07-10 : Influenza, split virus, trivalent, PF
+  2021-07-04 : Influenza, split virus, trivalent, PF
+  2020-06-28 : Influenza, split virus, trivalent, PF
+  2019-06-23 : meningococcal MCV4P
+  2019-06-23 : Influenza, split virus, trivalent, PF
+  2018-06-17 : Influenza, split virus, trivalent, PF
+  2017-06-11 : Influenza, split virus, trivalent, PF
+  2016-06-05 : HPV, quadrivalent
+  2016-06-05 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-07-13 (Dr. Aubrey96 Emard19) : Encounter at TRANQUILITY HEALTH AND WELLNESS PROFESSIONALS LLC
+2024-04-03 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Contraception care (regime/therapy)
+2022-11-18 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Acute infective cystitis (disorder)
+2022-11-18 (Dr. Lynn917 Rodriguez71) : Encounter at HANNAH B G SHAW HOME : Encounter for Acute infective cystitis (disorder)
+2022-07-24 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Patient referral for dental care (procedure)
+2022-07-10 (Dr. Aubrey96 Emard19) : Encounter at TRANQUILITY HEALTH AND WELLNESS PROFESSIONALS LLC
+2021-08-12 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Suspected disease caused by Severe acute respiratory coronavirus 2 (situation)
+2021-07-04 (Dr. Aubrey96 Emard19) : Encounter at TRANQUILITY HEALTH AND WELLNESS PROFESSIONALS LLC
+2021-01-15 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Normal pregnancy (finding)
+2020-12-27 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Normal pregnancy (finding)
+2020-12-13 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Normal pregnancy (finding)
+2020-07-12 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Gingivitis (disorder)
+2020-06-28 (Dr. Aubrey96 Emard19) : Encounter at TRANQUILITY HEALTH AND WELLNESS PROFESSIONALS LLC
+2019-06-23 (Dr. Aubrey96 Emard19) : Encounter at TRANQUILITY HEALTH AND WELLNESS PROFESSIONALS LLC
+2019-04-30 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Contraception care (regime/therapy)
+2018-07-01 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Gingivitis (disorder)
+2018-06-17 (Dr. Aubrey96 Emard19) : Encounter at TRANQUILITY HEALTH AND WELLNESS PROFESSIONALS LLC
+2017-08-20 (Dr. Mica978 Lemke654) : Encounter at SOUTH SHORE PRIMARY AND URGENT CARE LLC
+2017-08-09 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Acute bronchitis (disorder)
+2017-07-31 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Acute viral pharyngitis (disorder)
+2017-06-11 (Dr. Aubrey96 Emard19) : Encounter at TRANQUILITY HEALTH AND WELLNESS PROFESSIONALS LLC
+2016-09-11 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Fracture of forearm (disorder)
+2016-07-11 (Dr. Lynn917 Rodriguez71) : Encounter at HANNAH B G SHAW HOME : Encounter for Fracture of bone (disorder)
+2016-06-19 (Dr. Clifton91 Lakin515) : Encounter at 4499 ACUSHNET AVENUE OPERATING COMPANY, LLC : Encounter for Gingivitis (disorder)
+2016-06-05 (Dr. Aubrey96 Emard19) : Encounter at TRANQUILITY HEALTH AND WELLNESS PROFESSIONALS LLC
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2020-07-12 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2018-07-01 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2016-07-11 : Digital Radiography, Structure of upper extremity between shoulder and elbow (body structure)
+--------------------------------------------------------------------------------

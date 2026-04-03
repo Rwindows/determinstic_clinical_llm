@@ -1,0 +1,126 @@
+{
+  "test_case_id": "Ernie189_Rippin620_d_dc422bac",
+  "timestamp": "2026-03-31T15:45:02.341720",
+  "anchor_date": "2025-01-27",
+  "narrative_word_count": 188,
+  "oracle_counts": {
+    "observations": 9,
+    "conditions": 3,
+    "medications": 0
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 9,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.7778,
+      "interpretation_correctness": 1.0,
+      "matched": [
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "59576-9",
+          "display": "Body mass index (BMI) [Percentile] Per age and sex"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        },
+        {
+          "loinc": "70274-6",
+          "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]"
+        },
+        {
+          "loinc": "89204-2",
+          "display": "Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen]"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 55.5,
+          "claimed_value": 21.32,
+          "unit": "kg/m2",
+          "relative_diff_pct": 61.59
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 55.5,
+          "claimed_value": 50.3,
+          "unit": "%",
+          "relative_diff_pct": 9.37
+        }
+      ],
+      "interpretation_errors": []
+    },
+    "conditions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 3,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "snomed_code": "128613002",
+          "display": "Seizure disorder"
+        },
+        {
+          "snomed_code": "1290882004",
+          "display": "History of seizure"
+        },
+        {
+          "snomed_code": "314529007",
+          "display": "Medication review due"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp_spurious": 1,
+      "fn_missing": 0,
+      "matched": [],
+      "missing": [],
+      "spurious": [
+        {
+          "name": "None documented"
+        }
+      ]
+    }
+  },
+  "overall": {
+    "precision": 0.6667,
+    "recall": 0.6667,
+    "f1": 1.0
+  }
+}

@@ -1,0 +1,1034 @@
+Jenifer459 Carmelia328 Leannon79
+================================
+Race:                Black
+Ethnicity:           Non-Hispanic
+Gender:              F
+Age:                 49
+Birth Date:          1976-11-21
+Marital Status:      M
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-08-01[STOPPED] : Etonogestrel 68 MG Drug Implant
+  2025-04-28[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2025-04-13[CURRENT] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2025-04-13[CURRENT] : Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  2024-08-06[STOPPED] : {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Jolivette 28 Day]
+  2024-04-22[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2024-04-07[STOPPED] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2024-04-07[STOPPED] : Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  2023-08-12[STOPPED] : 1 ML medroxyprogesterone acetate 150 MG/ML Injection
+  2023-04-17[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2023-04-02[STOPPED] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2023-04-02[STOPPED] : Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  2022-08-17[STOPPED] : Etonogestrel 68 MG Drug Implant
+  2022-03-27[STOPPED] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2022-03-27[STOPPED] : Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  2021-08-22[STOPPED] : 168 HR Ethinyl Estradiol 0.00146 MG/HR / norelgestromin 0.00625 MG/HR Transdermal System
+  2021-06-18[STOPPED] : Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet for Viral sinusitis (disorder)
+  2021-03-21[STOPPED] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2021-03-21[STOPPED] : Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  2020-08-27[STOPPED] : {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day]
+  2020-03-15[STOPPED] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2020-03-15[STOPPED] : Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  2019-09-02[STOPPED] : {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day]
+  2019-03-10[STOPPED] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2019-03-10[STOPPED] : Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  2019-01-08[STOPPED] : Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet for Viral sinusitis (disorder)
+  2018-03-04[STOPPED] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2018-03-04[STOPPED] : Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  2017-02-26[STOPPED] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2017-02-26[STOPPED] : Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  2016-08-11[STOPPED] : Acetaminophen 325 MG Oral Tablet
+  2016-02-21[STOPPED] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2016-02-21[STOPPED] : Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  2015-09-23[STOPPED] : 1 ML medroxyprogesterone acetate 150 MG/ML Injection
+  2015-02-15[STOPPED] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2015-02-15[STOPPED] : Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-04-14 - 2025-04-28 : Gingivitis (disorder)
+  2025-04-13 -            : Full-time employment (finding)
+  2025-04-13 -            : Medication review due (situation)
+  2024-04-08 - 2024-04-22 : Gingivitis (disorder)
+  2024-04-07 - 2025-04-13 : Not in labor force (finding)
+  2023-04-17 - 2023-04-17 : Leaking dental filling (finding)
+  2023-04-02 - 2024-04-07 : Medication review due (situation)
+  2022-11-10 -            : Aortic valve stenosis (disorder)
+  2022-03-27 - 2023-04-02 : Reports of violence in the environment (finding)
+  2022-03-27 - 2024-04-07 : Full-time employment (finding)
+  2022-03-27 - 2022-03-27 : Medication review due (situation)
+  2021-06-18 - 2021-06-27 : Viral sinusitis (disorder)
+  2021-03-22 - 2021-04-05 : Gingivitis (disorder)
+  2021-03-21 - 2022-03-27 : Unemployed (finding)
+  2021-03-21 - 2021-03-21 : Medication review due (situation)
+  2020-03-16 - 2020-04-06 : Gingivitis (disorder)
+  2020-03-15 - 2025-04-13 : Stress (finding)
+  2020-03-15 - 2021-03-21 : Part-time employment (finding)
+  2020-03-15 - 2020-03-15 : Medication review due (situation)
+  2019-03-10 - 2020-03-15 : Not in labor force (finding)
+  2019-01-08 - 2019-01-21 : Viral sinusitis (disorder)
+  2018-05-21 - 2018-06-05 : Viral sinusitis (disorder)
+  2018-03-04 - 2018-03-19 : Gingivitis (disorder)
+  2018-03-04 - 2019-03-10 : Stress (finding)
+  2018-03-04 - 2019-03-10 : Unemployed (finding)
+  2018-03-04 - 2019-03-10 : Medication review due (situation)
+  2017-02-26 - 2017-02-26 : Medication review due (situation)
+  2016-08-11 - 2016-08-25 : Laceration of foot (disorder)
+  2016-08-11 - 2016-08-25 : Laceration - injury (disorder)
+  2016-02-21 - 2018-03-04 : Full-time employment (finding)
+  2016-02-21 - 2016-02-21 : Medication review due (situation)
+  2015-02-15 - 2016-02-21 : Reports of violence in the environment (finding)
+  2015-02-15 - 2017-02-26 : Stress (finding)
+  2015-02-15 - 2016-02-21 : Part-time employment (finding)
+  2014-02-16 -            : Chronic low back pain (finding)
+  2014-02-16 -            : Chronic pain (finding)
+  2008-02-03 -            : Victim of intimate partner abuse (finding)
+  2005-01-30 -            : Anemia (disorder)
+  2005-01-30 -            : Prediabetes (finding)
+  1999-01-24 -            : Body mass index 30+ - obesity (finding)
+  1996-01-21 -            : Has a criminal record (finding)
+  1995-01-15 -            : Received higher education (finding)
+  1990-12-23 -            : Risk activity involvement (finding)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2016-08-11[STOPPED] : Wound care (regime/therapy)
+                         Reason: Laceration of foot (disorder)
+                         Activity: Dressing change management (procedure)
+                         Activity: Behavior to prevent infection (observable entity)
+  2014-04-29[CURRENT] : Therapy (regime/therapy)
+                         Activity: Physical therapy procedure (regime/therapy)
+                         Activity: Cognitive and behavioral therapy (regime/therapy)
+  2005-01-30[CURRENT] : Diabetes self management plan (record artifact)
+                         Reason: Prediabetes (finding)
+                         Activity: Diabetic diet (finding)
+                         Activity: Exercise therapy (regime/therapy)
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-04-14 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2025-04-14 : PHQ-9 quick depression assessment panel [Reported.PHQ]
+           - Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 21.0 {score}
+  2025-04-14 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 3.0 {score}
+  2025-04-13 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           73.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     10.6 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.8 mg/dL
+           - Calcium [Mass/volume] in Blood           9.8 mg/dL
+           - Sodium [Moles/volume] in Blood           140.6 mmol/L
+           - Potassium [Moles/volume] in Blood        3.9 mmol/L
+           - Chloride [Moles/volume] in Blood         107.0 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 21.9 mmol/L
+  2024-04-08 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2024-04-07 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           81.0 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     10.0 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.8 mg/dL
+           - Calcium [Mass/volume] in Blood           10.1 mg/dL
+           - Sodium [Moles/volume] in Blood           143.5 mmol/L
+           - Potassium [Moles/volume] in Blood        4.9 mmol/L
+           - Chloride [Moles/volume] in Blood         101.5 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 26.7 mmol/L
+  2023-04-03 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    0.0 {score}
+  2023-04-03 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2023-04-02 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2023-04-02 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 146.2 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 102.2 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 62.9 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 62.9 mg/dL
+  2023-04-02 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           76.8 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     18.3 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.8 mg/dL
+           - Calcium [Mass/volume] in Blood           9.2 mg/dL
+           - Sodium [Moles/volume] in Blood           136.9 mmol/L
+           - Potassium [Moles/volume] in Blood        4.9 mmol/L
+           - Chloride [Moles/volume] in Blood         110.9 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 20.9 mmol/L
+  2022-03-28 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2022-03-27 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2022-03-27 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           67.9 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     12.7 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.8 mg/dL
+           - Calcium [Mass/volume] in Blood           9.9 mg/dL
+           - Sodium [Moles/volume] in Blood           142.3 mmol/L
+           - Potassium [Moles/volume] in Blood        3.7 mmol/L
+           - Chloride [Moles/volume] in Blood         108.7 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 20.4 mmol/L
+  2021-03-22 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2021-03-22 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2021-03-21 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 9.3 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.2 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        12.9 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 37.6 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 84.0 fL
+           - MCH [Entitic mass] by Automated count    32.6 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.8 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 40.3 fL
+           - Platelets [#/volume] in Blood by Automated count 446.8 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 434.6 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 12.1 fL
+  2021-03-21 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           76.7 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     11.3 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.8 mg/dL
+           - Calcium [Mass/volume] in Blood           8.6 mg/dL
+           - Sodium [Moles/volume] in Blood           141.3 mmol/L
+           - Potassium [Moles/volume] in Blood        4.4 mmol/L
+           - Chloride [Moles/volume] in Blood         104.8 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 22.6 mmol/L
+  2020-03-16 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    0.0 {score}
+  2020-03-16 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2020-03-16 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2020-03-15 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 162.3 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 125.3 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 82.9 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 54.3 mg/dL
+  2020-03-15 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           75.3 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     17.4 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.5 mg/dL
+           - Calcium [Mass/volume] in Blood           9.0 mg/dL
+           - Sodium [Moles/volume] in Blood           138.0 mmol/L
+           - Potassium [Moles/volume] in Blood        4.9 mmol/L
+           - Chloride [Moles/volume] in Blood         101.8 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 20.3 mmol/L
+  2019-03-11 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2019-03-10 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           64.7 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     7.7 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.1 mg/dL
+           - Calcium [Mass/volume] in Blood           8.6 mg/dL
+           - Sodium [Moles/volume] in Blood           138.3 mmol/L
+           - Potassium [Moles/volume] in Blood        4.0 mmol/L
+           - Chloride [Moles/volume] in Blood         109.2 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 21.1 mmol/L
+  2018-03-04 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2018-03-04 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2018-03-04 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           65.1 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     9.1 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.9 mg/dL
+           - Calcium [Mass/volume] in Blood           9.9 mg/dL
+           - Sodium [Moles/volume] in Blood           141.3 mmol/L
+           - Potassium [Moles/volume] in Blood        4.5 mmol/L
+           - Chloride [Moles/volume] in Blood         103.8 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 26.8 mmol/L
+  2017-02-26 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2017-02-26 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2017-02-26 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 225.9 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 133.1 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 143.4 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.9 mg/dL
+  2017-02-26 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           79.9 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     15.5 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.0 mg/dL
+           - Calcium [Mass/volume] in Blood           10.1 mg/dL
+           - Sodium [Moles/volume] in Blood           139.9 mmol/L
+           - Potassium [Moles/volume] in Blood        4.7 mmol/L
+           - Chloride [Moles/volume] in Blood         102.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 26.9 mmol/L
+  2016-02-22 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    0.0 {score}
+  2016-02-21 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2016-02-21 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2016-02-21 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 9.5 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.1 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 49.9 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 85.8 fL
+           - MCH [Entitic mass] by Automated count    28.8 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.7 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 42.3 fL
+           - Platelets [#/volume] in Blood by Automated count 373.9 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 156.3 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.4 fL
+  2016-02-21 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           90.9 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     8.4 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.5 mg/dL
+           - Calcium [Mass/volume] in Blood           10.1 mg/dL
+           - Sodium [Moles/volume] in Blood           140.8 mmol/L
+           - Potassium [Moles/volume] in Blood        4.3 mmol/L
+           - Chloride [Moles/volume] in Blood         109.0 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 27.3 mmol/L
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-04-14 : Total score [DAST-10]                    1.0 {score}
+  2025-04-14 : Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 21.0 {score}
+  2025-04-14 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 3.0 {score}
+  2025-04-13 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 694067 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  834 Towne Flat 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2025-04-13 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-04-13 : Carbon dioxide, total [Moles/volume] in Blood 21.9 mmol/L
+  2025-04-13 : Chloride [Moles/volume] in Blood         107.0 mmol/L
+  2025-04-13 : Potassium [Moles/volume] in Blood        3.9 mmol/L
+  2025-04-13 : Sodium [Moles/volume] in Blood           140.6 mmol/L
+  2025-04-13 : Calcium [Mass/volume] in Blood           9.8 mg/dL
+  2025-04-13 : Creatinine [Mass/volume] in Blood        0.8 mg/dL
+  2025-04-13 : Urea nitrogen [Mass/volume] in Blood     10.6 mg/dL
+  2025-04-13 : Glucose [Mass/volume] in Blood           73.5 mg/dL
+  2025-04-13 : Respiratory rate                         16.0 /min
+  2025-04-13 : Heart rate                               95.0 /min
+  2025-04-13 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 88.0 mm[Hg]
+           - Systolic Blood Pressure                  109.0 mm[Hg]
+  2025-04-13 : Body mass index (BMI) [Ratio]            31.0 kg/m2
+  2025-04-13 : Body Weight                              74.4 kg
+  2025-04-13 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2025-04-13 : Body Height                              155.0 cm
+  2025-04-13 : Hemoglobin A1c/Hemoglobin.total in Blood 6.0 %
+  2024-04-08 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2024-04-07 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 694067 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Otherwise unemployed but not seeking work (ex: student, retired, disabled, unpaid primary care giver) 
+           - Highest level of education               More than high school 
+           - Address                                  834 Towne Flat 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2024-04-07 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-04-07 : Carbon dioxide, total [Moles/volume] in Blood 26.7 mmol/L
+  2024-04-07 : Chloride [Moles/volume] in Blood         101.5 mmol/L
+  2024-04-07 : Potassium [Moles/volume] in Blood        4.9 mmol/L
+  2024-04-07 : Sodium [Moles/volume] in Blood           143.5 mmol/L
+  2024-04-07 : Calcium [Mass/volume] in Blood           10.1 mg/dL
+  2024-04-07 : Creatinine [Mass/volume] in Blood        0.8 mg/dL
+  2024-04-07 : Urea nitrogen [Mass/volume] in Blood     10.0 mg/dL
+  2024-04-07 : Glucose [Mass/volume] in Blood           81.0 mg/dL
+  2024-04-07 : Respiratory rate                         13.0 /min
+  2024-04-07 : Heart rate                               71.0 /min
+  2024-04-07 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 88.0 mm[Hg]
+           - Systolic Blood Pressure                  112.0 mm[Hg]
+  2024-04-07 : Body mass index (BMI) [Ratio]            31.3 kg/m2
+  2024-04-07 : Body Weight                              75.1 kg
+  2024-04-07 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2024-04-07 : Body Height                              155.0 cm
+  2024-04-07 : Hemoglobin A1c/Hemoglobin.total in Blood 6.4 %
+  2023-04-03 : Total score [AUDIT-C]                    0.0 {score}
+  2023-04-03 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2023-04-02 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2023-04-02 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 694067 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  834 Towne Flat 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2023-04-02 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2023-04-02 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 62.9 mg/dL
+  2023-04-02 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 62.9 mg/dL
+  2023-04-02 : Triglyceride [Mass/volume] in Serum or Plasma 102.2 mg/dL
+  2023-04-02 : Cholesterol [Mass/volume] in Serum or Plasma 146.2 mg/dL
+  2023-04-02 : Carbon dioxide, total [Moles/volume] in Blood 20.9 mmol/L
+  2023-04-02 : Chloride [Moles/volume] in Blood         110.9 mmol/L
+  2023-04-02 : Potassium [Moles/volume] in Blood        4.9 mmol/L
+  2023-04-02 : Sodium [Moles/volume] in Blood           136.9 mmol/L
+  2023-04-02 : Calcium [Mass/volume] in Blood           9.2 mg/dL
+  2023-04-02 : Creatinine [Mass/volume] in Blood        0.8 mg/dL
+  2023-04-02 : Urea nitrogen [Mass/volume] in Blood     18.3 mg/dL
+  2023-04-02 : Glucose [Mass/volume] in Blood           76.8 mg/dL
+  2023-04-02 : Respiratory rate                         15.0 /min
+  2023-04-02 : Heart rate                               62.0 /min
+  2023-04-02 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 86.0 mm[Hg]
+           - Systolic Blood Pressure                  116.0 mm[Hg]
+  2023-04-02 : Body mass index (BMI) [Ratio]            30.7 kg/m2
+  2023-04-02 : Body Weight                              73.7 kg
+  2023-04-02 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2023-04-02 : Body Height                              155.0 cm
+  2023-04-02 : Hemoglobin A1c/Hemoglobin.total in Blood 6.4 %
+  2022-03-28 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2022-03-27 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2022-03-27 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] No 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 694067 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  834 Towne Flat 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2022-03-27 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-03-27 : Carbon dioxide, total [Moles/volume] in Blood 20.4 mmol/L
+  2022-03-27 : Chloride [Moles/volume] in Blood         108.7 mmol/L
+  2022-03-27 : Potassium [Moles/volume] in Blood        3.7 mmol/L
+  2022-03-27 : Sodium [Moles/volume] in Blood           142.3 mmol/L
+  2022-03-27 : Calcium [Mass/volume] in Blood           9.9 mg/dL
+  2022-03-27 : Creatinine [Mass/volume] in Blood        0.8 mg/dL
+  2022-03-27 : Urea nitrogen [Mass/volume] in Blood     12.7 mg/dL
+  2022-03-27 : Glucose [Mass/volume] in Blood           67.9 mg/dL
+  2022-03-27 : Respiratory rate                         15.0 /min
+  2022-03-27 : Heart rate                               66.0 /min
+  2022-03-27 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 91.0 mm[Hg]
+           - Systolic Blood Pressure                  127.0 mm[Hg]
+  2022-03-27 : Body mass index (BMI) [Ratio]            30.1 kg/m2
+  2022-03-27 : Body Weight                              72.3 kg
+  2022-03-27 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2022-03-27 : Body Height                              155.0 cm
+  2022-03-27 : Hemoglobin A1c/Hemoglobin.total in Blood 6.3 %
+  2021-03-22 : Total score [AUDIT-C]                    1.0 {score}
+  2021-03-22 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2021-03-21 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 694067 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Unemployed 
+           - Highest level of education               More than high school 
+           - Address                                  834 Towne Flat 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2021-03-21 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2021-03-21 : Platelet [Entitic mean volume] in Blood by Automated count 12.1 fL
+  2021-03-21 : Platelet distribution width [Entitic volume] in Blood by Automated count 434.6 fL
+  2021-03-21 : Platelets [#/volume] in Blood by Automated count 446.8 10*3/uL
+  2021-03-21 : Erythrocyte [DistWidth] in Blood by Automated count 40.3 fL
+  2021-03-21 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.8 g/dL
+  2021-03-21 : MCH [Entitic mass] by Automated count    32.6 pg
+  2021-03-21 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 84.0 fL
+  2021-03-21 : Hematocrit [Volume Fraction] of Blood by Automated count 37.6 %
+  2021-03-21 : Hemoglobin [Mass/volume] in Blood        12.9 g/dL
+  2021-03-21 : Erythrocytes [#/volume] in Blood by Automated count 5.2 10*6/uL
+  2021-03-21 : Leukocytes [#/volume] in Blood by Automated count 9.3 10*3/uL
+  2021-03-21 : Carbon dioxide, total [Moles/volume] in Blood 22.6 mmol/L
+  2021-03-21 : Chloride [Moles/volume] in Blood         104.8 mmol/L
+  2021-03-21 : Potassium [Moles/volume] in Blood        4.4 mmol/L
+  2021-03-21 : Sodium [Moles/volume] in Blood           141.3 mmol/L
+  2021-03-21 : Calcium [Mass/volume] in Blood           8.6 mg/dL
+  2021-03-21 : Creatinine [Mass/volume] in Blood        0.8 mg/dL
+  2021-03-21 : Urea nitrogen [Mass/volume] in Blood     11.3 mg/dL
+  2021-03-21 : Glucose [Mass/volume] in Blood           76.7 mg/dL
+  2021-03-21 : Respiratory rate                         13.0 /min
+  2021-03-21 : Heart rate                               70.0 /min
+  2021-03-21 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 86.0 mm[Hg]
+           - Systolic Blood Pressure                  111.0 mm[Hg]
+  2021-03-21 : Body mass index (BMI) [Ratio]            29.5 kg/m2
+  2021-03-21 : Body Weight                              70.9 kg
+  2021-03-21 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2021-03-21 : Body Height                              155.0 cm
+  2021-03-21 : Hemoglobin A1c/Hemoglobin.total in Blood 6.1 %
+  2020-03-16 : Total score [DAST-10]                    0.0 {score}
+  2020-03-16 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2020-03-16 : Total score [HARK]                       0.0 {score}
+  2020-03-15 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 694067 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  834 Towne Flat 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2020-03-15 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2020-03-15 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 54.3 mg/dL
+  2020-03-15 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 82.9 mg/dL
+  2020-03-15 : Triglyceride [Mass/volume] in Serum or Plasma 125.3 mg/dL
+  2020-03-15 : Cholesterol [Mass/volume] in Serum or Plasma 162.3 mg/dL
+  2020-03-15 : Carbon dioxide, total [Moles/volume] in Blood 20.3 mmol/L
+  2020-03-15 : Chloride [Moles/volume] in Blood         101.8 mmol/L
+  2020-03-15 : Potassium [Moles/volume] in Blood        4.9 mmol/L
+  2020-03-15 : Sodium [Moles/volume] in Blood           138.0 mmol/L
+  2020-03-15 : Calcium [Mass/volume] in Blood           9.0 mg/dL
+  2020-03-15 : Creatinine [Mass/volume] in Blood        1.5 mg/dL
+  2020-03-15 : Urea nitrogen [Mass/volume] in Blood     17.4 mg/dL
+  2020-03-15 : Glucose [Mass/volume] in Blood           75.3 mg/dL
+  2020-03-15 : Respiratory rate                         12.0 /min
+  2020-03-15 : Heart rate                               85.0 /min
+  2020-03-15 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 89.0 mm[Hg]
+           - Systolic Blood Pressure                  109.0 mm[Hg]
+  2020-03-15 : Body mass index (BMI) [Ratio]            31.2 kg/m2
+  2020-03-15 : Body Weight                              74.9 kg
+  2020-03-15 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2020-03-15 : Body Height                              155.0 cm
+  2020-03-15 : Hemoglobin A1c/Hemoglobin.total in Blood 6.3 %
+  2019-03-11 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2019-03-10 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 694067 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Otherwise unemployed but not seeking work (ex: student, retired, disabled, unpaid primary care giver) 
+           - Highest level of education               More than high school 
+           - Address                                  834 Towne Flat 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2019-03-10 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-03-10 : Carbon dioxide, total [Moles/volume] in Blood 21.1 mmol/L
+  2019-03-10 : Chloride [Moles/volume] in Blood         109.2 mmol/L
+  2019-03-10 : Potassium [Moles/volume] in Blood        4.0 mmol/L
+  2019-03-10 : Sodium [Moles/volume] in Blood           138.3 mmol/L
+  2019-03-10 : Calcium [Mass/volume] in Blood           8.6 mg/dL
+  2019-03-10 : Creatinine [Mass/volume] in Blood        1.1 mg/dL
+  2019-03-10 : Urea nitrogen [Mass/volume] in Blood     7.7 mg/dL
+  2019-03-10 : Glucose [Mass/volume] in Blood           64.7 mg/dL
+  2019-03-10 : Respiratory rate                         15.0 /min
+  2019-03-10 : Heart rate                               91.0 /min
+  2019-03-10 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 85.0 mm[Hg]
+           - Systolic Blood Pressure                  121.0 mm[Hg]
+  2019-03-10 : Body mass index (BMI) [Ratio]            31.7 kg/m2
+  2019-03-10 : Body Weight                              76.1 kg
+  2019-03-10 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2019-03-10 : Body Height                              155.0 cm
+  2019-03-10 : Hemoglobin A1c/Hemoglobin.total in Blood 6.3 %
+  2018-03-04 : Total score [DAST-10]                    1.0 {score}
+  2018-03-04 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2018-03-04 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Unsure 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 694067 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Unemployed 
+           - Highest level of education               More than high school 
+           - Address                                  834 Towne Flat 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2018-03-04 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-03-04 : Carbon dioxide, total [Moles/volume] in Blood 26.8 mmol/L
+  2018-03-04 : Chloride [Moles/volume] in Blood         103.8 mmol/L
+  2018-03-04 : Potassium [Moles/volume] in Blood        4.5 mmol/L
+  2018-03-04 : Sodium [Moles/volume] in Blood           141.3 mmol/L
+  2018-03-04 : Calcium [Mass/volume] in Blood           9.9 mg/dL
+  2018-03-04 : Creatinine [Mass/volume] in Blood        0.9 mg/dL
+  2018-03-04 : Urea nitrogen [Mass/volume] in Blood     9.1 mg/dL
+  2018-03-04 : Glucose [Mass/volume] in Blood           65.1 mg/dL
+  2018-03-04 : Respiratory rate                         16.0 /min
+  2018-03-04 : Heart rate                               99.0 /min
+  2018-03-04 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 91.0 mm[Hg]
+           - Systolic Blood Pressure                  110.0 mm[Hg]
+  2018-03-04 : Body mass index (BMI) [Ratio]            31.7 kg/m2
+  2018-03-04 : Body Weight                              76.1 kg
+  2018-03-04 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2018-03-04 : Body Height                              155.0 cm
+  2018-03-04 : Hemoglobin A1c/Hemoglobin.total in Blood 5.9 %
+  2017-02-26 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2017-02-26 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2017-02-26 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 694067 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  834 Towne Flat 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2017-02-26 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-02-26 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.9 mg/dL
+  2017-02-26 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 143.4 mg/dL
+  2017-02-26 : Triglyceride [Mass/volume] in Serum or Plasma 133.1 mg/dL
+  2017-02-26 : Cholesterol [Mass/volume] in Serum or Plasma 225.9 mg/dL
+  2017-02-26 : Carbon dioxide, total [Moles/volume] in Blood 26.9 mmol/L
+  2017-02-26 : Chloride [Moles/volume] in Blood         102.6 mmol/L
+  2017-02-26 : Potassium [Moles/volume] in Blood        4.7 mmol/L
+  2017-02-26 : Sodium [Moles/volume] in Blood           139.9 mmol/L
+  2017-02-26 : Calcium [Mass/volume] in Blood           10.1 mg/dL
+  2017-02-26 : Creatinine [Mass/volume] in Blood        1.0 mg/dL
+  2017-02-26 : Urea nitrogen [Mass/volume] in Blood     15.5 mg/dL
+  2017-02-26 : Glucose [Mass/volume] in Blood           79.9 mg/dL
+  2017-02-26 : Respiratory rate                         15.0 /min
+  2017-02-26 : Heart rate                               69.0 /min
+  2017-02-26 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 94.0 mm[Hg]
+           - Systolic Blood Pressure                  119.0 mm[Hg]
+  2017-02-26 : Body mass index (BMI) [Ratio]            31.7 kg/m2
+  2017-02-26 : Body Weight                              76.1 kg
+  2017-02-26 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2017-02-26 : Body Height                              155.0 cm
+  2017-02-26 : Hemoglobin A1c/Hemoglobin.total in Blood 6.2 %
+  2016-02-22 : Total score [AUDIT-C]                    0.0 {score}
+  2016-02-21 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2016-02-21 : Total score [HARK]                       0.0 {score}
+  2016-02-21 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 694067 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  834 Towne Flat 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2016-02-21 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-02-21 : Platelet [Entitic mean volume] in Blood by Automated count 10.4 fL
+  2016-02-21 : Platelet distribution width [Entitic volume] in Blood by Automated count 156.3 fL
+  2016-02-21 : Platelets [#/volume] in Blood by Automated count 373.9 10*3/uL
+  2016-02-21 : Erythrocyte [DistWidth] in Blood by Automated count 42.3 fL
+  2016-02-21 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.7 g/dL
+  2016-02-21 : MCH [Entitic mass] by Automated count    28.8 pg
+  2016-02-21 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 85.8 fL
+  2016-02-21 : Hematocrit [Volume Fraction] of Blood by Automated count 49.9 %
+  2016-02-21 : Hemoglobin [Mass/volume] in Blood        13.6 g/dL
+  2016-02-21 : Erythrocytes [#/volume] in Blood by Automated count 4.1 10*6/uL
+  2016-02-21 : Leukocytes [#/volume] in Blood by Automated count 9.5 10*3/uL
+  2016-02-21 : Carbon dioxide, total [Moles/volume] in Blood 27.3 mmol/L
+  2016-02-21 : Chloride [Moles/volume] in Blood         109.0 mmol/L
+  2016-02-21 : Potassium [Moles/volume] in Blood        4.3 mmol/L
+  2016-02-21 : Sodium [Moles/volume] in Blood           140.8 mmol/L
+  2016-02-21 : Calcium [Mass/volume] in Blood           10.1 mg/dL
+  2016-02-21 : Creatinine [Mass/volume] in Blood        1.5 mg/dL
+  2016-02-21 : Urea nitrogen [Mass/volume] in Blood     8.4 mg/dL
+  2016-02-21 : Glucose [Mass/volume] in Blood           90.9 mg/dL
+  2016-02-21 : Respiratory rate                         14.0 /min
+  2016-02-21 : Heart rate                               80.0 /min
+  2016-02-21 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 91.0 mm[Hg]
+           - Systolic Blood Pressure                  108.0 mm[Hg]
+  2016-02-21 : Body mass index (BMI) [Ratio]            31.7 kg/m2
+  2016-02-21 : Body Weight                              76.1 kg
+  2016-02-21 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2016-02-21 : Body Height                              155.0 cm
+  2016-02-21 : Hemoglobin A1c/Hemoglobin.total in Blood 5.8 %
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2026-01-18 : Intramuscular injection (procedure)
+  2025-10-19 : Intramuscular injection (procedure)
+  2025-08-01 : Implantation of subcutaneous contraceptive (procedure)
+  2025-07-20 : Intramuscular injection (procedure)
+  2025-04-28 : Oral health education (procedure) for Gingivitis (disorder)
+  2025-04-28 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2025-04-28 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2025-04-28 : Dental plain X-ray bitewing (procedure)
+  2025-04-27 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2025-04-27 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2025-04-27 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2025-04-27 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2025-04-20 : Intramuscular injection (procedure)
+  2025-04-14 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2025-04-14 : Screening for drug abuse (procedure)
+  2025-04-14 : Assessment of substance use (procedure)
+  2025-04-14 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2025-04-13 : Depression screening (procedure)
+  2025-04-13 : Depression screening (procedure)
+  2025-04-13 : Assessment of health and social care needs (procedure)
+  2025-01-12 : Intramuscular injection (procedure)
+  2024-10-25 : Transthoracic echocardiography (procedure)
+  2024-10-25 : Referral for echocardiography (procedure) for Aortic valve stenosis (disorder)
+  2024-10-13 : Intramuscular injection (procedure)
+  2024-07-14 : Intramuscular injection (procedure)
+  2024-04-22 : Oral health education (procedure) for Gingivitis (disorder)
+  2024-04-22 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2024-04-22 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2024-04-22 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2024-04-21 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2024-04-21 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2024-04-21 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2024-04-14 : Intramuscular injection (procedure)
+  2024-04-08 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2024-04-07 : Depression screening (procedure)
+  2024-04-07 : Depression screening (procedure)
+  2024-04-07 : Assessment of health and social care needs (procedure)
+  2024-04-07 : Medication reconciliation (procedure)
+  2024-03-17 : Transthoracic echocardiography (procedure)
+  2024-03-17 : Referral for echocardiography (procedure) for Aortic valve stenosis (disorder)
+  2024-01-07 : Intramuscular injection (procedure)
+  2023-10-08 : Intramuscular injection (procedure)
+  2023-08-12 : Intramuscular injection (procedure)
+  2023-07-09 : Intramuscular injection (procedure)
+  2023-04-17 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2023-04-17 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2023-04-17 : Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) for Leaking dental filling (finding)
+  2023-04-17 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2023-04-17 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2023-04-16 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2023-04-16 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2023-04-16 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2023-04-09 : Intramuscular injection (procedure)
+  2023-04-03 : Patient referral for dental care (procedure)
+  2023-04-03 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2023-04-03 : Assessment of substance use (procedure)
+  2023-04-03 : Depression screening (procedure)
+  2023-04-02 : Depression screening (procedure)
+  2023-04-02 : Assessment of anxiety (procedure)
+  2023-04-02 : Assessment of health and social care needs (procedure)
+  2023-01-01 : Intramuscular injection (procedure)
+  2022-11-10 : Transthoracic echocardiography (procedure)
+  2022-11-10 : Referral for echocardiography (procedure) for Aortic valve stenosis (disorder)
+  2022-10-02 : Intramuscular injection (procedure)
+  2022-08-17 : Implantation of subcutaneous contraceptive (procedure)
+  2022-07-03 : Intramuscular injection (procedure)
+  2022-04-11 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2022-04-11 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2022-04-11 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2022-04-11 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2022-04-10 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2022-04-10 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2022-04-03 : Intramuscular injection (procedure)
+  2022-03-28 : Patient referral for dental care (procedure)
+  2022-03-28 : Depression screening (procedure)
+  2022-03-27 : Depression screening (procedure)
+  2022-03-27 : Assessment of anxiety (procedure)
+  2022-03-27 : Assessment of health and social care needs (procedure)
+  2022-03-27 : Medication reconciliation (procedure)
+  2021-12-26 : Intramuscular injection (procedure)
+  2021-09-26 : Intramuscular injection (procedure)
+  2021-06-27 : Intramuscular injection (procedure)
+  2021-04-05 : Oral health education (procedure) for Gingivitis (disorder)
+  2021-04-05 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2021-04-05 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2021-04-04 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2021-04-04 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2021-04-04 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2021-03-28 : Intramuscular injection (procedure)
+  2021-03-22 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2021-03-22 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2021-03-22 : Assessment of substance use (procedure)
+  2021-03-21 : Depression screening (procedure)
+  2021-03-21 : Depression screening (procedure)
+  2021-03-21 : Assessment of health and social care needs (procedure)
+  2021-03-21 : Medication reconciliation (procedure)
+  2020-12-27 : Intramuscular injection (procedure)
+  2020-09-27 : Intramuscular injection (procedure)
+  2020-06-28 : Intramuscular injection (procedure)
+  2020-04-06 : Oral health education (procedure) for Gingivitis (disorder)
+  2020-04-06 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2020-04-06 : Dental plain X-ray bitewing (procedure)
+  2020-04-06 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2020-04-05 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2020-04-05 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2020-04-05 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2020-03-29 : Intramuscular injection (procedure)
+  2020-03-16 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2020-03-16 : Screening for drug abuse (procedure)
+  2020-03-16 : Assessment of substance use (procedure)
+  2020-03-16 : Depression screening (procedure)
+  2020-03-16 : Depression screening (procedure)
+  2020-03-15 : Screening for domestic abuse (procedure)
+  2020-03-15 : Assessment of health and social care needs (procedure)
+  2020-03-15 : Medication reconciliation (procedure)
+  2019-12-29 : Intramuscular injection (procedure)
+  2019-09-29 : Intramuscular injection (procedure)
+  2019-06-30 : Intramuscular injection (procedure)
+  2019-03-31 : Intramuscular injection (procedure)
+  2019-03-10 : Depression screening (procedure)
+  2019-03-10 : Depression screening (procedure)
+  2019-03-10 : Assessment of health and social care needs (procedure)
+  2019-03-10 : Medication reconciliation (procedure)
+  2018-12-30 : Intramuscular injection (procedure)
+  2018-09-30 : Intramuscular injection (procedure)
+  2018-07-01 : Intramuscular injection (procedure)
+  2018-04-01 : Intramuscular injection (procedure)
+  2018-03-19 : Oral health education (procedure) for Gingivitis (disorder)
+  2018-03-19 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2018-03-19 : Dental plain X-ray bitewing (procedure)
+  2018-03-19 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-03-18 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2018-03-18 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2018-03-18 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2018-03-04 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2018-03-04 : Screening for drug abuse (procedure)
+  2018-03-04 : Assessment of substance use (procedure)
+  2018-03-04 : Depression screening (procedure)
+  2018-03-04 : Depression screening (procedure)
+  2018-03-04 : Assessment of health and social care needs (procedure)
+  2017-12-31 : Intramuscular injection (procedure)
+  2017-10-01 : Intramuscular injection (procedure)
+  2017-07-02 : Intramuscular injection (procedure)
+  2017-04-02 : Intramuscular injection (procedure)
+  2017-03-13 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2017-03-13 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2017-03-13 : Dental plain X-ray bitewing (procedure)
+  2017-03-13 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2017-03-12 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2017-03-12 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2017-03-12 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2017-02-26 : Patient referral for dental care (procedure)
+  2017-02-26 : Depression screening (procedure)
+  2017-02-26 : Depression screening (procedure)
+  2017-02-26 : Assessment of anxiety (procedure)
+  2017-02-26 : Assessment of health and social care needs (procedure)
+  2017-02-26 : Medication reconciliation (procedure)
+  2017-01-01 : Intramuscular injection (procedure)
+  2016-10-02 : Intramuscular injection (procedure)
+  2016-08-11 : Injection of tetanus antitoxin (procedure) for Laceration of foot (disorder)
+  2016-08-11 : Suture open wound (procedure) for Laceration of foot (disorder)
+  2016-07-03 : Intramuscular injection (procedure)
+  2016-04-03 : Intramuscular injection (procedure)
+  2016-02-21 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2016-02-21 : Assessment of substance use (procedure)
+  2016-02-21 : Depression screening (procedure)
+  2016-02-21 : Depression screening (procedure)
+  2016-02-21 : Screening for domestic abuse (procedure)
+  2016-02-21 : Assessment of health and social care needs (procedure)
+  2016-02-21 : Medication reconciliation (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-04-13 : Influenza, split virus, trivalent, PF
+  2024-04-07 : Influenza, split virus, trivalent, PF
+  2023-04-02 : Influenza, split virus, trivalent, PF
+  2022-03-27 : Influenza, split virus, trivalent, PF
+  2021-05-09 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2021-04-11 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2021-03-21 : Influenza, split virus, trivalent, PF
+  2020-03-15 : Influenza, split virus, trivalent, PF
+  2019-03-10 : Influenza, split virus, trivalent, PF
+  2018-03-04 : Hep A, adult
+  2018-03-04 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2018-03-04 : Influenza, split virus, trivalent, PF
+  2017-02-26 : Hep A, adult
+  2017-02-26 : Influenza, split virus, trivalent, PF
+  2016-02-21 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2026-01-18 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2025-10-19 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2025-08-01 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2025-07-20 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2025-04-27 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Gingivitis (disorder)
+2025-04-20 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2025-04-13 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2025-01-12 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2024-10-25 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Aortic valve stenosis (disorder)
+2024-10-13 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2024-08-06 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2024-07-14 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2024-04-21 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Gingivitis (disorder)
+2024-04-14 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2024-04-07 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2024-03-17 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Aortic valve stenosis (disorder)
+2024-01-07 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2023-10-08 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2023-08-12 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2023-07-09 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2023-04-16 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Patient referral for dental care (procedure)
+2023-04-09 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2023-04-02 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2023-01-01 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2022-11-10 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Aortic valve stenosis (disorder)
+2022-10-02 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2022-08-17 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2022-07-03 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2022-04-10 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Patient referral for dental care (procedure)
+2022-04-03 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2022-03-27 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2021-12-26 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2021-09-26 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2021-08-22 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2021-06-27 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2021-06-18 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Viral sinusitis (disorder)
+2021-05-09 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE
+2021-04-04 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Gingivitis (disorder)
+2021-03-28 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2021-03-21 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2020-12-27 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2020-09-27 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2020-08-27 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2020-06-28 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2020-04-05 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Gingivitis (disorder)
+2020-03-29 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2020-03-15 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2019-12-29 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2019-09-29 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2019-09-02 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2019-06-30 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2019-03-31 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2019-03-10 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2019-01-08 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Viral sinusitis (disorder)
+2018-12-30 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2018-09-30 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2018-07-01 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2018-05-21 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Viral sinusitis (disorder)
+2018-04-01 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2018-03-18 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Gingivitis (disorder)
+2018-03-04 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2017-12-31 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2017-10-01 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2017-07-02 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2017-04-02 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2017-03-12 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Patient referral for dental care (procedure)
+2017-02-26 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2017-01-01 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2016-10-02 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2016-08-11 (Dr. Jerrold404 Satterfield305) : Encounter at CARDIGAN NURSING & REHABILITATION CENTER : Encounter for Laceration - injury (disorder)
+2016-07-03 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2016-04-03 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2016-02-21 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2015-09-23 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Contraception care (regime/therapy)
+2015-02-15 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2014-04-29 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Chronic pain (finding)
+2014-02-16 (Dr. Leif534 Hane680) : Encounter at DANA FARBER CANCER INSTITUTE : Encounter for Chronic pain (finding)
+2008-02-03 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+2005-01-30 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+1999-01-24 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+1996-01-21 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+1995-01-15 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+1990-12-23 (Dr. Aurelio227 Hilpert278) : Encounter at SOUTH SHORE PRIMARY CARE PC
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2025-04-28 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2024-10-25 : Ultrasound, Heart structure (body structure)
+  2024-03-17 : Ultrasound, Heart structure (body structure)
+  2022-11-10 : Ultrasound, Heart structure (body structure)
+  2020-04-06 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2018-03-19 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2017-03-13 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+--------------------------------------------------------------------------------

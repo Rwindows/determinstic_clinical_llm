@@ -1,0 +1,675 @@
+{
+  "n_test_cases": 55,
+  "per_category": {
+    "observations": {
+      "precision": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 55
+      },
+      "recall": {
+        "mean": 0.9989,
+        "std": 0.0084,
+        "n": 55
+      },
+      "f1": {
+        "mean": 0.9994,
+        "std": 0.0044,
+        "n": 55
+      },
+      "value_accuracy": {
+        "mean": 0.7913,
+        "std": 0.0589
+      },
+      "interpretation_correctness": {
+        "mean": 0.963,
+        "std": 0.065
+      }
+    },
+    "conditions": {
+      "precision": {
+        "mean": 0.9038,
+        "std": 0.2977,
+        "n": 52
+      },
+      "recall": {
+        "mean": 0.8982,
+        "std": 0.2972,
+        "n": 52
+      },
+      "f1": {
+        "mean": 0.9008,
+        "std": 0.2971,
+        "n": 52
+      }
+    },
+    "medications": {
+      "precision": {
+        "mean": 0.9526,
+        "std": 0.1803,
+        "n": 39
+      },
+      "recall": {
+        "mean": 0.9526,
+        "std": 0.1803,
+        "n": 39
+      },
+      "f1": {
+        "mean": 0.9526,
+        "std": 0.1803,
+        "n": 39
+      }
+    }
+  },
+  "overall_f1": {
+    "mean": 0.9452,
+    "std": 0.1562
+  },
+  "per_case": [
+    {
+      "test_case_id": "Charlyn749_Yost751_7_79ba62f3",
+      "anchor_date": "2025-06-09",
+      "oracle_obs": 7,
+      "oracle_cond": 0,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 0.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Alida395_Ferry570_e2_e206610d",
+      "anchor_date": "2025-08-12",
+      "oracle_obs": 9,
+      "oracle_cond": 6,
+      "oracle_med": 4,
+      "obs_f1": 1.0,
+      "cond_f1": 0.9091,
+      "med_f1": 1.0,
+      "overall_f1": 0.9697
+    },
+    {
+      "test_case_id": "Carlo647_Moore224_e5_e5c13c18",
+      "anchor_date": "2025-12-13",
+      "oracle_obs": 17,
+      "oracle_cond": 8,
+      "oracle_med": 4,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Arnette709_Terry864__2c62aa22",
+      "anchor_date": "2025-04-15",
+      "oracle_obs": 14,
+      "oracle_cond": 11,
+      "oracle_med": 4,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Cyril535_Veum823_bad_bada8528",
+      "anchor_date": "2026-01-22",
+      "oracle_obs": 6,
+      "oracle_cond": 5,
+      "oracle_med": 6,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Buffy238_Lekisha909__627cf421",
+      "anchor_date": "2026-01-06",
+      "oracle_obs": 33,
+      "oracle_cond": 7,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Claudia969_Block661__c2e45bd1",
+      "anchor_date": "2025-04-12",
+      "oracle_obs": 20,
+      "oracle_cond": 10,
+      "oracle_med": 2,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Christal240_Jerlene6_8e0f19d9",
+      "anchor_date": "2025-02-04",
+      "oracle_obs": 22,
+      "oracle_cond": 11,
+      "oracle_med": 1,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Elsy53_Kuphal363_ebf_ebfa8876",
+      "anchor_date": "2025-07-13",
+      "oracle_obs": 20,
+      "oracle_cond": 2,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 0.0,
+      "med_f1": 0.0,
+      "overall_f1": 0.5
+    },
+    {
+      "test_case_id": "Ernie189_Rippin620_d_dc422bac",
+      "anchor_date": "2025-01-27",
+      "oracle_obs": 9,
+      "oracle_cond": 3,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Cody889_Funk324_803f_803f0c3b",
+      "anchor_date": "2025-09-10",
+      "oracle_obs": 12,
+      "oracle_cond": 9,
+      "oracle_med": 5,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Jason347_Bruna504_Wa_24159598",
+      "anchor_date": "2025-09-28",
+      "oracle_obs": 13,
+      "oracle_cond": 5,
+      "oracle_med": 1,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Janeen273_Gerhold939_84bd37e1",
+      "anchor_date": "2025-02-18",
+      "oracle_obs": 7,
+      "oracle_cond": 1,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 0.0,
+      "med_f1": 0.0,
+      "overall_f1": 0.5
+    },
+    {
+      "test_case_id": "Jerri638_Leffler128__15a2306b",
+      "anchor_date": "2025-07-14",
+      "oracle_obs": 22,
+      "oracle_cond": 12,
+      "oracle_med": 3,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Fredricka415_Gusikow_bba8af87",
+      "anchor_date": "2025-01-22",
+      "oracle_obs": 9,
+      "oracle_cond": 4,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Kareem959_Osinski784_359313fe",
+      "anchor_date": "2025-05-09",
+      "oracle_obs": 18,
+      "oracle_cond": 1,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 0.0,
+      "med_f1": 0.0,
+      "overall_f1": 0.5
+    },
+    {
+      "test_case_id": "Jenifer459_Carmelia3_eaafac17",
+      "anchor_date": "2025-04-14",
+      "oracle_obs": 18,
+      "oracle_cond": 12,
+      "oracle_med": 2,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Dewey930_Gulgowski81_60577d6d",
+      "anchor_date": "2015-06-08",
+      "oracle_obs": 16,
+      "oracle_cond": 16,
+      "oracle_med": 7,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Corrina72_Micheal721_820662cc",
+      "anchor_date": "2025-04-13",
+      "oracle_obs": 22,
+      "oracle_cond": 20,
+      "oracle_med": 10,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.9,
+      "overall_f1": 0.9667
+    },
+    {
+      "test_case_id": "Lucas404_Harvey63_fa_fab921df",
+      "anchor_date": "2025-02-26",
+      "oracle_obs": 7,
+      "oracle_cond": 4,
+      "oracle_med": 2,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Lucia634_Delr\u00edo329_f_ff598245",
+      "anchor_date": "2025-06-05",
+      "oracle_obs": 17,
+      "oracle_cond": 13,
+      "oracle_med": 1,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Marcelino726_Crona25_e239a7ad",
+      "anchor_date": "2025-12-21",
+      "oracle_obs": 8,
+      "oracle_cond": 0,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 0.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Kendrick479_Farrell9_31070de9",
+      "anchor_date": "2025-11-19",
+      "oracle_obs": 31,
+      "oracle_cond": 13,
+      "oracle_med": 4,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Lacy523_Connelly992__998a9edf",
+      "anchor_date": "2025-10-15",
+      "oracle_obs": 13,
+      "oracle_cond": 9,
+      "oracle_med": 3,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Bernardo699_Trantow6_a39c5dd5",
+      "anchor_date": "2025-10-13",
+      "oracle_obs": 34,
+      "oracle_cond": 16,
+      "oracle_med": 4,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Maricarmen445_Virgin_227c2c88",
+      "anchor_date": "2025-12-13",
+      "oracle_obs": 31,
+      "oracle_cond": 7,
+      "oracle_med": 1,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Maryalice613_Carolin_5a62efee",
+      "anchor_date": "2025-12-13",
+      "oracle_obs": 9,
+      "oracle_cond": 6,
+      "oracle_med": 4,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.75,
+      "overall_f1": 0.9167
+    },
+    {
+      "test_case_id": "Hayley136_Nicolas769_cc5a8d36",
+      "anchor_date": "2026-01-07",
+      "oracle_obs": 32,
+      "oracle_cond": 18,
+      "oracle_med": 7,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Octavia629_O'Hara248_49a34088",
+      "anchor_date": "2025-09-09",
+      "oracle_obs": 18,
+      "oracle_cond": 7,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Kathey482_McKenzie37_c770b214",
+      "anchor_date": "2025-01-02",
+      "oracle_obs": 13,
+      "oracle_cond": 12,
+      "oracle_med": 7,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Oma395_Hermiston71_b_bf898426",
+      "anchor_date": "2025-11-23",
+      "oracle_obs": 8,
+      "oracle_cond": 0,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 0.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Portia383_Hegmann834_ea52e2b7",
+      "anchor_date": "2025-03-25",
+      "oracle_obs": 9,
+      "oracle_cond": 12,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Randal152_Torphy630__701e0b28",
+      "anchor_date": "2025-05-29",
+      "oracle_obs": 21,
+      "oracle_cond": 7,
+      "oracle_med": 1,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Randy380_Toy286_ecd6_ecd6f226",
+      "anchor_date": "2025-05-25",
+      "oracle_obs": 8,
+      "oracle_cond": 5,
+      "oracle_med": 4,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Reed154_White193_79d_79d86b7b",
+      "anchor_date": "2025-12-29",
+      "oracle_obs": 24,
+      "oracle_cond": 6,
+      "oracle_med": 1,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Ricardo560_Erdman779_c01c5085",
+      "anchor_date": "2025-10-31",
+      "oracle_obs": 10,
+      "oracle_cond": 4,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Jonas187_Fritsch593__9d9de30d",
+      "anchor_date": "2025-09-08",
+      "oracle_obs": 20,
+      "oracle_cond": 18,
+      "oracle_med": 7,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Ronni748_Rogahn59_46_460c325f",
+      "anchor_date": "2025-08-19",
+      "oracle_obs": 9,
+      "oracle_cond": 1,
+      "oracle_med": 1,
+      "obs_f1": 1.0,
+      "cond_f1": 0.0,
+      "med_f1": 0.0,
+      "overall_f1": 0.3333
+    },
+    {
+      "test_case_id": "Natisha940_Dare640_8_8f2ed171",
+      "anchor_date": "2025-02-26",
+      "oracle_obs": 19,
+      "oracle_cond": 6,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Clarence5_O'Hara248__e9307eeb",
+      "anchor_date": "2021-12-03",
+      "oracle_obs": 36,
+      "oracle_cond": 21,
+      "oracle_med": 11,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Pat3_Lavera253_Ferry_d35ec3c8",
+      "anchor_date": "2024-03-15",
+      "oracle_obs": 22,
+      "oracle_cond": 8,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Mar\u00eda_Teresa440_Labo_147ef48d",
+      "anchor_date": "2025-06-19",
+      "oracle_obs": 9,
+      "oracle_cond": 14,
+      "oracle_med": 2,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.5,
+      "overall_f1": 0.8333
+    },
+    {
+      "test_case_id": "Theda286_Ankunding27_e2375c1b",
+      "anchor_date": "2025-11-28",
+      "oracle_obs": 8,
+      "oracle_cond": 1,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 0.0,
+      "med_f1": 0.0,
+      "overall_f1": 0.5
+    },
+    {
+      "test_case_id": "Toby274_Schroeder447_318ffef1",
+      "anchor_date": "2013-06-19",
+      "oracle_obs": 12,
+      "oracle_cond": 7,
+      "oracle_med": 3,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Tandra334_Patrica776_328a7e69",
+      "anchor_date": "2025-12-21",
+      "oracle_obs": 6,
+      "oracle_cond": 10,
+      "oracle_med": 2,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Vannessa721_Maggio31_a7dab4b1",
+      "anchor_date": "2023-05-22",
+      "oracle_obs": 10,
+      "oracle_cond": 5,
+      "oracle_med": 0,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 0.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Vincent299_Schowalte_2ddb4d9f",
+      "anchor_date": "2025-07-25",
+      "oracle_obs": 32,
+      "oracle_cond": 20,
+      "oracle_med": 8,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Sarai636_Fannie183_M_cfe00efc",
+      "anchor_date": "2026-01-15",
+      "oracle_obs": 20,
+      "oracle_cond": 14,
+      "oracle_med": 2,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Vivienne78_Shaun461__99da9951",
+      "anchor_date": "2025-04-22",
+      "oracle_obs": 32,
+      "oracle_cond": 11,
+      "oracle_med": 1,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Mariano761_Puga7_aa1_aa14a26a",
+      "anchor_date": "2026-01-08",
+      "oracle_obs": 32,
+      "oracle_cond": 30,
+      "oracle_med": 13,
+      "obs_f1": 0.9677,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 0.9892
+    },
+    {
+      "test_case_id": "Sherly665_Block661_5_59942799",
+      "anchor_date": "2025-04-21",
+      "oracle_obs": 10,
+      "oracle_cond": 5,
+      "oracle_med": 1,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Seth414_Runolfsson90_af6da591",
+      "anchor_date": "2025-05-24",
+      "oracle_obs": 24,
+      "oracle_cond": 17,
+      "oracle_med": 6,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Mar\u00eda_Luisa888_Berna_86f3afde",
+      "anchor_date": "2019-11-09",
+      "oracle_obs": 24,
+      "oracle_cond": 17,
+      "oracle_med": 2,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Towanda270_Lang846_8_81ccf735",
+      "anchor_date": "2025-03-02",
+      "oracle_obs": 19,
+      "oracle_cond": 16,
+      "oracle_med": 4,
+      "obs_f1": 1.0,
+      "cond_f1": 1.0,
+      "med_f1": 1.0,
+      "overall_f1": 1.0
+    },
+    {
+      "test_case_id": "Riva522_Geraldine667_1a0efc0b",
+      "anchor_date": "2025-05-19",
+      "oracle_obs": 20,
+      "oracle_cond": 16,
+      "oracle_med": 1,
+      "obs_f1": 1.0,
+      "cond_f1": 0.9333,
+      "med_f1": 1.0,
+      "overall_f1": 0.9778
+    }
+  ]
+}

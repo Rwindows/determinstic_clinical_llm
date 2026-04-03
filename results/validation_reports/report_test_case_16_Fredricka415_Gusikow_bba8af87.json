@@ -1,0 +1,126 @@
+{
+  "test_case_id": "Fredricka415_Gusikow_bba8af87",
+  "timestamp": "2026-03-31T15:45:02.756173",
+  "anchor_date": "2025-01-22",
+  "narrative_word_count": 224,
+  "oracle_counts": {
+    "observations": 9,
+    "conditions": 4,
+    "medications": 0
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 9,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.7778,
+      "interpretation_correctness": 1.0,
+      "matched": [
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "59576-9",
+          "display": "Body mass index (BMI) [Percentile] Per age and sex"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        },
+        {
+          "loinc": "55758-7",
+          "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
+        },
+        {
+          "loinc": "75626-2",
+          "display": "Total score [AUDIT-C]"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 55.8,
+          "claimed_value": 20.82,
+          "unit": "kg/m2",
+          "relative_diff_pct": 62.69
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 55.8,
+          "claimed_value": 43.6,
+          "unit": "%",
+          "relative_diff_pct": 21.86
+        }
+      ],
+      "interpretation_errors": []
+    },
+    "conditions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 4,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "snomed_code": "314529007",
+          "display": "Medication review due"
+        },
+        {
+          "snomed_code": "105531004",
+          "display": "Housing unsatisfactory"
+        },
+        {
+          "snomed_code": "473461003",
+          "display": "Educated to high school level"
+        },
+        {
+          "snomed_code": "160904001",
+          "display": "Part-time employment"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 0.6667,
+    "recall": 0.6667,
+    "f1": 1.0
+  }
+}

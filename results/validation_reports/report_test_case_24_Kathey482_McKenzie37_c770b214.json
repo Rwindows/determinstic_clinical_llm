@@ -1,0 +1,211 @@
+{
+  "test_case_id": "Kathey482_McKenzie37_c770b214",
+  "timestamp": "2026-03-31T15:45:03.579222",
+  "anchor_date": "2025-01-02",
+  "narrative_word_count": 267,
+  "oracle_counts": {
+    "observations": 13,
+    "conditions": 12,
+    "medications": 7
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 13,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.7692,
+      "interpretation_correctness": 1.0,
+      "matched": [
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2571-8",
+          "display": "Triglyceride [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "18262-6",
+          "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay"
+        },
+        {
+          "loinc": "2085-9",
+          "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        },
+        {
+          "loinc": "76504-0",
+          "display": "Total score [HARK]"
+        },
+        {
+          "loinc": "55758-7",
+          "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
+        },
+        {
+          "loinc": "82667-7",
+          "display": "Total score [DAST-10]"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 182.2,
+          "claimed_value": 104.81,
+          "unit": "mg/dL",
+          "relative_diff_pct": 42.48
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 182.2,
+          "claimed_value": 54.43,
+          "unit": "mg/dL",
+          "relative_diff_pct": 70.13
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 77.1,
+          "claimed_value": 28.08,
+          "unit": "kg/m2",
+          "relative_diff_pct": 63.58
+        }
+      ],
+      "interpretation_errors": []
+    },
+    "conditions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 12,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "snomed_code": "473461003",
+          "display": "Educated to high school level"
+        },
+        {
+          "snomed_code": "162864005",
+          "display": "Body mass index 30+ - obesity"
+        },
+        {
+          "snomed_code": "266948004",
+          "display": "Has a criminal record"
+        },
+        {
+          "snomed_code": "161744009",
+          "display": "Past pregnancy history of miscarriage"
+        },
+        {
+          "snomed_code": "64859006",
+          "display": "Osteoporosis"
+        },
+        {
+          "snomed_code": "59621000",
+          "display": "Essential hypertension"
+        },
+        {
+          "snomed_code": "414545008",
+          "display": "Ischemic heart disease"
+        },
+        {
+          "snomed_code": "274531002",
+          "display": "Abnormal findings diagnostic imaging heart+coronary circulat"
+        },
+        {
+          "snomed_code": "37320007",
+          "display": "Loss of teeth"
+        },
+        {
+          "snomed_code": "73595000",
+          "display": "Stress"
+        },
+        {
+          "snomed_code": "73438004",
+          "display": "Unemployed"
+        },
+        {
+          "snomed_code": "706893006",
+          "display": "Victim of intimate partner abuse"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 7,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "rxnorm_code": "2001499",
+          "display": "Vitamin B12 5 MG/ML Injectable Solution"
+        },
+        {
+          "rxnorm_code": "309362",
+          "display": "Clopidogrel 75 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "312961",
+          "display": "Simvastatin 20 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "866412",
+          "display": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet"
+        },
+        {
+          "rxnorm_code": "705129",
+          "display": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray"
+        },
+        {
+          "rxnorm_code": "979485",
+          "display": "losartan potassium 25 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "904419",
+          "display": "Alendronic acid 10 MG Oral Tablet"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  }
+}

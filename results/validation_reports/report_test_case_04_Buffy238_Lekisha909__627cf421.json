@@ -1,0 +1,318 @@
+{
+  "test_case_id": "Buffy238_Lekisha909__627cf421",
+  "timestamp": "2026-03-31T15:45:01.658044",
+  "anchor_date": "2026-01-06",
+  "narrative_word_count": 414,
+  "oracle_counts": {
+    "observations": 33,
+    "conditions": 7,
+    "medications": 0
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 33,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.7273,
+      "interpretation_correctness": 0.8421,
+      "matched": [
+        {
+          "loinc": "4548-4",
+          "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+        },
+        {
+          "loinc": "2339-0",
+          "display": "Glucose [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "6299-2",
+          "display": "Urea nitrogen [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "38483-4",
+          "display": "Creatinine [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "2947-0",
+          "display": "Sodium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "6298-4",
+          "display": "Potassium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "2069-3",
+          "display": "Chloride [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "20565-8",
+          "display": "Carbon dioxide, total [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2571-8",
+          "display": "Triglyceride [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "18262-6",
+          "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay"
+        },
+        {
+          "loinc": "2085-9",
+          "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "6690-2",
+          "display": "Leukocytes [#/volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "4544-3",
+          "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+        },
+        {
+          "loinc": "787-2",
+          "display": "MCV [Entitic mean volume] in Red Blood Cells by Automated count"
+        },
+        {
+          "loinc": "785-6",
+          "display": "MCH [Entitic mass] by Automated count"
+        },
+        {
+          "loinc": "786-4",
+          "display": "MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count"
+        },
+        {
+          "loinc": "788-0",
+          "display": "Erythrocyte [DistWidth] in Blood by Automated count"
+        },
+        {
+          "loinc": "777-3",
+          "display": "Platelets [#/volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "32207-3",
+          "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "32623-1",
+          "display": "Platelet [Entitic mean volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        },
+        {
+          "loinc": "70274-6",
+          "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]"
+        },
+        {
+          "loinc": "55758-7",
+          "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
+        },
+        {
+          "loinc": "75626-2",
+          "display": "Total score [AUDIT-C]"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood",
+          "oracle_value": 8.99,
+          "claimed_value": 24.89,
+          "unit": "mmol/L",
+          "relative_diff_pct": 176.86
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 173.33,
+          "claimed_value": 123.26,
+          "unit": "mg/dL",
+          "relative_diff_pct": 28.89
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 173.33,
+          "claimed_value": 28.04,
+          "unit": "mg/dL",
+          "relative_diff_pct": 83.82
+        },
+        {
+          "loinc": "4548-4",
+          "display": "Hemoglobin A1c/Hemoglobin.total in Blood",
+          "oracle_value": 5.88,
+          "claimed_value": 13.55,
+          "unit": "g/dL",
+          "relative_diff_pct": 130.44
+        },
+        {
+          "loinc": "38483-4",
+          "display": "Creatinine [Mass/volume] in Blood",
+          "oracle_value": 1.03,
+          "claimed_value": 46.56,
+          "unit": "%",
+          "relative_diff_pct": 4420.39
+        },
+        {
+          "loinc": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count",
+          "oracle_value": 4.8233,
+          "claimed_value": 94.08,
+          "unit": "fL",
+          "relative_diff_pct": 1850.53
+        },
+        {
+          "loinc": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count",
+          "oracle_value": 4.8233,
+          "claimed_value": 35.84,
+          "unit": "g/dL",
+          "relative_diff_pct": 643.06
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 74,
+          "claimed_value": 29.12,
+          "unit": "kg/m2",
+          "relative_diff_pct": 60.65
+        },
+        {
+          "loinc": "788-0",
+          "display": "Erythrocyte [DistWidth] in Blood by Automated count",
+          "oracle_value": 45.548,
+          "claimed_value": 97.0,
+          "unit": "/min",
+          "relative_diff_pct": 112.96
+        }
+      ],
+      "interpretation_errors": [
+        {
+          "test": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "loinc": "2093-3",
+          "value": 173.33,
+          "ref_range": "0.0\u2013200.0",
+          "actual_interpretation": "normal",
+          "stated_interpretation": "low",
+          "correct": false
+        },
+        {
+          "test": "Hemoglobin A1c/Hemoglobin.total in Blood",
+          "loinc": "4548-4",
+          "value": 5.88,
+          "ref_range": "0.0\u20135.7",
+          "actual_interpretation": "high",
+          "stated_interpretation": "normal",
+          "correct": false
+        },
+        {
+          "test": "Erythrocyte [DistWidth] in Blood by Automated count",
+          "loinc": "788-0",
+          "value": 45.548,
+          "ref_range": "11.5\u201314.5",
+          "actual_interpretation": "high",
+          "stated_interpretation": "normal",
+          "correct": false
+        }
+      ]
+    },
+    "conditions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 7,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "snomed_code": "224299000",
+          "display": "Received higher education"
+        },
+        {
+          "snomed_code": "160903007",
+          "display": "Full-time employment"
+        },
+        {
+          "snomed_code": "161744009",
+          "display": "Past pregnancy history of miscarriage"
+        },
+        {
+          "snomed_code": "73595000",
+          "display": "Stress"
+        },
+        {
+          "snomed_code": "91302008",
+          "display": "Sepsis"
+        },
+        {
+          "snomed_code": "314529007",
+          "display": "Medication review due"
+        },
+        {
+          "snomed_code": "714628002",
+          "display": "Prediabetes"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 0.6667,
+    "recall": 0.6667,
+    "f1": 1.0
+  }
+}

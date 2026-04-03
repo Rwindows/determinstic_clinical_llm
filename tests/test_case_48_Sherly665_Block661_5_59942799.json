@@ -1,0 +1,315 @@
+{
+  "test_case_id": "Sherly665_Block661_5_59942799",
+  "patient_id": "Sherly665_Block661_59942799-3ff0-5a1c-7991-f574461bea36",
+  "anchor_encounter_ref": "urn:uuid:59942799-3ff0-5a1c-8d5d-082e8f619f4d",
+  "anchor_date": "2025-04-21",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:44:29.747257",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "59942799-3ff0-5a1c-4309-75d17afa9e1d",
+        "patient_ref": "urn:uuid:59942799-3ff0-5a1c-7991-f574461bea36",
+        "encounter_ref": "urn:uuid:59942799-3ff0-5a1c-8d5d-082e8f619f4d",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 143.1,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-20T22:51:13-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-5efe-62b43e92a76e",
+        "patient_ref": "urn:uuid:59942799-3ff0-5a1c-7991-f574461bea36",
+        "encounter_ref": "urn:uuid:59942799-3ff0-5a1c-8d5d-082e8f619f4d",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-20T22:51:13-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-8024-511693117b14",
+        "patient_ref": "urn:uuid:59942799-3ff0-5a1c-7991-f574461bea36",
+        "encounter_ref": "urn:uuid:59942799-3ff0-5a1c-8d5d-082e8f619f4d",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 56.6,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-20T22:51:13-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-7f2e-6825dc3fe03f",
+        "patient_ref": "urn:uuid:59942799-3ff0-5a1c-7991-f574461bea36",
+        "encounter_ref": "urn:uuid:59942799-3ff0-5a1c-8d5d-082e8f619f4d",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 27.61,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-04-20T22:51:13-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-8e66-c29a550010d0",
+        "patient_ref": "urn:uuid:59942799-3ff0-5a1c-7991-f574461bea36",
+        "encounter_ref": "urn:uuid:59942799-3ff0-5a1c-8d5d-082e8f619f4d",
+        "loinc_code": "59576-9",
+        "display": "Body mass index (BMI) [Percentile] Per age and sex",
+        "value": 89.944,
+        "unit": "%",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-20T22:51:13-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-9d47-eba1823b209e",
+        "patient_ref": "urn:uuid:59942799-3ff0-5a1c-7991-f574461bea36",
+        "encounter_ref": "urn:uuid:59942799-3ff0-5a1c-8d5d-082e8f619f4d",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 96,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-04-20T22:51:13-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-5302-248c86996523",
+        "patient_ref": "urn:uuid:59942799-3ff0-5a1c-7991-f574461bea36",
+        "encounter_ref": "urn:uuid:59942799-3ff0-5a1c-8d5d-082e8f619f4d",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 13,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-04-20T22:51:13-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-557f-5cf5743e7038",
+        "patient_ref": "urn:uuid:59942799-3ff0-5a1c-7991-f574461bea36",
+        "encounter_ref": "urn:uuid:59942799-3ff0-5a1c-8d5d-082e8f619f4d",
+        "loinc_code": "76504-0",
+        "display": "Total score [HARK]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-21T00:24:16-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-d37c-32f71ff4ad8d",
+        "patient_ref": "urn:uuid:59942799-3ff0-5a1c-7991-f574461bea36",
+        "encounter_ref": "urn:uuid:59942799-3ff0-5a1c-8d5d-082e8f619f4d",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-21T00:59:33-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-7a4b-63807bba68ea",
+        "patient_ref": "urn:uuid:59942799-3ff0-5a1c-7991-f574461bea36",
+        "encounter_ref": "urn:uuid:59942799-3ff0-5a1c-8d5d-082e8f619f4d",
+        "loinc_code": "82667-7",
+        "display": "Total score [DAST-10]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-21T01:34:39-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "59942799-3ff0-5a1c-36ba-0f4c2f5c9bb3",
+        "snomed_code": "197927001",
+        "display": "Recurrent urinary tract infection (disorder)",
+        "onset": "2024-05-28"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-878b-d33caefacf28",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "2025-04-20"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-e935-f49945945d85",
+        "snomed_code": "741062008",
+        "display": "Not in labor force (finding)",
+        "onset": "2025-04-20"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-9c90-afdeac64dde1",
+        "snomed_code": "73595000",
+        "display": "Stress (finding)",
+        "onset": "2025-04-20"
+      },
+      {
+        "resource_id": "59942799-3ff0-5a1c-dd4c-b6f28106d0da",
+        "snomed_code": "706893006",
+        "display": "Victim of intimate partner abuse (finding)",
+        "onset": "2025-04-20"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "59942799-3ff0-5a1c-feab-e386ec069ccc",
+        "rxnorm_code": "861467",
+        "display": "Meperidine Hydrochloride 50 MG Oral Tablet",
+        "authored_on": "2023-09-29"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 10,
+    "condition_count": 5,
+    "medication_count": 1,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           143.10 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           56.60 kg                                \nBody mass index (BMI) [Ratio]            39156-5           27.61 kg/m2        18.5-24.9            H\nBody mass index (BMI) [Percentile] Per age and sex 59576-9           89.94 %                                 \nHeart rate                               8867-4            96.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            13.00 /min         12.0-20.0            N\nTotal score [HARK]                       76504-0            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            1.00 {score}                           \nTotal score [DAST-10]                    82667-7            0.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following treatment for recurrent urinary tract infection. During the hospital stay, the patient was assessed for various health parameters and psychological factors. The active diagnoses include recurrent urinary tract infection, stress, and a history of being a victim of intimate partner abuse. The patient is also noted to have received higher education and is currently not in the labor force. \n\nLaboratory and vital sign results were obtained on April 21, 2025. The patient's body height was recorded at 143.10 cm. The pain severity was reported as 2.00 on a scale of 0-10. The body weight was measured at 56.60 kg. The body mass index (BMI) was calculated at 27.61 kg/m2, which is interpreted as elevated, as it exceeds the normal reference range of 18.5-24.9. The BMI percentile for age and sex was noted to be 89.94%. \n\nVital signs included a heart rate of 96.00 beats per minute, which is within the normal range of 60.0-100.0. The respiratory rate was recorded at 13.00 breaths per minute, also within the normal range of 12.0-20.0. The total score on the HARK assessment was 0.00, indicating no reported history of abuse. The Patient Health Questionnaire 2 item (PHQ-2) total score was 1.00, suggesting minimal depressive symptoms. The total score on the DAST-10 was 0.00, indicating no substance abuse issues. \n\nThe patient was prescribed Meperidine Hydrochloride 50 MG Oral Tablet for pain management. The patient is advised to follow up with their primary care provider for ongoing management of their recurrent urinary tract infections and to address any psychological support needs related to stress and past trauma. Overall, the patient is stable for discharge with appropriate follow-up care recommended.",
+    "word_count": 278,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 143.1,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 56.6,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 27.61,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Percentile] Per age and sex",
+          "value": 89.94,
+          "unit": "%",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 96.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 13.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [HARK]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [DAST-10]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Recurrent urinary tract infection"
+        },
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Not in labor force"
+        },
+        {
+          "name": "Stress"
+        },
+        {
+          "name": "Victim of intimate partner abuse"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Meperidine Hydrochloride 50 MG Oral Tablet"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Recurrent urinary tract infection (SNOMED: 197927001)\n- Received higher education (SNOMED: 224299000)\n- Not in labor force (SNOMED: 741062008)\n- Stress (SNOMED: 73595000)\n- Victim of intimate partner abuse (SNOMED: 706893006)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-04-21):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           143.10 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           56.60 kg                                \nBody mass index (BMI) [Ratio]            39156-5           27.61 kg/m2        18.5-24.9            H\nBody mass index (BMI) [Percentile] Per age and sex 59576-9           89.94 %                                 \nHeart rate                               8867-4            96.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            13.00 /min         12.0-20.0            N\nTotal score [HARK]                       76504-0            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            1.00 {score}                           \nTotal score [DAST-10]                    82667-7            0.00 {score}                           \n\nCURRENT MEDICATIONS:\n- Meperidine Hydrochloride 50 MG Oral Tablet (RxNorm: 861467)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "test_case_id": "Elsy53_Kuphal363_ebf_ebfa8876",
+  "timestamp": "2026-03-31T15:45:02.307304",
+  "anchor_date": "2025-07-13",
+  "narrative_word_count": 232,
+  "oracle_counts": {
+    "observations": 20,
+    "conditions": 2,
+    "medications": 0
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 20,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.75,
+      "interpretation_correctness": 0.9231,
+      "matched": [
+        {
+          "loinc": "6690-2",
+          "display": "Leukocytes [#/volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "4544-3",
+          "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+        },
+        {
+          "loinc": "787-2",
+          "display": "MCV [Entitic mean volume] in Red Blood Cells by Automated count"
+        },
+        {
+          "loinc": "785-6",
+          "display": "MCH [Entitic mass] by Automated count"
+        },
+        {
+          "loinc": "786-4",
+          "display": "MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count"
+        },
+        {
+          "loinc": "788-0",
+          "display": "Erythrocyte [DistWidth] in Blood by Automated count"
+        },
+        {
+          "loinc": "777-3",
+          "display": "Platelets [#/volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "32207-3",
+          "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "32623-1",
+          "display": "Platelet [Entitic mean volume] in Blood by Automated count"
+        },
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        },
+        {
+          "loinc": "70274-6",
+          "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]"
+        },
+        {
+          "loinc": "55758-7",
+          "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
+        },
+        {
+          "loinc": "44261-6",
+          "display": "Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count",
+          "oracle_value": 5.1281,
+          "claimed_value": 84.4,
+          "unit": "fL",
+          "relative_diff_pct": 1545.83
+        },
+        {
+          "loinc": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count",
+          "oracle_value": 5.1281,
+          "claimed_value": 35.9,
+          "unit": "g/dL",
+          "relative_diff_pct": 600.06
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 57.3,
+          "claimed_value": 19.61,
+          "unit": "kg/m2",
+          "relative_diff_pct": 65.78
+        },
+        {
+          "loinc": "788-0",
+          "display": "Erythrocyte [DistWidth] in Blood by Automated count",
+          "oracle_value": 42.079,
+          "claimed_value": 73.0,
+          "unit": "/min",
+          "relative_diff_pct": 73.48
+        },
+        {
+          "loinc": "55758-7",
+          "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "oracle_value": 5,
+          "claimed_value": 3.0,
+          "unit": "{score}",
+          "relative_diff_pct": 40.0
+        }
+      ],
+      "interpretation_errors": [
+        {
+          "test": "Erythrocyte [DistWidth] in Blood by Automated count",
+          "loinc": "788-0",
+          "value": 42.079,
+          "ref_range": "11.5\u201314.5",
+          "actual_interpretation": "high",
+          "stated_interpretation": "normal",
+          "correct": false
+        }
+      ]
+    },
+    "conditions": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp_spurious": 2,
+      "fn_missing": 2,
+      "matched": [],
+      "missing": [
+        {
+          "snomed_code": "224299000",
+          "display": "Received higher education"
+        },
+        {
+          "snomed_code": "160903007",
+          "display": "Full-time employment"
+        }
+      ],
+      "spurious": [
+        {
+          "name": "Received higher education (SNOMED: 224299000)"
+        },
+        {
+          "name": "Full-time employment (SNOMED: 160903007)"
+        }
+      ]
+    },
+    "medications": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 0.3333,
+    "recall": 0.3333,
+    "f1": 0.5
+  }
+}

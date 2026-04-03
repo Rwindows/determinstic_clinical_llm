@@ -1,0 +1,327 @@
+Ronni748 Rogahn59
+=================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              F
+Age:                 15
+Birth Date:          2010-07-06
+Marital Status:      S
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-06-30[CURRENT] : {7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day]
+  2023-08-22[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-08-19 -            : Medication review due (situation)
+  2023-08-22 - 2023-08-22 : Primary dental caries (disorder)
+  2023-08-08 - 2023-08-22 : Gingivitis (disorder)
+  2022-08-02 - 2022-08-16 : Gingivitis (disorder)
+  2021-02-06 - 2021-03-12 : Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder)
+  2021-02-06 - 2021-03-12 : Fever (finding)
+  2021-02-06 - 2021-03-12 : Cough (finding)
+  2021-02-06 - 2021-02-06 : Suspected disease caused by Severe acute respiratory coronavirus 2 (situation)
+  2020-07-28 - 2020-08-05 : Viral sinusitis (disorder)
+  2018-07-10 - 2024-08-13 : Medication review due (situation)
+  2015-06-23 - 2017-07-04 : Medication review due (situation)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2021-02-06[STOPPED] : Infectious disease care plan (record artifact)
+                         Activity: Airborne precautions (procedure)
+                         Activity: Isolation of infected patient (procedure)
+  2021-02-06[STOPPED] : Infectious disease care plan (record artifact)
+                         Activity: Airborne precautions (procedure)
+                         Activity: Personal protective equipment (physical object)
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-08-19 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2025-08-19 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 0.0 {score}
+  2024-08-13 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 25.0 {score}
+  2024-08-13 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 12.0 {score}
+  2023-08-08 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 4.0 {score}
+  2023-08-08 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2022-08-02 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 4.0 {score}
+  2021-07-27 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 10.2 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.5 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.2 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 47.2 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 89.0 fL
+           - MCH [Entitic mass] by Automated count    27.4 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.4 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 43.9 fL
+           - Platelets [#/volume] in Blood by Automated count 251.5 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 405.0 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.0 fL
+  2021-02-06 : SARS-CoV-2 (COVID-19) RNA panel - Respiratory system specimen by NAA with probe detection
+           - SARS-CoV-2 (COVID-19) RNA panel - Respiratory system specimen by NAA with probe detection Detected (qualifier value) 
+  2021-02-06 : Respiratory pathogens DNA and RNA panel - Respiratory system specimen by NAA with probe detection
+           - Influenza virus A RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Influenza virus B RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Respiratory syncytial virus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Parainfluenza virus 1 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Parainfluenza virus 2 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Parainfluenza virus 3 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Rhinovirus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Human metapneumovirus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+           - Adenovirus A+B+C+D+E DNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2016-06-28 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 3.8 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.2 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        12.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 47.6 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.4 fL
+           - MCH [Entitic mass] by Automated count    27.7 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.3 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 42.3 fL
+           - Platelets [#/volume] in Blood by Automated count 309.4 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 297.3 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 12.0 fL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-08-19 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2025-08-19 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 0.0 {score}
+  2025-08-19 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-08-19 : Respiratory rate                         13.0 /min
+  2025-08-19 : Heart rate                               78.0 /min
+  2025-08-19 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 84.0 mm[Hg]
+           - Systolic Blood Pressure                  106.0 mm[Hg]
+  2025-08-19 : Body mass index (BMI) [Percentile] Per age and sex 95.3 %
+  2025-08-19 : Body mass index (BMI) [Ratio]            28.5 kg/m2
+  2025-08-19 : Body Weight                              72.8 kg
+  2025-08-19 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2025-08-19 : Body Height                              160.0 cm
+  2024-08-13 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 25.0 {score}
+  2024-08-13 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 12.0 {score}
+  2024-08-13 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-08-13 : Respiratory rate                         14.0 /min
+  2024-08-13 : Heart rate                               61.0 /min
+  2024-08-13 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 83.0 mm[Hg]
+           - Systolic Blood Pressure                  103.0 mm[Hg]
+  2024-08-13 : Body mass index (BMI) [Percentile] Per age and sex 94.5 %
+  2024-08-13 : Body mass index (BMI) [Ratio]            27.0 kg/m2
+  2024-08-13 : Body Weight                              67.8 kg
+  2024-08-13 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2024-08-13 : Body Height                              158.6 cm
+  2023-08-08 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 4.0 {score}
+  2023-08-08 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2023-08-08 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2023-08-08 : Respiratory rate                         15.0 /min
+  2023-08-08 : Heart rate                               82.0 /min
+  2023-08-08 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 80.0 mm[Hg]
+           - Systolic Blood Pressure                  94.0 mm[Hg]
+  2023-08-08 : Body mass index (BMI) [Percentile] Per age and sex 94.8 %
+  2023-08-08 : Body mass index (BMI) [Ratio]            26.2 kg/m2
+  2023-08-08 : Body Weight                              63.5 kg
+  2023-08-08 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2023-08-08 : Body Height                              155.6 cm
+  2022-08-02 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 4.0 {score}
+  2022-08-02 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-08-02 : Respiratory rate                         15.0 /min
+  2022-08-02 : Heart rate                               78.0 /min
+  2022-08-02 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 85.0 mm[Hg]
+           - Systolic Blood Pressure                  105.0 mm[Hg]
+  2022-08-02 : Body mass index (BMI) [Percentile] Per age and sex 94.2 %
+  2022-08-02 : Body mass index (BMI) [Ratio]            24.8 kg/m2
+  2022-08-02 : Body Weight                              55.1 kg
+  2022-08-02 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2022-08-02 : Body Height                              149.2 cm
+  2021-07-27 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2021-07-27 : Platelet [Entitic mean volume] in Blood by Automated count 10.0 fL
+  2021-07-27 : Platelet distribution width [Entitic volume] in Blood by Automated count 405.0 fL
+  2021-07-27 : Platelets [#/volume] in Blood by Automated count 251.5 10*3/uL
+  2021-07-27 : Erythrocyte [DistWidth] in Blood by Automated count 43.9 fL
+  2021-07-27 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.4 g/dL
+  2021-07-27 : MCH [Entitic mass] by Automated count    27.4 pg
+  2021-07-27 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 89.0 fL
+  2021-07-27 : Hematocrit [Volume Fraction] of Blood by Automated count 47.2 %
+  2021-07-27 : Hemoglobin [Mass/volume] in Blood        13.2 g/dL
+  2021-07-27 : Erythrocytes [#/volume] in Blood by Automated count 4.5 10*6/uL
+  2021-07-27 : Leukocytes [#/volume] in Blood by Automated count 10.2 10*3/uL
+  2021-07-27 : Respiratory rate                         15.0 /min
+  2021-07-27 : Heart rate                               64.0 /min
+  2021-07-27 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 75.0 mm[Hg]
+           - Systolic Blood Pressure                  104.0 mm[Hg]
+  2021-07-27 : Body mass index (BMI) [Percentile] Per age and sex 93.6 %
+  2021-07-27 : Body mass index (BMI) [Ratio]            23.4 kg/m2
+  2021-07-27 : Body Weight                              47.1 kg
+  2021-07-27 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2021-07-27 : Body Height                              142.0 cm
+  2021-02-06 : SARS-CoV-2 (COVID-19) RNA panel - Respiratory system specimen by NAA with probe detection Detected (qualifier value) 
+  2021-02-06 : Adenovirus A+B+C+D+E DNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-02-06 : Human metapneumovirus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-02-06 : Rhinovirus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-02-06 : Parainfluenza virus 3 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-02-06 : Parainfluenza virus 2 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-02-06 : Parainfluenza virus 1 RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-02-06 : Respiratory syncytial virus RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-02-06 : Influenza virus B RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-02-06 : Influenza virus A RNA [Presence] in Respiratory system specimen by NAA with probe detection Negative (qualifier value) 
+  2021-02-06 : Body Weight                              44.3 kg
+  2021-02-06 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 80.0 mm[Hg]
+           - Systolic Blood Pressure                  107.0 mm[Hg]
+  2021-02-06 : Oxygen saturation in Arterial blood      81.5 %
+  2021-02-06 : Heart rate                               100.8 /min
+  2021-02-06 : Respiratory rate                         35.7 /min
+  2021-02-06 : Body temperature                         41.7 Cel
+  2020-07-21 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2020-07-21 : Respiratory rate                         15.0 /min
+  2020-07-21 : Heart rate                               64.0 /min
+  2020-07-21 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 83.0 mm[Hg]
+           - Systolic Blood Pressure                  101.0 mm[Hg]
+  2020-07-21 : Body mass index (BMI) [Percentile] Per age and sex 93.1 %
+  2020-07-21 : Body mass index (BMI) [Ratio]            22.0 kg/m2
+  2020-07-21 : Body Weight                              40.8 kg
+  2020-07-21 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2020-07-21 : Body Height                              136.2 cm
+  2019-07-16 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-07-16 : Respiratory rate                         13.0 /min
+  2019-07-16 : Heart rate                               90.0 /min
+  2019-07-16 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 81.0 mm[Hg]
+           - Systolic Blood Pressure                  101.0 mm[Hg]
+  2019-07-16 : Body mass index (BMI) [Percentile] Per age and sex 93.6 %
+  2019-07-16 : Body mass index (BMI) [Ratio]            21.2 kg/m2
+  2019-07-16 : Body Weight                              36.4 kg
+  2019-07-16 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2019-07-16 : Body Height                              131.2 cm
+  2018-07-10 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-07-10 : Respiratory rate                         15.0 /min
+  2018-07-10 : Heart rate                               78.0 /min
+  2018-07-10 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 85.0 mm[Hg]
+           - Systolic Blood Pressure                  102.0 mm[Hg]
+  2018-07-10 : Body mass index (BMI) [Percentile] Per age and sex 96.3 %
+  2018-07-10 : Body mass index (BMI) [Ratio]            21.5 kg/m2
+  2018-07-10 : Body Weight                              34.1 kg
+  2018-07-10 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2018-07-10 : Body Height                              126.0 cm
+  2017-07-04 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-07-04 : Respiratory rate                         16.0 /min
+  2017-07-04 : Heart rate                               78.0 /min
+  2017-07-04 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 85.0 mm[Hg]
+           - Systolic Blood Pressure                  99.0 mm[Hg]
+  2017-07-04 : Body mass index (BMI) [Percentile] Per age and sex 96.6 %
+  2017-07-04 : Body mass index (BMI) [Ratio]            20.4 kg/m2
+  2017-07-04 : Body Weight                              29.2 kg
+  2017-07-04 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2017-07-04 : Body Height                              119.6 cm
+  2016-06-28 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-06-28 : Platelet [Entitic mean volume] in Blood by Automated count 12.0 fL
+  2016-06-28 : Platelet distribution width [Entitic volume] in Blood by Automated count 297.3 fL
+  2016-06-28 : Platelets [#/volume] in Blood by Automated count 309.4 10*3/uL
+  2016-06-28 : Erythrocyte [DistWidth] in Blood by Automated count 42.3 fL
+  2016-06-28 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.3 g/dL
+  2016-06-28 : MCH [Entitic mass] by Automated count    27.7 pg
+  2016-06-28 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.4 fL
+  2016-06-28 : Hematocrit [Volume Fraction] of Blood by Automated count 47.6 %
+  2016-06-28 : Hemoglobin [Mass/volume] in Blood        12.6 g/dL
+  2016-06-28 : Erythrocytes [#/volume] in Blood by Automated count 4.2 10*6/uL
+  2016-06-28 : Leukocytes [#/volume] in Blood by Automated count 3.8 10*3/uL
+  2016-06-28 : Respiratory rate                         13.0 /min
+  2016-06-28 : Heart rate                               93.0 /min
+  2016-06-28 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 85.0 mm[Hg]
+           - Systolic Blood Pressure                  102.0 mm[Hg]
+  2016-06-28 : Body mass index (BMI) [Percentile] Per age and sex 93.6 %
+  2016-06-28 : Body mass index (BMI) [Ratio]            18.4 kg/m2
+  2016-06-28 : Body Weight                              23.4 kg
+  2016-06-28 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2016-06-28 : Body Height                              112.9 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-08-19 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2025-08-19 : Depression screening (procedure)
+  2025-08-19 : Assessment of anxiety (procedure)
+  2024-08-13 : Anticipatory guidance (procedure)
+  2024-08-13 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2024-08-13 : Assessment of substance use (procedure)
+  2024-08-13 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2024-08-13 : Depression screening (procedure)
+  2024-08-13 : Assessment of anxiety (procedure)
+  2024-08-13 : Medication reconciliation (procedure)
+  2023-08-22 : Oral health education (procedure) for Gingivitis (disorder)
+  2023-08-22 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2023-08-22 : Restoration of tooth with coverage of all cusps using dental filling material (procedure) for Primary dental caries (disorder)
+  2023-08-22 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2023-08-22 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2023-08-22 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2023-08-22 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2023-08-22 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2023-08-08 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2023-08-08 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2023-08-08 : Depression screening (procedure)
+  2023-08-08 : Assessment of anxiety (procedure)
+  2022-08-16 : Oral health education (procedure) for Gingivitis (disorder)
+  2022-08-16 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2022-08-16 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2022-08-16 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2022-08-16 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2022-08-16 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2022-08-02 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2022-08-02 : Anticipatory guidance (procedure)
+  2022-08-02 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2022-08-02 : Assessment of substance use (procedure)
+  2022-08-02 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2022-08-02 : Depression screening (procedure)
+  2021-02-06 : Face mask (physical object) for Suspected disease caused by Severe acute respiratory coronavirus 2 (situation)
+  2017-07-04 : Medication reconciliation (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-08-19 : Influenza, split virus, trivalent, PF
+  2024-08-13 : Influenza, split virus, trivalent, PF
+  2023-08-08 : HPV, quadrivalent
+  2023-08-08 : Influenza, split virus, trivalent, PF
+  2022-08-16 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2022-08-02 : HPV, quadrivalent
+  2022-08-02 : Influenza, split virus, trivalent, PF
+  2022-07-19 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2021-07-27 : meningococcal MCV4P
+  2021-07-27 : HPV, quadrivalent
+  2021-07-27 : Influenza, split virus, trivalent, PF
+  2021-07-27 : Tdap
+  2020-07-21 : Influenza, split virus, trivalent, PF
+  2019-07-16 : Influenza, split virus, trivalent, PF
+  2018-07-10 : Influenza, split virus, trivalent, PF
+  2017-07-04 : Influenza, split virus, trivalent, PF
+  2016-06-28 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-08-19 (Dr. Quentin28 Kertzmann286) : Encounter at MARLBORO INTERNAL MEDICINE PC
+2025-06-30 (Dr. Gregg522 Willms744) : Encounter at MARLBOROUGH HOSPITAL CORP : Encounter for Contraception care (regime/therapy)
+2024-08-13 (Dr. Quentin28 Kertzmann286) : Encounter at MARLBORO INTERNAL MEDICINE PC
+2023-08-22 (Dr. Gregg522 Willms744) : Encounter at MARLBOROUGH HOSPITAL CORP : Encounter for Gingivitis (disorder)
+2023-08-08 (Dr. Quentin28 Kertzmann286) : Encounter at MARLBORO INTERNAL MEDICINE PC
+2022-08-16 (Dr. Gregg522 Willms744) : Encounter at MARLBOROUGH HOSPITAL CORP : Encounter for Gingivitis (disorder)
+2022-08-16 (Dr. Gregg522 Willms744) : Encounter at MARLBOROUGH HOSPITAL CORP
+2022-08-02 (Dr. Quentin28 Kertzmann286) : Encounter at MARLBORO INTERNAL MEDICINE PC
+2022-07-19 (Dr. Gregg522 Willms744) : Encounter at MARLBOROUGH HOSPITAL CORP
+2021-07-27 (Dr. Quentin28 Kertzmann286) : Encounter at MARLBORO INTERNAL MEDICINE PC
+2021-02-06 (Dr. Gregg522 Willms744) : Encounter at MARLBOROUGH HOSPITAL CORP : Encounter for Suspected disease caused by Severe acute respiratory coronavirus 2 (situation)
+2020-07-28 (Dr. Gregg522 Willms744) : Encounter at MARLBOROUGH HOSPITAL CORP : Encounter for Viral sinusitis (disorder)
+2020-07-21 (Dr. Quentin28 Kertzmann286) : Encounter at MARLBORO INTERNAL MEDICINE PC
+2019-07-16 (Dr. Quentin28 Kertzmann286) : Encounter at MARLBORO INTERNAL MEDICINE PC
+2018-07-10 (Dr. Quentin28 Kertzmann286) : Encounter at MARLBORO INTERNAL MEDICINE PC
+2017-07-04 (Dr. Quentin28 Kertzmann286) : Encounter at MARLBORO INTERNAL MEDICINE PC
+2016-06-28 (Dr. Quentin28 Kertzmann286) : Encounter at MARLBORO INTERNAL MEDICINE PC
+2015-06-23 (Dr. Quentin28 Kertzmann286) : Encounter at MARLBORO INTERNAL MEDICINE PC
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+--------------------------------------------------------------------------------

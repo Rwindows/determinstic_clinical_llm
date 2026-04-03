@@ -1,0 +1,211 @@
+{
+  "test_case_id": "Jenifer459_Carmelia3_eaafac17",
+  "timestamp": "2026-03-31T15:45:02.831328",
+  "anchor_date": "2025-04-14",
+  "narrative_word_count": 324,
+  "oracle_counts": {
+    "observations": 18,
+    "conditions": 12,
+    "medications": 2
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 18,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.8333,
+      "interpretation_correctness": 1.0,
+      "matched": [
+        {
+          "loinc": "4548-4",
+          "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+        },
+        {
+          "loinc": "2339-0",
+          "display": "Glucose [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "6299-2",
+          "display": "Urea nitrogen [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "38483-4",
+          "display": "Creatinine [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "2947-0",
+          "display": "Sodium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "6298-4",
+          "display": "Potassium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "2069-3",
+          "display": "Chloride [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "20565-8",
+          "display": "Carbon dioxide, total [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        },
+        {
+          "loinc": "55758-7",
+          "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
+        },
+        {
+          "loinc": "44261-6",
+          "display": "Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]"
+        },
+        {
+          "loinc": "82667-7",
+          "display": "Total score [DAST-10]"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood",
+          "oracle_value": 9.83,
+          "claimed_value": 21.92,
+          "unit": "mmol/L",
+          "relative_diff_pct": 122.99
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 74.4,
+          "claimed_value": 30.97,
+          "unit": "kg/m2",
+          "relative_diff_pct": 58.37
+        },
+        {
+          "loinc": "55758-7",
+          "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "oracle_value": 3,
+          "claimed_value": 21.0,
+          "unit": "{score}",
+          "relative_diff_pct": 600.0
+        }
+      ],
+      "interpretation_errors": []
+    },
+    "conditions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 12,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "snomed_code": "160968000",
+          "display": "Risk activity involvement"
+        },
+        {
+          "snomed_code": "224299000",
+          "display": "Received higher education"
+        },
+        {
+          "snomed_code": "266948004",
+          "display": "Has a criminal record"
+        },
+        {
+          "snomed_code": "162864005",
+          "display": "Body mass index 30+ - obesity"
+        },
+        {
+          "snomed_code": "714628002",
+          "display": "Prediabetes"
+        },
+        {
+          "snomed_code": "271737000",
+          "display": "Anemia"
+        },
+        {
+          "snomed_code": "706893006",
+          "display": "Victim of intimate partner abuse"
+        },
+        {
+          "snomed_code": "82423001",
+          "display": "Chronic pain"
+        },
+        {
+          "snomed_code": "278860009",
+          "display": "Chronic low back pain"
+        },
+        {
+          "snomed_code": "60573004",
+          "display": "Aortic valve stenosis"
+        },
+        {
+          "snomed_code": "314529007",
+          "display": "Medication review due"
+        },
+        {
+          "snomed_code": "160903007",
+          "display": "Full-time employment"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "rxnorm_code": "1049625",
+          "display": "Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]"
+        },
+        {
+          "rxnorm_code": "1049504",
+          "display": "Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  }
+}

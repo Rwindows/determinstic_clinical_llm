@@ -1,0 +1,25 @@
+START,STOP,PATIENT,ENCOUNTER,CODE,SYSTEM,DESCRIPTION,TYPE,CATEGORY,REACTION1,DESCRIPTION1,SEVERITY1,REACTION2,DESCRIPTION2,SEVERITY2
+1998-04-20,,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-9e14-4bec90845156,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1998-04-20,,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-9e14-4bec90845156,84489001,SNOMED-CT,Mold (organism),allergy,environment,,,,,,
+1998-04-20,,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-9e14-4bec90845156,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,49727002,Cough (finding),MODERATE,271807003,Eruption of skin (disorder),MILD
+1998-04-20,,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-9e14-4bec90845156,256277009,SNOMED-CT,Grass pollen (substance),allergy,environment,,,,,,
+1998-04-20,,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-9e14-4bec90845156,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+1998-04-20,,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-9e14-4bec90845156,7984,RxNorm,Penicillin V,allergy,medication,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+1998-04-20,,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-9e14-4bec90845156,102263004,SNOMED-CT,Eggs (edible) (substance),allergy,food,247472004,Wheal (finding),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+1998-04-20,,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-9e14-4bec90845156,442571000124108,SNOMED-CT,Tree nut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+1929-12-09,,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-9532-3e167fe576c6,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+1929-12-09,,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-9532-3e167fe576c6,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,,,,,,
+1929-12-09,,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-9532-3e167fe576c6,29046,RxNorm,Lisinopril,intolerance,medication,,,,,,
+1929-12-09,,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-9532-3e167fe576c6,1191,RxNorm,Aspirin,allergy,medication,247472004,Wheal (finding),MODERATE,,,
+1929-12-09,,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-9532-3e167fe576c6,735029006,SNOMED-CT,Shellfish (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+2000-12-18,,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-efab-40238dd3d2c5,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+2000-12-18,,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-efab-40238dd3d2c5,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+2000-12-18,,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-efab-40238dd3d2c5,1191,RxNorm,Aspirin,allergy,medication,247472004,Wheal (finding),MODERATE,21522001,Abdominal pain (finding),MODERATE
+2000-12-18,,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-efab-40238dd3d2c5,762952008,SNOMED-CT,Peanut (substance),allergy,food,247472004,Wheal (finding),MODERATE,56018004,Wheezing (finding),MILD
+2003-03-22,,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-0589-6d0ec26a6a24,609328004,SNOMED-CT,Allergic disposition (finding),allergy,environment,,,,,,
+2003-03-22,,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-0589-6d0ec26a6a24,84489001,SNOMED-CT,Mold (organism),allergy,environment,267101005,Nasal discharge present (situation),MILD,,,
+2003-03-22,,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-0589-6d0ec26a6a24,260147004,SNOMED-CT,House dust mite (organism),allergy,environment,,,,,,
+2003-03-22,,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-0589-6d0ec26a6a24,264287008,SNOMED-CT,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,271807003,Eruption of skin (disorder),MILD
+2003-03-22,,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-0589-6d0ec26a6a24,782576004,SNOMED-CT,Tree pollen (substance),allergy,environment,,,,,,
+2003-03-22,,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-0589-6d0ec26a6a24,29046,RxNorm,Lisinopril,intolerance,medication,,,,,,
+2003-03-22,,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-0589-6d0ec26a6a24,735971005,SNOMED-CT,Fish (substance),allergy,food,271807003,Eruption of skin (disorder),MILD,,,

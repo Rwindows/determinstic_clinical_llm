@@ -1,0 +1,326 @@
+{
+  "test_case_id": "Alida395_Ferry570_e2_e206610d",
+  "patient_id": "Alida395_Ferry570_e206610d-0f7d-4a98-cc67-392d99c570e3",
+  "anchor_encounter_ref": "urn:uuid:e206610d-0f7d-4a98-27f2-11bc5523b444",
+  "anchor_date": "2025-08-12",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:42:50.058089",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "e206610d-0f7d-4a98-885b-46c663576f37",
+        "patient_ref": "urn:uuid:e206610d-0f7d-4a98-cc67-392d99c570e3",
+        "encounter_ref": "urn:uuid:e206610d-0f7d-4a98-27f2-11bc5523b444",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 155.7,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-12T03:22:36-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-4046-92bafa3ea6cd",
+        "patient_ref": "urn:uuid:e206610d-0f7d-4a98-cc67-392d99c570e3",
+        "encounter_ref": "urn:uuid:e206610d-0f7d-4a98-27f2-11bc5523b444",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-12T03:22:36-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-a923-7b6b6268c7c7",
+        "patient_ref": "urn:uuid:e206610d-0f7d-4a98-cc67-392d99c570e3",
+        "encounter_ref": "urn:uuid:e206610d-0f7d-4a98-27f2-11bc5523b444",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 59.5,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-12T03:22:36-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-b130-a62b91980882",
+        "patient_ref": "urn:uuid:e206610d-0f7d-4a98-cc67-392d99c570e3",
+        "encounter_ref": "urn:uuid:e206610d-0f7d-4a98-27f2-11bc5523b444",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 24.55,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-08-12T03:22:36-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-1e7e-76d79e3fcfe4",
+        "patient_ref": "urn:uuid:e206610d-0f7d-4a98-cc67-392d99c570e3",
+        "encounter_ref": "urn:uuid:e206610d-0f7d-4a98-27f2-11bc5523b444",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 89,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-08-12T03:22:36-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-0bd8-ff9a4908152b",
+        "patient_ref": "urn:uuid:e206610d-0f7d-4a98-cc67-392d99c570e3",
+        "encounter_ref": "urn:uuid:e206610d-0f7d-4a98-27f2-11bc5523b444",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 15,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-08-12T03:22:36-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-e8d9-a7303dce388d",
+        "patient_ref": "urn:uuid:e206610d-0f7d-4a98-cc67-392d99c570e3",
+        "encounter_ref": "urn:uuid:e206610d-0f7d-4a98-27f2-11bc5523b444",
+        "loinc_code": "76504-0",
+        "display": "Total score [HARK]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-12T04:42:47-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-c462-3c15a4de8fb7",
+        "patient_ref": "urn:uuid:e206610d-0f7d-4a98-cc67-392d99c570e3",
+        "encounter_ref": "urn:uuid:e206610d-0f7d-4a98-27f2-11bc5523b444",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-12T05:17:16-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-4eb8-851c2d641c4d",
+        "patient_ref": "urn:uuid:e206610d-0f7d-4a98-cc67-392d99c570e3",
+        "encounter_ref": "urn:uuid:e206610d-0f7d-4a98-27f2-11bc5523b444",
+        "loinc_code": "75626-2",
+        "display": "Total score [AUDIT-C]",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-12T05:48:25-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "e206610d-0f7d-4a98-2561-8b2c4aa4cc19",
+        "snomed_code": "160968000",
+        "display": "Risk activity involvement (finding)",
+        "onset": "2022-07-26"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-6b3d-de3e60414e3f",
+        "snomed_code": "82423001",
+        "display": "Chronic pain (finding)",
+        "onset": "2023-07-13"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-c739-112ec94abafe",
+        "snomed_code": "278860009",
+        "display": "Chronic low back pain (finding)",
+        "onset": "2023-07-13"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-22f0-200c6e72ca42",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "2023-08-01"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-5055-aaf640b0ee0e",
+        "snomed_code": "314529007",
+        "display": "Medication review due (situation)",
+        "onset": "2025-08-12"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-7c24-48fdf5088776",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2025-08-12"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "e206610d-0f7d-4a98-da67-e9c81adec952",
+        "rxnorm_code": "993770",
+        "display": "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet",
+        "authored_on": "2025-08-12"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-2b4b-17d92fb38cfb",
+        "rxnorm_code": "1049625",
+        "display": "Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]",
+        "authored_on": "2025-08-12"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-c231-491607a0241f",
+        "rxnorm_code": "245134",
+        "display": "72 HR Fentanyl 0.025 MG/HR Transdermal System",
+        "authored_on": "2025-08-12"
+      },
+      {
+        "resource_id": "e206610d-0f7d-4a98-cba3-cee495083d25",
+        "rxnorm_code": "1860491",
+        "display": "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule",
+        "authored_on": "2025-08-12"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 9,
+    "condition_count": 6,
+    "medication_count": 4,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           155.70 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            1.00 {score}                           \nBody Weight                              29463-7           59.50 kg                                \nBody mass index (BMI) [Ratio]            39156-5           24.55 kg/m2        18.5-24.9            N\nHeart rate                               8867-4            89.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N\nTotal score [HARK]                       76504-0            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            0.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            2.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following a comprehensive evaluation and management plan. The active diagnoses include risk activity involvement, chronic pain, chronic low back pain, medication review due, and full-time employment. The patient reported a pain severity score of 1.00 on a scale of 0-10, indicating minimal pain at the time of assessment. \n\nLaboratory and vital sign results were obtained during the encounter on 2025-08-12. The patient's body height was measured at 155.70 cm, and body weight was recorded at 59.50 kg, resulting in a body mass index (BMI) of 24.55 kg/m2, which is interpreted as normal (reference range: 18.5-24.9). Vital signs included a heart rate of 89.00 beats per minute, which is within the normal range (60.0-100.0), and a respiratory rate of 15.00 breaths per minute, also normal (reference range: 12.0-20.0). The total score for the HARK assessment was 0.00, indicating no risk factors identified. The Patient Health Questionnaire 2 item (PHQ-2) total score was 0.00, suggesting no depressive symptoms, and the total score for the AUDIT-C was 2.00, indicating low risk for alcohol use disorder.\n\nThe patient was prescribed the following medications at discharge: Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet, Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet (Percocet), a 72 HR Fentanyl 0.025 MG/HR Transdermal System, and a 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule. These medications are intended to manage the patient's chronic pain effectively. \n\nIn summary, the patient is stable for discharge with a management plan in place for ongoing care and follow-up regarding their chronic pain and medication review. The patient is advised to adhere to the prescribed medication regimen and to follow up with their healthcare provider as needed.",
+    "word_count": 284,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 155.7,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 59.5,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 24.55,
+          "unit": "kg/m2",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 89.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 15.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [HARK]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [AUDIT-C]",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Risk activity involvement"
+        },
+        {
+          "name": "Chronic pain"
+        },
+        {
+          "name": "Chronic low back pain"
+        },
+        {
+          "name": "Medication review due"
+        },
+        {
+          "name": "Full-time employment"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet"
+        },
+        {
+          "name": "Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]"
+        },
+        {
+          "name": "72 HR Fentanyl 0.025 MG/HR Transdermal System"
+        },
+        {
+          "name": "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Risk activity involvement (SNOMED: 160968000)\n- Chronic pain (SNOMED: 82423001)\n- Chronic low back pain (SNOMED: 278860009)\n- Received higher education (SNOMED: 224299000)\n- Medication review due (SNOMED: 314529007)\n- Full-time employment (SNOMED: 160903007)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-08-12):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           155.70 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            1.00 {score}                           \nBody Weight                              29463-7           59.50 kg                                \nBody mass index (BMI) [Ratio]            39156-5           24.55 kg/m2        18.5-24.9            N\nHeart rate                               8867-4            89.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N\nTotal score [HARK]                       76504-0            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            0.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            2.00 {score}                           \n\nCURRENT MEDICATIONS:\n- Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet (RxNorm: 993770)\n- Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet] (RxNorm: 1049625)\n- 72 HR Fentanyl 0.025 MG/HR Transdermal System (RxNorm: 245134)\n- 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule (RxNorm: 1860491)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

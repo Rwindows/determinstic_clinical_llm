@@ -1,0 +1,383 @@
+{
+  "test_case_id": "Mar\u00eda_Teresa440_Labo_147ef48d",
+  "patient_id": "Mar\u00eda_Teresa440_Laboy63_147ef48d-e2dd-c82f-ce0a-687ce2e39352",
+  "anchor_encounter_ref": "urn:uuid:147ef48d-e2dd-c82f-32d5-f04743ee6192",
+  "anchor_date": "2025-06-19",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:43:54.503146",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "147ef48d-e2dd-c82f-9be9-e702af173d15",
+        "patient_ref": "urn:uuid:147ef48d-e2dd-c82f-ce0a-687ce2e39352",
+        "encounter_ref": "urn:uuid:147ef48d-e2dd-c82f-32d5-f04743ee6192",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 155.7,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-06-19T10:37:39-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-346f-6d9405ccdb0b",
+        "patient_ref": "urn:uuid:147ef48d-e2dd-c82f-ce0a-687ce2e39352",
+        "encounter_ref": "urn:uuid:147ef48d-e2dd-c82f-32d5-f04743ee6192",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-06-19T10:37:39-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-d1e2-02071848a95b",
+        "patient_ref": "urn:uuid:147ef48d-e2dd-c82f-ce0a-687ce2e39352",
+        "encounter_ref": "urn:uuid:147ef48d-e2dd-c82f-32d5-f04743ee6192",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 73.2,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-06-19T10:37:39-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-18b5-3ef288b313c4",
+        "patient_ref": "urn:uuid:147ef48d-e2dd-c82f-ce0a-687ce2e39352",
+        "encounter_ref": "urn:uuid:147ef48d-e2dd-c82f-32d5-f04743ee6192",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 30.19,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-06-19T10:37:39-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-72ca-1f5beb0251b0",
+        "patient_ref": "urn:uuid:147ef48d-e2dd-c82f-ce0a-687ce2e39352",
+        "encounter_ref": "urn:uuid:147ef48d-e2dd-c82f-32d5-f04743ee6192",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 90,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-06-19T10:37:39-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-8493-00a907b414fe",
+        "patient_ref": "urn:uuid:147ef48d-e2dd-c82f-ce0a-687ce2e39352",
+        "encounter_ref": "urn:uuid:147ef48d-e2dd-c82f-32d5-f04743ee6192",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 12,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-06-19T10:37:39-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-5f36-4ed6559b71a5",
+        "patient_ref": "urn:uuid:147ef48d-e2dd-c82f-ce0a-687ce2e39352",
+        "encounter_ref": "urn:uuid:147ef48d-e2dd-c82f-32d5-f04743ee6192",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-06-19T11:38:28-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-4081-faf6f46c7fa0",
+        "patient_ref": "urn:uuid:147ef48d-e2dd-c82f-ce0a-687ce2e39352",
+        "encounter_ref": "urn:uuid:147ef48d-e2dd-c82f-32d5-f04743ee6192",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-06-19T12:18:46-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-a63c-02e857fc7faf",
+        "patient_ref": "urn:uuid:147ef48d-e2dd-c82f-ce0a-687ce2e39352",
+        "encounter_ref": "urn:uuid:147ef48d-e2dd-c82f-32d5-f04743ee6192",
+        "loinc_code": "75626-2",
+        "display": "Total score [AUDIT-C]",
+        "value": 4,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-06-19T12:53:48-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "147ef48d-e2dd-c82f-a846-0cc08a9dd048",
+        "snomed_code": "160968000",
+        "display": "Risk activity involvement (finding)",
+        "onset": "2012-04-05"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-4fee-bfdbd8ec4ddc",
+        "snomed_code": "82423001",
+        "display": "Chronic pain (finding)",
+        "onset": "2014-03-29"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-c249-7f40f765831c",
+        "snomed_code": "278860009",
+        "display": "Chronic low back pain (finding)",
+        "onset": "2014-03-29"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-9dd8-55f962bf6c21",
+        "snomed_code": "203082005",
+        "display": "Fibromyalgia (disorder)",
+        "onset": "2014-03-29"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-51aa-abc991dce38a",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "2014-04-17"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-31c1-b72016ae360e",
+        "snomed_code": "713458007",
+        "display": "Lack of access to transportation (finding)",
+        "onset": "2014-04-17"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-bd05-7e7c4b8f9b2f",
+        "snomed_code": "446654005",
+        "display": "Refugee (person)",
+        "onset": "2014-04-17"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-a650-77b4c2c7fb30",
+        "snomed_code": "266934004",
+        "display": "Transport problem (finding)",
+        "onset": "2015-04-23"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-ef10-fadd8e0cb3ad",
+        "snomed_code": "706893006",
+        "display": "Victim of intimate partner abuse (finding)",
+        "onset": "2016-04-28"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-bce3-07188e7d66f0",
+        "snomed_code": "162864005",
+        "display": "Body mass index 30+ - obesity (finding)",
+        "onset": "2019-05-16"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-025c-8b8cdc176752",
+        "snomed_code": "423315002",
+        "display": "Limited social contact (finding)",
+        "onset": "2019-05-16"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-312a-3359a4d48c81",
+        "snomed_code": "314529007",
+        "display": "Medication review due (situation)",
+        "onset": "2020-12-24"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-f3b3-1f4f72594d15",
+        "snomed_code": "73438004",
+        "display": "Unemployed (finding)",
+        "onset": "2025-06-19"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-7bd2-ac69d056d5eb",
+        "snomed_code": "10939881000119105",
+        "display": "Unhealthy alcohol drinking behavior (finding)",
+        "onset": "2025-06-19"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "147ef48d-e2dd-c82f-aef9-8ca375e5de6b",
+        "rxnorm_code": "748962",
+        "display": "{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day]",
+        "authored_on": "2025-03-13"
+      },
+      {
+        "resource_id": "147ef48d-e2dd-c82f-1527-37508e2193a0",
+        "rxnorm_code": "993770",
+        "display": "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet",
+        "authored_on": "2025-06-19"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 9,
+    "condition_count": 14,
+    "medication_count": 2,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           155.70 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            1.00 {score}                           \nBody Weight                              29463-7           73.20 kg                                \nBody mass index (BMI) [Ratio]            39156-5           30.19 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            90.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            12.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            1.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            1.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            4.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following a comprehensive evaluation and management plan. The active diagnoses include risk activity involvement, chronic pain, chronic low back pain, fibromyalgia, received higher education, lack of access to transportation, refugee status, transport problem, victim of intimate partner abuse, body mass index 30+ indicating obesity, limited social contact, medication review due, unemployment, and unhealthy alcohol drinking behavior. \n\nDuring the encounter on June 19, 2025, the patient's vital signs were assessed. The heart rate was recorded at 90.00 /min, which is within the normal range of 60.0-100.0. The respiratory rate was 12.00 /min, also within the normal range of 12.0-20.0. The patient's pain severity was reported as 1.00 on a scale of 0-10, indicating minimal pain. The patient's height was measured at 155.70 cm and weight at 73.20 kg, resulting in a body mass index (BMI) of 30.19 kg/m2, which is classified as elevated, as the normal range is 18.5-24.9. \n\nThe patient's mental health was evaluated using the Generalized Anxiety Disorder 7-item (GAD-7) scale, with a total score of 1.00, and the Patient Health Questionnaire 2-item (PHQ-2) total score was also 1.00, indicating low levels of anxiety and depression symptoms. The Alcohol Use Disorders Identification Test - Consumption (AUDIT-C) total score was recorded at 4.00, suggesting low-risk alcohol consumption. \n\nThe patient was prescribed the following medications at discharge: Camila 28 Day (norethindrone 0.35 MG Oral Tablet) and Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet. A medication review is due to ensure ongoing management of the patient's chronic conditions and to address any potential medication-related issues. \n\nThe patient is advised to follow up with their primary care provider for continued management of their chronic pain and other health concerns, as well as to address social determinants of health that may impact their overall well-being.",
+    "word_count": 298,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 155.7,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 73.2,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 30.19,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 90.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 12.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [AUDIT-C]",
+          "value": 4.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Risk activity involvement"
+        },
+        {
+          "name": "Chronic pain"
+        },
+        {
+          "name": "Chronic low back pain"
+        },
+        {
+          "name": "Fibromyalgia"
+        },
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Lack of access to transportation"
+        },
+        {
+          "name": "Refugee"
+        },
+        {
+          "name": "Transport problem"
+        },
+        {
+          "name": "Victim of intimate partner abuse"
+        },
+        {
+          "name": "Body mass index 30+ - obesity"
+        },
+        {
+          "name": "Limited social contact"
+        },
+        {
+          "name": "Medication review due"
+        },
+        {
+          "name": "Unemployed"
+        },
+        {
+          "name": "Unhealthy alcohol drinking behavior"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Camila 28 Day (norethindrone 0.35 MG Oral Tablet)"
+        },
+        {
+          "name": "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Risk activity involvement (SNOMED: 160968000)\n- Chronic pain (SNOMED: 82423001)\n- Chronic low back pain (SNOMED: 278860009)\n- Fibromyalgia (SNOMED: 203082005)\n- Received higher education (SNOMED: 224299000)\n- Lack of access to transportation (SNOMED: 713458007)\n- Refugee (SNOMED: 446654005)\n- Transport problem (SNOMED: 266934004)\n- Victim of intimate partner abuse (SNOMED: 706893006)\n- Body mass index 30+ - obesity (SNOMED: 162864005)\n- Limited social contact (SNOMED: 423315002)\n- Medication review due (SNOMED: 314529007)\n- Unemployed (SNOMED: 73438004)\n- Unhealthy alcohol drinking behavior (SNOMED: 10939881000119105)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-06-19):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           155.70 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            1.00 {score}                           \nBody Weight                              29463-7           73.20 kg                                \nBody mass index (BMI) [Ratio]            39156-5           30.19 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            90.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            12.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            1.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            1.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            4.00 {score}                           \n\nCURRENT MEDICATIONS:\n- {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day] (RxNorm: 748962)\n- Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet (RxNorm: 993770)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

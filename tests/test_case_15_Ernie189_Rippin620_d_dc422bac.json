@@ -1,0 +1,268 @@
+{
+  "test_case_id": "Ernie189_Rippin620_d_dc422bac",
+  "patient_id": "Ernie189_Rippin620_dc422bac-4986-fc8a-1f4a-b30344282595",
+  "anchor_encounter_ref": "urn:uuid:dc422bac-4986-fc8a-de2d-33661924b14e",
+  "anchor_date": "2025-01-27",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:43:07.621269",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "dc422bac-4986-fc8a-254a-90c6f97eeffa",
+        "patient_ref": "urn:uuid:dc422bac-4986-fc8a-1f4a-b30344282595",
+        "encounter_ref": "urn:uuid:dc422bac-4986-fc8a-de2d-33661924b14e",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 161.4,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-01-27T00:16:49-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "dc422bac-4986-fc8a-da07-bcd12153afc6",
+        "patient_ref": "urn:uuid:dc422bac-4986-fc8a-1f4a-b30344282595",
+        "encounter_ref": "urn:uuid:dc422bac-4986-fc8a-de2d-33661924b14e",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 4,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-01-27T00:16:49-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "dc422bac-4986-fc8a-cca3-f6a90985bf97",
+        "patient_ref": "urn:uuid:dc422bac-4986-fc8a-1f4a-b30344282595",
+        "encounter_ref": "urn:uuid:dc422bac-4986-fc8a-de2d-33661924b14e",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 55.5,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-01-27T00:16:49-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "dc422bac-4986-fc8a-9c77-c1a302fca9a5",
+        "patient_ref": "urn:uuid:dc422bac-4986-fc8a-1f4a-b30344282595",
+        "encounter_ref": "urn:uuid:dc422bac-4986-fc8a-de2d-33661924b14e",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 21.32,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-01-27T00:16:49-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "dc422bac-4986-fc8a-eee8-8c1d6d3a0473",
+        "patient_ref": "urn:uuid:dc422bac-4986-fc8a-1f4a-b30344282595",
+        "encounter_ref": "urn:uuid:dc422bac-4986-fc8a-de2d-33661924b14e",
+        "loinc_code": "59576-9",
+        "display": "Body mass index (BMI) [Percentile] Per age and sex",
+        "value": 50.299,
+        "unit": "%",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-01-27T00:16:49-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "dc422bac-4986-fc8a-5e21-a47bc5d5199d",
+        "patient_ref": "urn:uuid:dc422bac-4986-fc8a-1f4a-b30344282595",
+        "encounter_ref": "urn:uuid:dc422bac-4986-fc8a-de2d-33661924b14e",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 83,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-01-27T00:16:49-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "dc422bac-4986-fc8a-57e3-a967b4d88e6a",
+        "patient_ref": "urn:uuid:dc422bac-4986-fc8a-1f4a-b30344282595",
+        "encounter_ref": "urn:uuid:dc422bac-4986-fc8a-de2d-33661924b14e",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 14,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-01-27T00:16:49-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "dc422bac-4986-fc8a-ce90-1dcf2fd9819e",
+        "patient_ref": "urn:uuid:dc422bac-4986-fc8a-1f4a-b30344282595",
+        "encounter_ref": "urn:uuid:dc422bac-4986-fc8a-de2d-33661924b14e",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 3,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-01-27T00:45:40-05:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "dc422bac-4986-fc8a-86d4-466babb6cba9",
+        "patient_ref": "urn:uuid:dc422bac-4986-fc8a-1f4a-b30344282595",
+        "encounter_ref": "urn:uuid:dc422bac-4986-fc8a-de2d-33661924b14e",
+        "loinc_code": "89204-2",
+        "display": "Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-01-27T01:21:42-05:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "dc422bac-4986-fc8a-fb43-2ed200dc8063",
+        "snomed_code": "128613002",
+        "display": "Seizure disorder (disorder)",
+        "onset": "2008-04-22"
+      },
+      {
+        "resource_id": "dc422bac-4986-fc8a-7d37-059faa644877",
+        "snomed_code": "1290882004",
+        "display": "History of seizure (situation)",
+        "onset": "2008-04-22"
+      },
+      {
+        "resource_id": "dc422bac-4986-fc8a-16f3-3135f5d923d5",
+        "snomed_code": "314529007",
+        "display": "Medication review due (situation)",
+        "onset": "2025-01-27"
+      }
+    ],
+    "medications": []
+  },
+  "input": {
+    "observation_count": 9,
+    "condition_count": 3,
+    "medication_count": 0,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           161.40 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            4.00 {score}                           \nBody Weight                              29463-7           55.50 kg                                \nBody mass index (BMI) [Ratio]            39156-5           21.32 kg/m2        18.5-24.9            N\nBody mass index (BMI) [Percentile] Per age and sex 59576-9           50.30 %                                 \nHeart rate                               8867-4            83.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            3.00 {score}                           \nPatient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 89204-2            1.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following an evaluation on January 27, 2025. The active diagnoses include seizure disorder, history of seizure, and medication review due. During the encounter, the patient's height was measured at 161.40 cm, and their weight was recorded at 55.50 kg. The body mass index (BMI) was calculated at 21.32 kg/m2, which falls within the normal reference range of 18.5-24.9. The BMI percentile for age and sex was noted to be 50.30%. Vital signs were stable, with a heart rate of 83.00 beats per minute, which is within the normal range of 60.0-100.0, and a respiratory rate of 14.00 breaths per minute, also within the normal range of 12.0-20.0. The patient reported a pain severity score of 4.00 on a scale of 0-10. Additionally, the Generalized Anxiety Disorder 7-item (GAD-7) total score was 3.00, indicating minimal anxiety, and the Patient Health Questionnaire-9 (PHQ-9) modified for teens total score was 1.00, suggesting minimal depressive symptoms. No current medications were documented at the time of discharge. The patient is advised to follow up for further management of their seizure disorder and to address the medication review as indicated.",
+    "word_count": 188,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 161.4,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 4.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 55.5,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 21.32,
+          "unit": "kg/m2",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Percentile] Per age and sex",
+          "value": 50.3,
+          "unit": "%",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 83.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 14.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 3.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Seizure disorder"
+        },
+        {
+          "name": "History of seizure"
+        },
+        {
+          "name": "Medication review due"
+        }
+      ],
+      "medications": [
+        {
+          "name": "None documented"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Seizure disorder (SNOMED: 128613002)\n- History of seizure (SNOMED: 1290882004)\n- Medication review due (SNOMED: 314529007)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-01-27):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           161.40 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            4.00 {score}                           \nBody Weight                              29463-7           55.50 kg                                \nBody mass index (BMI) [Ratio]            39156-5           21.32 kg/m2        18.5-24.9            N\nBody mass index (BMI) [Percentile] Per age and sex 59576-9           50.30 %                                 \nHeart rate                               8867-4            83.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            3.00 {score}                           \nPatient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 89204-2            1.00 {score}                           \n\nCURRENT MEDICATIONS:\nNone documented\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

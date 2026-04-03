@@ -1,0 +1,219 @@
+{
+  "test_case_id": "Claudia969_Block661__c2e45bd1",
+  "timestamp": "2026-03-31T15:45:01.732353",
+  "anchor_date": "2025-04-12",
+  "narrative_word_count": 292,
+  "oracle_counts": {
+    "observations": 20,
+    "conditions": 10,
+    "medications": 2
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 20,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.8,
+      "interpretation_correctness": 1.0,
+      "matched": [
+        {
+          "loinc": "4548-4",
+          "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+        },
+        {
+          "loinc": "2339-0",
+          "display": "Glucose [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "6299-2",
+          "display": "Urea nitrogen [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "38483-4",
+          "display": "Creatinine [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "2947-0",
+          "display": "Sodium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "6298-4",
+          "display": "Potassium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "2069-3",
+          "display": "Chloride [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "20565-8",
+          "display": "Carbon dioxide, total [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2571-8",
+          "display": "Triglyceride [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "18262-6",
+          "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay"
+        },
+        {
+          "loinc": "2085-9",
+          "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        },
+        {
+          "loinc": "55758-7",
+          "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood",
+          "oracle_value": 9.6,
+          "claimed_value": 22.95,
+          "unit": "mmol/L",
+          "relative_diff_pct": 139.06
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 169.21,
+          "claimed_value": 89.11,
+          "unit": "mg/dL",
+          "relative_diff_pct": 47.34
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 169.21,
+          "claimed_value": 50.71,
+          "unit": "mg/dL",
+          "relative_diff_pct": 70.03
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 83.7,
+          "claimed_value": 30.45,
+          "unit": "kg/m2",
+          "relative_diff_pct": 63.62
+        }
+      ],
+      "interpretation_errors": []
+    },
+    "conditions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 10,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "snomed_code": "224299000",
+          "display": "Received higher education"
+        },
+        {
+          "snomed_code": "714628002",
+          "display": "Prediabetes"
+        },
+        {
+          "snomed_code": "271737000",
+          "display": "Anemia"
+        },
+        {
+          "snomed_code": "446654005",
+          "display": "Refugee"
+        },
+        {
+          "snomed_code": "706893006",
+          "display": "Victim of intimate partner abuse"
+        },
+        {
+          "snomed_code": "161744009",
+          "display": "Past pregnancy history of miscarriage"
+        },
+        {
+          "snomed_code": "162864005",
+          "display": "Body mass index 30+ - obesity"
+        },
+        {
+          "snomed_code": "59621000",
+          "display": "Essential hypertension"
+        },
+        {
+          "snomed_code": "160903007",
+          "display": "Full-time employment"
+        },
+        {
+          "snomed_code": "314529007",
+          "display": "Medication review due"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "rxnorm_code": "314076",
+          "display": "lisinopril 10 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "308136",
+          "display": "amLODIPine 2.5 MG Oral Tablet"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  }
+}

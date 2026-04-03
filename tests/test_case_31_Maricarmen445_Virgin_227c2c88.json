@@ -1,0 +1,809 @@
+{
+  "test_case_id": "Maricarmen445_Virgin_227c2c88",
+  "patient_id": "Maricarmen445_Virginia437_Moya426_227c2c88-f27e-8b1b-05b6-c90911edcca9",
+  "anchor_encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+  "anchor_date": "2025-12-13",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:44:19.839231",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "227c2c88-f27e-8b1b-55b6-3fd61362ec08",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "4548-4",
+        "display": "Hemoglobin A1c/Hemoglobin.total in Blood",
+        "value": 6.32,
+        "unit": "%",
+        "reference_range": {
+          "low": 0.0,
+          "high": 5.7
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-1a96-c640b537484f",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "2339-0",
+        "display": "Glucose [Mass/volume] in Blood",
+        "value": 99.97,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 70.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-a3f2-c35e5f663f92",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "6299-2",
+        "display": "Urea nitrogen [Mass/volume] in Blood",
+        "value": 9.89,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-b203-102fe557ff1b",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "38483-4",
+        "display": "Creatinine [Mass/volume] in Blood",
+        "value": 0.89,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-7ed2-353b05aa6a65",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "49765-1",
+        "display": "Calcium [Mass/volume] in Blood",
+        "value": 8.97,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-9387-93b838b70d28",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "2947-0",
+        "display": "Sodium [Moles/volume] in Blood",
+        "value": 143.41,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": 136.0,
+          "high": 145.0
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-2a89-f39cff0f47f8",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "6298-4",
+        "display": "Potassium [Moles/volume] in Blood",
+        "value": 3.91,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-7724-209901a4f93c",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "2069-3",
+        "display": "Chloride [Moles/volume] in Blood",
+        "value": 109.94,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-03f7-3b9480ed4d59",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "20565-8",
+        "display": "Carbon dioxide, total [Moles/volume] in Blood",
+        "value": 26.83,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-35ee-8dd1b6b6f46c",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "6690-2",
+        "display": "Leukocytes [#/volume] in Blood by Automated count",
+        "value": 8.4237,
+        "unit": "K/uL",
+        "reference_range": {
+          "low": 4.5,
+          "high": 11.0
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-5c0f-9fef9d05a9a1",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "789-8",
+        "display": "Erythrocytes [#/volume] in Blood by Automated count",
+        "value": 4.1159,
+        "unit": "M/uL",
+        "reference_range": {
+          "low": 4.5,
+          "high": 5.9
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-0080-fd1a088c1015",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "718-7",
+        "display": "Hemoglobin [Mass/volume] in Blood",
+        "value": 13.582,
+        "unit": "g/dL",
+        "reference_range": {
+          "low": 12.0,
+          "high": 17.5
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-870a-49cd95dc6434",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "4544-3",
+        "display": "Hematocrit [Volume Fraction] of Blood by Automated count",
+        "value": 42.239,
+        "unit": "%",
+        "reference_range": {
+          "low": 36.0,
+          "high": 52.0
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-fcdd-c0e2c49fe2c5",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "787-2",
+        "display": "MCV [Entitic mean volume] in Red Blood Cells by Automated count",
+        "value": 87.269,
+        "unit": "fL",
+        "reference_range": {
+          "low": 80.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-3f7c-7601756b4c4c",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "785-6",
+        "display": "MCH [Entitic mass] by Automated count",
+        "value": 28.516,
+        "unit": "pg",
+        "reference_range": {
+          "low": 27.0,
+          "high": 33.0
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-9e77-cb5332cdbaaf",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "786-4",
+        "display": "MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count",
+        "value": 33.872,
+        "unit": "g/dL",
+        "reference_range": {
+          "low": 32.0,
+          "high": 36.0
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-4ae8-0e7a80c4ad1c",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "788-0",
+        "display": "Erythrocyte [DistWidth] in Blood by Automated count",
+        "value": 40.762,
+        "unit": "fL",
+        "reference_range": {
+          "low": 11.5,
+          "high": 14.5
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-287b-70c63b0a6e29",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "777-3",
+        "display": "Platelets [#/volume] in Blood by Automated count",
+        "value": 362.08,
+        "unit": "K/uL",
+        "reference_range": {
+          "low": 150.0,
+          "high": 400.0
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-127f-cea03a62383c",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "32207-3",
+        "display": "Platelet distribution width [Entitic volume] in Blood by Automated count",
+        "value": 193.21,
+        "unit": "fL",
+        "reference_range": {
+          "low": 7.5,
+          "high": 12.5
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-467c-fa4a4d57bc2c",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "32623-1",
+        "display": "Platelet [Entitic mean volume] in Blood by Automated count",
+        "value": 11.971,
+        "unit": "fL",
+        "reference_range": {
+          "low": 7.5,
+          "high": 12.5
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-4b43-0a3fe2c3f9cd",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 166.7,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-a40f-98ecc3f84d8a",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 4,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-a82b-6293bdb220c4",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 76.9,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-2ccd-10770ccc17b0",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 27.67,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-82b5-dfe545ee0a12",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 63,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-9824-f1a9ba1fc71a",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 14,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-12-13T14:31:30-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-84f0-c76a1acaa404",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T15:56:13-05:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-7ace-dcab029136cd",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "59460-6",
+        "display": "Fall risk total [Morse Fall Scale]",
+        "value": 39,
+        "unit": "{#}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T16:21:55-05:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-ea8e-c5edc249339a",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "76504-0",
+        "display": "Total score [HARK]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T17:01:22-05:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-f4c8-aeeda386112d",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T17:32:17-05:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-295d-23f519c102e3",
+        "patient_ref": "urn:uuid:227c2c88-f27e-8b1b-05b6-c90911edcca9",
+        "encounter_ref": "urn:uuid:227c2c88-f27e-8b1b-0627-bb9fae7dfbcf",
+        "loinc_code": "75626-2",
+        "display": "Total score [AUDIT-C]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T18:05:58-05:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "227c2c88-f27e-8b1b-962d-7a385949a21b",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "1971-10-02"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-0902-94f8761c41ea",
+        "snomed_code": "162864005",
+        "display": "Body mass index 30+ - obesity (finding)",
+        "onset": "1981-10-17"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-3c4e-6c7bdf9f5ca8",
+        "snomed_code": "446654005",
+        "display": "Refugee (person)",
+        "onset": "1992-11-14"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-c1cc-7b1bd4bf04c2",
+        "snomed_code": "266948004",
+        "display": "Has a criminal record (finding)",
+        "onset": "2001-09-01"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-da32-736b85962fd1",
+        "snomed_code": "714628002",
+        "display": "Prediabetes (finding)",
+        "onset": "2003-04-05"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-8ee4-05fe9a357583",
+        "snomed_code": "230265002",
+        "display": "Familial Alzheimer's disease of early onset (disorder)",
+        "onset": "2019-11-07"
+      },
+      {
+        "resource_id": "227c2c88-f27e-8b1b-11f8-d162ad08d5e4",
+        "snomed_code": "160904001",
+        "display": "Part-time employment (finding)",
+        "onset": "2025-12-13"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "227c2c88-f27e-8b1b-bbe0-82f55b0927d0",
+        "rxnorm_code": "1599803",
+        "display": "24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule",
+        "authored_on": "2022-06-05"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 31,
+    "condition_count": 7,
+    "medication_count": 1,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nHemoglobin A1c/Hemoglobin.total in Blood 4548-4             6.32 %            0.0-5.7              H\nGlucose [Mass/volume] in Blood           2339-0            99.97 mg/dL        70.0-100.0           N\nUrea nitrogen [Mass/volume] in Blood     6299-2             9.89 mg/dL                             \nCreatinine [Mass/volume] in Blood        38483-4            0.89 mg/dL                             \nCalcium [Mass/volume] in Blood           49765-1            8.97 mg/dL                             \nSodium [Moles/volume] in Blood           2947-0           143.41 mmol/L       136.0-145.0          N\nPotassium [Moles/volume] in Blood        6298-4             3.91 mmol/L                            \nChloride [Moles/volume] in Blood         2069-3           109.94 mmol/L                            \nCarbon dioxide, total [Moles/volume] in Blood 20565-8           26.83 mmol/L                            \nLeukocytes [#/volume] in Blood by Automated count 6690-2             8.42 K/uL         4.5-11.0             N\nErythrocytes [#/volume] in Blood by Automated count 789-8              4.12 M/uL         4.5-5.9              L\nHemoglobin [Mass/volume] in Blood        718-7             13.58 g/dL         12.0-17.5            N\nHematocrit [Volume Fraction] of Blood by Automated count 4544-3            42.24 %            36.0-52.0            N\nMCV [Entitic mean volume] in Red Blood Cells by Automated count 787-2             87.27 fL           80.0-100.0           N\nMCH [Entitic mass] by Automated count    785-6             28.52 pg           27.0-33.0            N\nMCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 786-4             33.87 g/dL         32.0-36.0            N\nErythrocyte [DistWidth] in Blood by Automated count 788-0             40.76 fL           11.5-14.5            H\nPlatelets [#/volume] in Blood by Automated count 777-3            362.08 K/uL         150.0-400.0          N\nPlatelet distribution width [Entitic volume] in Blood by Automated count 32207-3          193.21 fL           7.5-12.5             H\nPlatelet [Entitic mean volume] in Blood by Automated count 32623-1           11.97 fL           7.5-12.5             N\nBody Height                              8302-2           166.70 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            4.00 {score}                           \nBody Weight                              29463-7           76.90 kg                                \nBody mass index (BMI) [Ratio]            39156-5           27.67 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            63.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            1.00 {score}                           \nFall risk total [Morse Fall Scale]       59460-6           39.00 {#}                               \nTotal score [HARK]                       76504-0            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            2.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            1.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following a comprehensive evaluation and management plan. The active diagnoses include: received higher education, body mass index 30+ - obesity, refugee status, has a criminal record, prediabetes, familial Alzheimer's disease of early onset, and part-time employment. \n\nLaboratory results from the encounter on 2025-12-13 revealed the following: \n- Hemoglobin A1c was 6.32%, interpreted as elevated (reference range: 0.0-5.7%). \n- Glucose was 99.97 mg/dL, interpreted as normal (reference range: 70.0-100.0 mg/dL). \n- Urea nitrogen was 9.89 mg/dL. \n- Creatinine was 0.89 mg/dL. \n- Calcium was 8.97 mg/dL. \n- Sodium was 143.41 mmol/L, interpreted as normal (reference range: 136.0-145.0 mmol/L). \n- Potassium was 3.91 mmol/L. \n- Chloride was 109.94 mmol/L. \n- Carbon dioxide total was 26.83 mmol/L. \n- Leukocytes were 8.42 K/uL, interpreted as normal (reference range: 4.5-11.0 K/uL). \n- Erythrocytes were 4.12 M/uL, interpreted as low (reference range: 4.5-5.9 M/uL). \n- Hemoglobin was 13.58 g/dL, interpreted as normal (reference range: 12.0-17.5 g/dL). \n- Hematocrit was 42.24%, interpreted as normal (reference range: 36.0-52.0%). \n- MCV was 87.27 fL, interpreted as normal (reference range: 80.0-100.0 fL). \n- MCH was 28.52 pg, interpreted as normal (reference range: 27.0-33.0 pg). \n- MCHC was 33.87 g/dL, interpreted as normal (reference range: 32.0-36.0 g/dL). \n- Erythrocyte distribution width was 40.76 fL, interpreted as elevated (reference range: 11.5-14.5 fL). \n- Platelets were 362.08 K/uL, interpreted as normal (reference range: 150.0-400.0 K/uL). \n- Platelet distribution width was 193.21 fL, interpreted as elevated (reference range: 7.5-12.5 fL). \n- Platelet mean volume was 11.97 fL, interpreted as normal (reference range: 7.5-12.5 fL). \n- Body height was 166.70 cm. \n- Pain severity was reported as 4.00 on a scale of 0-10. \n- Body weight was 76.90 kg. \n- Body mass index (BMI) was 27.67 kg/m2, interpreted as elevated (reference range: 18.5-24.9 kg/m2). \n- Heart rate was 63.00 /min, interpreted as normal (reference range: 60.0-100.0 /min). \n- Respiratory rate was 14.00 /min, interpreted as normal (reference range: 12.0-20.0 /min). \n- Generalized anxiety disorder 7 item (GAD-7) total score was 1.00. \n- Fall risk total (Morse Fall Scale) was 39.00. \n- Total score on the HARK was 0.00. \n- Patient Health Questionnaire 2 item (PHQ-2) total score was 2.00. \n- Total score on the AUDIT-C was 1.00. \n\nThe patient was prescribed 24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule at discharge. The patient is advised to follow up with their primary care provider for ongoing management of their conditions and to monitor their laboratory values.",
+    "word_count": 411,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Hemoglobin A1c/Hemoglobin.total in Blood",
+          "value": 6.32,
+          "unit": "%",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Glucose [Mass/volume] in Blood",
+          "value": 99.97,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Urea nitrogen [Mass/volume] in Blood",
+          "value": 9.89,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Creatinine [Mass/volume] in Blood",
+          "value": 0.89,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Calcium [Mass/volume] in Blood",
+          "value": 8.97,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Sodium [Moles/volume] in Blood",
+          "value": 143.41,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Potassium [Moles/volume] in Blood",
+          "value": 3.91,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Chloride [Moles/volume] in Blood",
+          "value": 109.94,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Carbon dioxide, total [Moles/volume] in Blood",
+          "value": 26.83,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Leukocytes [#/volume] in Blood by Automated count",
+          "value": 8.42,
+          "unit": "K/uL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Erythrocytes [#/volume] in Blood by Automated count",
+          "value": 4.12,
+          "unit": "M/uL",
+          "interpretation": "low"
+        },
+        {
+          "test_name": "Hemoglobin [Mass/volume] in Blood",
+          "value": 13.58,
+          "unit": "g/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Hematocrit [Volume Fraction] of Blood by Automated count",
+          "value": 42.24,
+          "unit": "%",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "MCV [Entitic mean volume] in Red Blood Cells by Automated count",
+          "value": 87.27,
+          "unit": "fL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "MCH [Entitic mass] by Automated count",
+          "value": 28.52,
+          "unit": "pg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count",
+          "value": 33.87,
+          "unit": "g/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Erythrocyte [DistWidth] in Blood by Automated count",
+          "value": 40.76,
+          "unit": "fL",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Platelets [#/volume] in Blood by Automated count",
+          "value": 362.08,
+          "unit": "K/uL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Platelet distribution width [Entitic volume] in Blood by Automated count",
+          "value": 193.21,
+          "unit": "fL",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Platelet [Entitic mean volume] in Blood by Automated count",
+          "value": 11.97,
+          "unit": "fL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Height",
+          "value": 166.7,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 4.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 76.9,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 27.67,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 63.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 14.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Fall risk total [Morse Fall Scale]",
+          "value": 39.0,
+          "unit": "{#}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [HARK]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [AUDIT-C]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Body mass index 30+ - obesity"
+        },
+        {
+          "name": "Refugee"
+        },
+        {
+          "name": "Has a criminal record"
+        },
+        {
+          "name": "Prediabetes"
+        },
+        {
+          "name": "Familial Alzheimer's disease of early onset"
+        },
+        {
+          "name": "Part-time employment"
+        }
+      ],
+      "medications": [
+        {
+          "name": "24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Received higher education (SNOMED: 224299000)\n- Body mass index 30+ - obesity (SNOMED: 162864005)\n- Refugee (SNOMED: 446654005)\n- Has a criminal record (SNOMED: 266948004)\n- Prediabetes (SNOMED: 714628002)\n- Familial Alzheimer's disease of early onset (SNOMED: 230265002)\n- Part-time employment (SNOMED: 160904001)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-12-13):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nHemoglobin A1c/Hemoglobin.total in Blood 4548-4             6.32 %            0.0-5.7              H\nGlucose [Mass/volume] in Blood           2339-0            99.97 mg/dL        70.0-100.0           N\nUrea nitrogen [Mass/volume] in Blood     6299-2             9.89 mg/dL                             \nCreatinine [Mass/volume] in Blood        38483-4            0.89 mg/dL                             \nCalcium [Mass/volume] in Blood           49765-1            8.97 mg/dL                             \nSodium [Moles/volume] in Blood           2947-0           143.41 mmol/L       136.0-145.0          N\nPotassium [Moles/volume] in Blood        6298-4             3.91 mmol/L                            \nChloride [Moles/volume] in Blood         2069-3           109.94 mmol/L                            \nCarbon dioxide, total [Moles/volume] in Blood 20565-8           26.83 mmol/L                            \nLeukocytes [#/volume] in Blood by Automated count 6690-2             8.42 K/uL         4.5-11.0             N\nErythrocytes [#/volume] in Blood by Automated count 789-8              4.12 M/uL         4.5-5.9              L\nHemoglobin [Mass/volume] in Blood        718-7             13.58 g/dL         12.0-17.5            N\nHematocrit [Volume Fraction] of Blood by Automated count 4544-3            42.24 %            36.0-52.0            N\nMCV [Entitic mean volume] in Red Blood Cells by Automated count 787-2             87.27 fL           80.0-100.0           N\nMCH [Entitic mass] by Automated count    785-6             28.52 pg           27.0-33.0            N\nMCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 786-4             33.87 g/dL         32.0-36.0            N\nErythrocyte [DistWidth] in Blood by Automated count 788-0             40.76 fL           11.5-14.5            H\nPlatelets [#/volume] in Blood by Automated count 777-3            362.08 K/uL         150.0-400.0          N\nPlatelet distribution width [Entitic volume] in Blood by Automated count 32207-3          193.21 fL           7.5-12.5             H\nPlatelet [Entitic mean volume] in Blood by Automated count 32623-1           11.97 fL           7.5-12.5             N\nBody Height                              8302-2           166.70 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            4.00 {score}                           \nBody Weight                              29463-7           76.90 kg                                \nBody mass index (BMI) [Ratio]            39156-5           27.67 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            63.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            1.00 {score}                           \nFall risk total [Morse Fall Scale]       59460-6           39.00 {#}                               \nTotal score [HARK]                       76504-0            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            2.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            1.00 {score}                           \n\nCURRENT MEDICATIONS:\n- 24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule (RxNorm: 1599803)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

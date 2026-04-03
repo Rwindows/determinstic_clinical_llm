@@ -1,0 +1,257 @@
+{
+  "test_case_id": "Ronni748_Rogahn59_46_460c325f",
+  "patient_id": "Ronni748_Rogahn59_460c325f-448d-6213-225b-305c3aaeddc3",
+  "anchor_encounter_ref": "urn:uuid:460c325f-448d-6213-4074-406ad60321f1",
+  "anchor_date": "2025-08-19",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:44:20.397311",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "460c325f-448d-6213-3e71-a0ece4c54b7f",
+        "patient_ref": "urn:uuid:460c325f-448d-6213-225b-305c3aaeddc3",
+        "encounter_ref": "urn:uuid:460c325f-448d-6213-4074-406ad60321f1",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 160,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-19T14:14:35-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "460c325f-448d-6213-a7b0-d5b271c746b9",
+        "patient_ref": "urn:uuid:460c325f-448d-6213-225b-305c3aaeddc3",
+        "encounter_ref": "urn:uuid:460c325f-448d-6213-4074-406ad60321f1",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-19T14:14:35-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "460c325f-448d-6213-d1c4-369d465e8a63",
+        "patient_ref": "urn:uuid:460c325f-448d-6213-225b-305c3aaeddc3",
+        "encounter_ref": "urn:uuid:460c325f-448d-6213-4074-406ad60321f1",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 72.8,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-19T14:14:35-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "460c325f-448d-6213-3655-e950193dbdda",
+        "patient_ref": "urn:uuid:460c325f-448d-6213-225b-305c3aaeddc3",
+        "encounter_ref": "urn:uuid:460c325f-448d-6213-4074-406ad60321f1",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 28.45,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-08-19T14:14:35-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "460c325f-448d-6213-40ae-dbb920afdd1b",
+        "patient_ref": "urn:uuid:460c325f-448d-6213-225b-305c3aaeddc3",
+        "encounter_ref": "urn:uuid:460c325f-448d-6213-4074-406ad60321f1",
+        "loinc_code": "59576-9",
+        "display": "Body mass index (BMI) [Percentile] Per age and sex",
+        "value": 95.295,
+        "unit": "%",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-19T14:14:35-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "460c325f-448d-6213-f7e1-7e1409a96695",
+        "patient_ref": "urn:uuid:460c325f-448d-6213-225b-305c3aaeddc3",
+        "encounter_ref": "urn:uuid:460c325f-448d-6213-4074-406ad60321f1",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 78,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-08-19T14:14:35-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "460c325f-448d-6213-5b57-9b00d4142157",
+        "patient_ref": "urn:uuid:460c325f-448d-6213-225b-305c3aaeddc3",
+        "encounter_ref": "urn:uuid:460c325f-448d-6213-4074-406ad60321f1",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 13,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-08-19T14:14:35-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "460c325f-448d-6213-398d-8d2a5b629e6d",
+        "patient_ref": "urn:uuid:460c325f-448d-6213-225b-305c3aaeddc3",
+        "encounter_ref": "urn:uuid:460c325f-448d-6213-4074-406ad60321f1",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-19T14:42:59-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "460c325f-448d-6213-e175-0a4a93893ba2",
+        "patient_ref": "urn:uuid:460c325f-448d-6213-225b-305c3aaeddc3",
+        "encounter_ref": "urn:uuid:460c325f-448d-6213-4074-406ad60321f1",
+        "loinc_code": "89204-2",
+        "display": "Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen]",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-08-19T15:14:24-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "460c325f-448d-6213-890d-a1f867421b7e",
+        "snomed_code": "314529007",
+        "display": "Medication review due (situation)",
+        "onset": "2025-08-19"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "460c325f-448d-6213-503f-ac030170783f",
+        "rxnorm_code": "751905",
+        "display": "{7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day]",
+        "authored_on": "2025-06-30"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 9,
+    "condition_count": 1,
+    "medication_count": 1,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           160.00 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           72.80 kg                                \nBody mass index (BMI) [Ratio]            39156-5           28.45 kg/m2        18.5-24.9            H\nBody mass index (BMI) [Percentile] Per age and sex 59576-9           95.30 %                                 \nHeart rate                               8867-4            78.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            13.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            0.00 {score}                           \nPatient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 89204-2            2.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was evaluated on August 19, 2025, and the following active diagnosis was noted: Medication review due (SNOMED: 314529007). During the encounter, various laboratory and vital sign results were obtained. The patient's body height was recorded at 160.00 cm. The pain severity was assessed using a 0-10 verbal numeric rating scale, with a reported score of 2.00. The patient's body weight was measured at 72.80 kg, resulting in a body mass index (BMI) of 28.45 kg/m2, which is interpreted as elevated, given the reference range of 18.5-24.9. The BMI percentile for age and sex was noted to be 95.30%. Vital signs included a heart rate of 78.00 beats per minute, which is within the normal range of 60.0-100.0, and a respiratory rate of 13.00 breaths per minute, also within the normal range of 12.0-20.0. The Generalized Anxiety Disorder 7-item (GAD-7) total score was reported as 0.00, indicating no significant anxiety symptoms. Additionally, the Patient Health Questionnaire-9 (PHQ-9) modified for teens total score was recorded at 2.00, suggesting minimal depressive symptoms. The patient was prescribed the following medications: Trinessa 28 Day, which includes ethinyl estradiol 0.035 MG and norgestimate in various dosages, specifically 0.18 MG, 0.215 MG, and 0.25 MG oral tablets, along with inert ingredients. The patient is advised to continue with the current medication regimen and follow up for the medication review as indicated.",
+    "word_count": 226,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 160.0,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 72.8,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 28.45,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Percentile] Per age and sex",
+          "value": 95.3,
+          "unit": "%",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 78.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 13.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen]",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Medication review due (SNOMED: 314529007)"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Trinessa 28 Day"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Medication review due (SNOMED: 314529007)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-08-19):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           160.00 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           72.80 kg                                \nBody mass index (BMI) [Ratio]            39156-5           28.45 kg/m2        18.5-24.9            H\nBody mass index (BMI) [Percentile] Per age and sex 59576-9           95.30 %                                 \nHeart rate                               8867-4            78.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            13.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            0.00 {score}                           \nPatient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 89204-2            2.00 {score}                           \n\nCURRENT MEDICATIONS:\n- {7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day] (RxNorm: 751905)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

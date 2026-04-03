@@ -1,0 +1,308 @@
+{
+  "test_case_id": "Vannessa721_Maggio31_a7dab4b1",
+  "patient_id": "Vannessa721_Maggio310_a7dab4b1-686d-adff-ae31-3d42c377fdf8",
+  "anchor_encounter_ref": "urn:uuid:a7dab4b1-686d-adff-2226-2327effc1d18",
+  "anchor_date": "2023-05-22",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:44:38.043928",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "a7dab4b1-686d-adff-6044-3afdb25b10c9",
+        "patient_ref": "urn:uuid:a7dab4b1-686d-adff-ae31-3d42c377fdf8",
+        "encounter_ref": "urn:uuid:a7dab4b1-686d-adff-2226-2327effc1d18",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 151.9,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2023-05-21T22:01:17-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-cb62-f1ad49c1598d",
+        "patient_ref": "urn:uuid:a7dab4b1-686d-adff-ae31-3d42c377fdf8",
+        "encounter_ref": "urn:uuid:a7dab4b1-686d-adff-2226-2327effc1d18",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 3,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2023-05-21T22:01:17-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-271a-97ea2360b953",
+        "patient_ref": "urn:uuid:a7dab4b1-686d-adff-ae31-3d42c377fdf8",
+        "encounter_ref": "urn:uuid:a7dab4b1-686d-adff-2226-2327effc1d18",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 50.2,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2023-05-21T22:01:17-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-95e6-06848eb459c9",
+        "patient_ref": "urn:uuid:a7dab4b1-686d-adff-ae31-3d42c377fdf8",
+        "encounter_ref": "urn:uuid:a7dab4b1-686d-adff-2226-2327effc1d18",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 21.75,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2023-05-21T22:01:17-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-a5f7-8a02aa496837",
+        "patient_ref": "urn:uuid:a7dab4b1-686d-adff-ae31-3d42c377fdf8",
+        "encounter_ref": "urn:uuid:a7dab4b1-686d-adff-2226-2327effc1d18",
+        "loinc_code": "59576-9",
+        "display": "Body mass index (BMI) [Percentile] Per age and sex",
+        "value": 51.984,
+        "unit": "%",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2023-05-21T22:01:17-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-05b1-22439706550f",
+        "patient_ref": "urn:uuid:a7dab4b1-686d-adff-ae31-3d42c377fdf8",
+        "encounter_ref": "urn:uuid:a7dab4b1-686d-adff-2226-2327effc1d18",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 99,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2023-05-21T22:01:17-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-dc6e-e8638ed28f18",
+        "patient_ref": "urn:uuid:a7dab4b1-686d-adff-ae31-3d42c377fdf8",
+        "encounter_ref": "urn:uuid:a7dab4b1-686d-adff-2226-2327effc1d18",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 14,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2023-05-21T22:01:17-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-98f8-65044d9f836c",
+        "patient_ref": "urn:uuid:a7dab4b1-686d-adff-ae31-3d42c377fdf8",
+        "encounter_ref": "urn:uuid:a7dab4b1-686d-adff-2226-2327effc1d18",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2023-05-21T23:22:04-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-10ff-532f25129c08",
+        "patient_ref": "urn:uuid:a7dab4b1-686d-adff-ae31-3d42c377fdf8",
+        "encounter_ref": "urn:uuid:a7dab4b1-686d-adff-2226-2327effc1d18",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2023-05-22T00:00:27-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-3a37-976feb559eae",
+        "patient_ref": "urn:uuid:a7dab4b1-686d-adff-ae31-3d42c377fdf8",
+        "encounter_ref": "urn:uuid:a7dab4b1-686d-adff-2226-2327effc1d18",
+        "loinc_code": "82667-7",
+        "display": "Total score [DAST-10]",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2023-05-22T00:40:42-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "a7dab4b1-686d-adff-7be3-d5c54d9bccd2",
+        "snomed_code": "40055000",
+        "display": "Chronic sinusitis (disorder)",
+        "onset": "2018-04-29"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-e673-deff3984b20c",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "2022-05-15"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-2bee-b30aa309ff7d",
+        "snomed_code": "314529007",
+        "display": "Medication review due (situation)",
+        "onset": "2023-05-21"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-f54c-5c8dd7d97bb1",
+        "snomed_code": "160904001",
+        "display": "Part-time employment (finding)",
+        "onset": "2023-05-21"
+      },
+      {
+        "resource_id": "a7dab4b1-686d-adff-a438-738e505ccccc",
+        "snomed_code": "422650009",
+        "display": "Social isolation (finding)",
+        "onset": "2023-05-21"
+      }
+    ],
+    "medications": []
+  },
+  "input": {
+    "observation_count": 10,
+    "condition_count": 5,
+    "medication_count": 0,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           151.90 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            3.00 {score}                           \nBody Weight                              29463-7           50.20 kg                                \nBody mass index (BMI) [Ratio]            39156-5           21.75 kg/m2        18.5-24.9            N\nBody mass index (BMI) [Percentile] Per age and sex 59576-9           51.98 %                                 \nHeart rate                               8867-4            99.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            2.00 {score}                           \nTotal score [DAST-10]                    82667-7            2.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following an evaluation on May 22, 2023. The active diagnoses include chronic sinusitis, received higher education, medication review due, part-time employment, and social isolation. During the encounter, the patient's height was measured at 151.90 cm, and their weight was recorded at 50.20 kg, resulting in a body mass index (BMI) of 21.75 kg/m2, which is within the normal reference range of 18.5-24.9. The patient's BMI percentile for age and sex was noted to be 51.98%. Vital signs indicated a heart rate of 99.00 beats per minute, which is within the normal range of 60.0-100.0 beats per minute, and a respiratory rate of 14.00 breaths per minute, also within the normal range of 12.0-20.0 breaths per minute. Pain severity was reported as 3.00 on a scale of 0-10. The patient's Generalized Anxiety Disorder 7-item (GAD-7) total score was 0.00, indicating no significant anxiety symptoms. The Patient Health Questionnaire 2-item (PHQ-2) total score was 2.00, suggesting mild depressive symptoms. The total score for the Drug Abuse Screening Test (DAST-10) was 2.00, indicating low risk for drug abuse. No current medications were documented at the time of discharge. The patient is advised to follow up for further management of chronic sinusitis and to address social isolation and employment status in subsequent visits.",
+    "word_count": 213,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 151.9,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 3.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 50.2,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 21.75,
+          "unit": "kg/m2",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Percentile] Per age and sex",
+          "value": 51.98,
+          "unit": "%",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 99.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 14.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [DAST-10]",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Chronic sinusitis"
+        },
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Medication review due"
+        },
+        {
+          "name": "Part-time employment"
+        },
+        {
+          "name": "Social isolation"
+        }
+      ],
+      "medications": [
+        {
+          "name": "None documented"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Chronic sinusitis (SNOMED: 40055000)\n- Received higher education (SNOMED: 224299000)\n- Medication review due (SNOMED: 314529007)\n- Part-time employment (SNOMED: 160904001)\n- Social isolation (SNOMED: 422650009)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2023-05-22):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           151.90 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            3.00 {score}                           \nBody Weight                              29463-7           50.20 kg                                \nBody mass index (BMI) [Ratio]            39156-5           21.75 kg/m2        18.5-24.9            N\nBody mass index (BMI) [Percentile] Per age and sex 59576-9           51.98 %                                 \nHeart rate                               8867-4            99.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            2.00 {score}                           \nTotal score [DAST-10]                    82667-7            2.00 {score}                           \n\nCURRENT MEDICATIONS:\nNone documented\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

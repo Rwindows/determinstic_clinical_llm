@@ -1,0 +1,249 @@
+{
+  "test_case_id": "Lucas404_Harvey63_fa_fab921df",
+  "patient_id": "Lucas404_Harvey63_fab921df-77fb-962f-1db0-17fcf0f3f104",
+  "anchor_encounter_ref": "urn:uuid:fab921df-77fb-962f-b6d5-ca8071844728",
+  "anchor_date": "2025-02-26",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:43:31.690113",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "fab921df-77fb-962f-a786-29012754e05e",
+        "patient_ref": "urn:uuid:fab921df-77fb-962f-1db0-17fcf0f3f104",
+        "encounter_ref": "urn:uuid:fab921df-77fb-962f-b6d5-ca8071844728",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 187.3,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-02-26T04:11:26-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "fab921df-77fb-962f-7eb8-5b2257528bb8",
+        "patient_ref": "urn:uuid:fab921df-77fb-962f-1db0-17fcf0f3f104",
+        "encounter_ref": "urn:uuid:fab921df-77fb-962f-b6d5-ca8071844728",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-02-26T04:11:26-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "fab921df-77fb-962f-862b-d5f1423bd37e",
+        "patient_ref": "urn:uuid:fab921df-77fb-962f-1db0-17fcf0f3f104",
+        "encounter_ref": "urn:uuid:fab921df-77fb-962f-b6d5-ca8071844728",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 86.5,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-02-26T04:11:26-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "fab921df-77fb-962f-728f-05142a2e9578",
+        "patient_ref": "urn:uuid:fab921df-77fb-962f-1db0-17fcf0f3f104",
+        "encounter_ref": "urn:uuid:fab921df-77fb-962f-b6d5-ca8071844728",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 24.66,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-02-26T04:11:26-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "fab921df-77fb-962f-319a-d92a5669a2c8",
+        "patient_ref": "urn:uuid:fab921df-77fb-962f-1db0-17fcf0f3f104",
+        "encounter_ref": "urn:uuid:fab921df-77fb-962f-b6d5-ca8071844728",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 92,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-02-26T04:11:26-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "fab921df-77fb-962f-3d1f-37e612fd7103",
+        "patient_ref": "urn:uuid:fab921df-77fb-962f-1db0-17fcf0f3f104",
+        "encounter_ref": "urn:uuid:fab921df-77fb-962f-b6d5-ca8071844728",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 13,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-02-26T04:11:26-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "fab921df-77fb-962f-40d8-d9f2d506df0d",
+        "patient_ref": "urn:uuid:fab921df-77fb-962f-1db0-17fcf0f3f104",
+        "encounter_ref": "urn:uuid:fab921df-77fb-962f-b6d5-ca8071844728",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 4,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-02-26T05:28:26-05:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "fab921df-77fb-962f-9b35-0b571cb698ed",
+        "snomed_code": "105531004",
+        "display": "Housing unsatisfactory (finding)",
+        "onset": "2018-02-14"
+      },
+      {
+        "resource_id": "fab921df-77fb-962f-b381-804608e0eb6a",
+        "snomed_code": "473461003",
+        "display": "Educated to high school level (finding)",
+        "onset": "2018-02-14"
+      },
+      {
+        "resource_id": "fab921df-77fb-962f-ee05-ae93dabb0759",
+        "snomed_code": "266948004",
+        "display": "Has a criminal record (finding)",
+        "onset": "2019-02-20"
+      },
+      {
+        "resource_id": "fab921df-77fb-962f-f7fb-0f8648808fe7",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2025-02-26"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "fab921df-77fb-962f-4268-184bcc42d583",
+        "rxnorm_code": "997488",
+        "display": "Fexofenadine hydrochloride 30 MG Oral Tablet",
+        "authored_on": "2000-12-18"
+      },
+      {
+        "resource_id": "fab921df-77fb-962f-4a06-f79d519b5a8f",
+        "rxnorm_code": "1870230",
+        "display": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "authored_on": "2000-12-18"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 7,
+    "condition_count": 4,
+    "medication_count": 2,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           187.30 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           86.50 kg                                \nBody mass index (BMI) [Ratio]            39156-5           24.66 kg/m2        18.5-24.9            N\nHeart rate                               8867-4            92.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            13.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            4.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was evaluated and discharged on February 26, 2025. During the encounter, the following active diagnoses were noted: Housing unsatisfactory, Educated to high school level, Has a criminal record, and Full-time employment. \n\nVital signs were assessed, revealing a heart rate of 92.00 /min, which is within the normal range of 60.0-100.0. The respiratory rate was recorded at 13.00 /min, also within the normal range of 12.0-20.0. The patient's pain severity was reported as 2.00 on a 0-10 verbal numeric rating scale, indicating mild pain. \n\nThe patient's body height was measured at 187.30 cm, and the body weight was recorded at 86.50 kg. The body mass index (BMI) was calculated at 24.66 kg/m2, which is interpreted as normal, falling within the reference range of 18.5-24.9. Additionally, the Generalized Anxiety Disorder 7-item (GAD-7) total score was reported as 4.00, suggesting minimal anxiety symptoms. \n\nThe patient was prescribed the following medications upon discharge: Fexofenadine hydrochloride 30 MG Oral Tablet and NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector. \n\nIn summary, the patient was stable at the time of discharge with no immediate concerns noted. Follow-up care and monitoring are recommended as per the active diagnoses and current medication regimen.",
+    "word_count": 196,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 187.3,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 86.5,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 24.66,
+          "unit": "kg/m2",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 92.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 13.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 4.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Housing unsatisfactory"
+        },
+        {
+          "name": "Educated to high school level"
+        },
+        {
+          "name": "Has a criminal record"
+        },
+        {
+          "name": "Full-time employment"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Fexofenadine hydrochloride 30 MG Oral Tablet"
+        },
+        {
+          "name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Housing unsatisfactory (SNOMED: 105531004)\n- Educated to high school level (SNOMED: 473461003)\n- Has a criminal record (SNOMED: 266948004)\n- Full-time employment (SNOMED: 160903007)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-02-26):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           187.30 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           86.50 kg                                \nBody mass index (BMI) [Ratio]            39156-5           24.66 kg/m2        18.5-24.9            N\nHeart rate                               8867-4            92.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            13.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            4.00 {score}                           \n\nCURRENT MEDICATIONS:\n- Fexofenadine hydrochloride 30 MG Oral Tablet (RxNorm: 997488)\n- NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector (RxNorm: 1870230)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

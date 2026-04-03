@@ -1,0 +1,187 @@
+{
+  "test_case_id": "Cody889_Funk324_803f_803f0c3b",
+  "timestamp": "2026-03-31T15:45:02.453969",
+  "anchor_date": "2025-09-10",
+  "narrative_word_count": 309,
+  "oracle_counts": {
+    "observations": 12,
+    "conditions": 9,
+    "medications": 5
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 12,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.75,
+      "interpretation_correctness": 1.0,
+      "matched": [
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2571-8",
+          "display": "Triglyceride [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "18262-6",
+          "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay"
+        },
+        {
+          "loinc": "2085-9",
+          "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        },
+        {
+          "loinc": "59460-6",
+          "display": "Fall risk total [Morse Fall Scale]"
+        },
+        {
+          "loinc": "82667-7",
+          "display": "Total score [DAST-10]"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 123.25,
+          "claimed_value": 53.06,
+          "unit": "mg/dL",
+          "relative_diff_pct": 56.95
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 123.25,
+          "claimed_value": 49.51,
+          "unit": "mg/dL",
+          "relative_diff_pct": 59.83
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 89.8,
+          "claimed_value": 28.96,
+          "unit": "kg/m2",
+          "relative_diff_pct": 67.75
+        }
+      ],
+      "interpretation_errors": []
+    },
+    "conditions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 9,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "snomed_code": "224299000",
+          "display": "Received higher education"
+        },
+        {
+          "snomed_code": "162864005",
+          "display": "Body mass index 30+ - obesity"
+        },
+        {
+          "snomed_code": "59621000",
+          "display": "Essential hypertension"
+        },
+        {
+          "snomed_code": "414545008",
+          "display": "Ischemic heart disease"
+        },
+        {
+          "snomed_code": "274531002",
+          "display": "Abnormal findings diagnostic imaging heart+coronary circulat"
+        },
+        {
+          "snomed_code": "399261000",
+          "display": "History of coronary artery bypass grafting"
+        },
+        {
+          "snomed_code": "40055000",
+          "display": "Chronic sinusitis"
+        },
+        {
+          "snomed_code": "73595000",
+          "display": "Stress"
+        },
+        {
+          "snomed_code": "160903007",
+          "display": "Full-time employment"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 5,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "rxnorm_code": "309362",
+          "display": "Clopidogrel 75 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "312961",
+          "display": "Simvastatin 20 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "866412",
+          "display": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet"
+        },
+        {
+          "rxnorm_code": "705129",
+          "display": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray"
+        },
+        {
+          "rxnorm_code": "310798",
+          "display": "Hydrochlorothiazide 25 MG Oral Tablet"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  }
+}

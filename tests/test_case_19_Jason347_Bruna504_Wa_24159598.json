@@ -1,0 +1,385 @@
+{
+  "test_case_id": "Jason347_Bruna504_Wa_24159598",
+  "patient_id": "Jason347_Bruna504_Walsh511_24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+  "anchor_encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+  "anchor_date": "2025-09-28",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:43:23.155905",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "24159598-d4a3-95bb-54cc-957070cb17b3",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "2093-3",
+        "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+        "value": 180.36,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 200.0
+        },
+        "status": "final",
+        "date": "2025-09-28T07:25:30-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-5aad-c0c5c3a18930",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "2571-8",
+        "display": "Triglyceride [Mass/volume] in Serum or Plasma",
+        "value": 131.97,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 150.0
+        },
+        "status": "final",
+        "date": "2025-09-28T07:25:30-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-d1da-35df9ed3b91d",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "18262-6",
+        "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+        "value": 94.53,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 130.0
+        },
+        "status": "final",
+        "date": "2025-09-28T07:25:30-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-39dd-d0efac9d2f06",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "2085-9",
+        "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+        "value": 59.44,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 40.0,
+          "high": 999.0
+        },
+        "status": "final",
+        "date": "2025-09-28T07:25:30-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-03ee-61a24bfec23a",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 171.6,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-28T07:25:30-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-6c28-8a151a6a61f6",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-28T07:25:30-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-bd27-dfce8d10947d",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 86.7,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-28T07:25:30-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-f1ea-e9b5c4821ce8",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 29.45,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-09-28T07:25:30-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-de87-c3bf200f7f0b",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 95,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-09-28T07:25:30-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-2098-cd533c63ffa8",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 15,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-09-28T07:25:30-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-4528-88da8aa973f1",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-28T08:43:43-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-5195-4473130e8950",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-28T09:16:23-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-5100-f75a2e830cfe",
+        "patient_ref": "urn:uuid:24159598-d4a3-95bb-ec98-d0bb2f5f3805",
+        "encounter_ref": "urn:uuid:24159598-d4a3-95bb-3415-318a03459fab",
+        "loinc_code": "75626-2",
+        "display": "Total score [AUDIT-C]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-28T09:54:57-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "24159598-d4a3-95bb-e8ff-d7f8909740ed",
+        "snomed_code": "160968000",
+        "display": "Risk activity involvement (finding)",
+        "onset": "2010-08-29"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-e13f-07f75708d41c",
+        "snomed_code": "224295006",
+        "display": "Only received primary school education (finding)",
+        "onset": "2012-09-09"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-da37-ccc87e68fdc7",
+        "snomed_code": "59621000",
+        "display": "Essential hypertension (disorder)",
+        "onset": "2025-09-28"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-4c57-cfea60ca3132",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2025-09-28"
+      },
+      {
+        "resource_id": "24159598-d4a3-95bb-0cc7-57ad464cfe24",
+        "snomed_code": "73595000",
+        "display": "Stress (finding)",
+        "onset": "2025-09-28"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "24159598-d4a3-95bb-3508-c818deb5e819",
+        "rxnorm_code": "310798",
+        "display": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "authored_on": "2025-09-28"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 13,
+    "condition_count": 5,
+    "medication_count": 1,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nCholesterol [Mass/volume] in Serum or Plasma 2093-3           180.36 mg/dL        0.0-200.0            N\nTriglyceride [Mass/volume] in Serum or Plasma 2571-8           131.97 mg/dL        0.0-150.0            N\nCholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 18262-6           94.53 mg/dL        0.0-130.0            N\nCholesterol in HDL [Mass/volume] in Serum or Plasma 2085-9            59.44 mg/dL        40.0-999.0           N\nBody Height                              8302-2           171.60 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           86.70 kg                                \nBody mass index (BMI) [Ratio]            39156-5           29.45 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            95.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            1.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            0.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following an evaluation on September 28, 2025. The active diagnoses include essential hypertension, risk activity involvement, only received primary school education, full-time employment, and stress. \n\nLaboratory results indicate the following: \n- Cholesterol [Mass/volume] in Serum or Plasma: 180.36 mg/dL, normal (reference range: 0.0-200.0 mg/dL) \n- Triglyceride [Mass/volume] in Serum or Plasma: 131.97 mg/dL, normal (reference range: 0.0-150.0 mg/dL) \n- Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay: 94.53 mg/dL, normal (reference range: 0.0-130.0 mg/dL) \n- Cholesterol in HDL [Mass/volume] in Serum or Plasma: 59.44 mg/dL, normal (reference range: 40.0-999.0 mg/dL) \n- Body Height: 171.60 cm \n- Body Weight: 86.70 kg \n- Body mass index (BMI): 29.45 kg/m2, elevated (reference range: 18.5-24.9 kg/m2) \n- Heart rate: 95.00 /min, normal (reference range: 60.0-100.0 /min) \n- Respiratory rate: 15.00 /min, normal (reference range: 12.0-20.0 /min) \n- Pain severity (0-10 verbal numeric rating): 2.00 \n- Generalized anxiety disorder 7 item (GAD-7) total score: 0.00 \n- Patient Health Questionnaire 2 item (PHQ-2) total score: 1.00 \n- Total score (AUDIT-C): 0.00 \n\nThe patient is currently prescribed Hydrochlorothiazide 25 MG Oral Tablet. \n\nIn summary, the patient has been evaluated for essential hypertension and related conditions. The laboratory results show normal cholesterol levels, with an elevated BMI indicating overweight status. The patient is advised to continue monitoring their health and adhere to the prescribed medication regimen. Follow-up appointments should be scheduled to reassess blood pressure and overall health status.",
+    "word_count": 238,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "value": 180.36,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Triglyceride [Mass/volume] in Serum or Plasma",
+          "value": 131.97,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+          "value": 94.53,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+          "value": 59.44,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Height",
+          "value": 171.6,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 86.7,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 29.45,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 95.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 15.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [AUDIT-C]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Risk activity involvement"
+        },
+        {
+          "name": "Only received primary school education"
+        },
+        {
+          "name": "Essential hypertension"
+        },
+        {
+          "name": "Full-time employment"
+        },
+        {
+          "name": "Stress"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Hydrochlorothiazide 25 MG Oral Tablet"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Risk activity involvement (SNOMED: 160968000)\n- Only received primary school education (SNOMED: 224295006)\n- Essential hypertension (SNOMED: 59621000)\n- Full-time employment (SNOMED: 160903007)\n- Stress (SNOMED: 73595000)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-09-28):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nCholesterol [Mass/volume] in Serum or Plasma 2093-3           180.36 mg/dL        0.0-200.0            N\nTriglyceride [Mass/volume] in Serum or Plasma 2571-8           131.97 mg/dL        0.0-150.0            N\nCholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 18262-6           94.53 mg/dL        0.0-130.0            N\nCholesterol in HDL [Mass/volume] in Serum or Plasma 2085-9            59.44 mg/dL        40.0-999.0           N\nBody Height                              8302-2           171.60 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           86.70 kg                                \nBody mass index (BMI) [Ratio]            39156-5           29.45 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            95.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            1.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            0.00 {score}                           \n\nCURRENT MEDICATIONS:\n- Hydrochlorothiazide 25 MG Oral Tablet (RxNorm: 310798)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

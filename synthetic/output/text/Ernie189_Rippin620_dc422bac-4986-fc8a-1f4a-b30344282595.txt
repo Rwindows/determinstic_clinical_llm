@@ -1,0 +1,316 @@
+Ernie189 Rippin620
+==================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              M
+Age:                 18
+Birth Date:          2007-12-10
+Marital Status:      S
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2020-01-13[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2016-12-19[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-01-27 -            : Medication review due (situation)
+  2023-01-30 - 2023-01-30 : Loose dental filling (finding)
+  2023-01-16 - 2023-01-30 : Gingivitis (disorder)
+  2023-01-16 - 2024-01-22 : Medication review due (situation)
+  2021-01-04 - 2022-01-10 : Medication review due (situation)
+  2020-01-13 - 2020-01-13 : Gingival disease (disorder)
+  2019-12-30 - 2019-12-30 : Medication review due (situation)
+  2019-03-22 - 2019-04-04 : Viral sinusitis (disorder)
+  2018-12-24 - 2018-12-24 : Medication review due (situation)
+  2017-12-18 - 2017-12-18 : Medication review due (situation)
+  2016-12-19 - 2016-12-19 : Primary dental caries (disorder)
+  2016-12-12 - 2016-12-12 : Medication review due (situation)
+  2008-04-22 -            : History of seizure (situation)
+  2008-04-22 -            : Seizure disorder (disorder)
+--------------------------------------------------------------------------------
+CARE PLANS:
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-01-27 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2025-01-27 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2024-01-22 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2024-01-22 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2024-01-22 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 9.1 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.9 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        12.2 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 49.6 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 83.7 fL
+           - MCH [Entitic mass] by Automated count    31.9 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.5 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 39.5 fL
+           - Platelets [#/volume] in Blood by Automated count 279.6 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 288.7 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 9.4 fL
+  2023-01-16 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2022-01-10 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2022-01-10 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2021-01-04 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2019-12-30 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2018-12-24 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 5.5 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.2 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.0 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 39.8 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 92.6 fL
+           - MCH [Entitic mass] by Automated count    31.8 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.5 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 45.3 fL
+           - Platelets [#/volume] in Blood by Automated count 430.3 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 179.2 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.7 fL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-01-27 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2025-01-27 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2025-01-27 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-01-27 : Respiratory rate                         14.0 /min
+  2025-01-27 : Heart rate                               83.0 /min
+  2025-01-27 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 89.0 mm[Hg]
+           - Systolic Blood Pressure                  132.0 mm[Hg]
+  2025-01-27 : Body mass index (BMI) [Percentile] Per age and sex 50.3 %
+  2025-01-27 : Body mass index (BMI) [Ratio]            21.3 kg/m2
+  2025-01-27 : Body Weight                              55.5 kg
+  2025-01-27 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2025-01-27 : Body Height                              161.4 cm
+  2024-01-22 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2024-01-22 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2024-01-22 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-01-22 : Platelet [Entitic mean volume] in Blood by Automated count 9.4 fL
+  2024-01-22 : Platelet distribution width [Entitic volume] in Blood by Automated count 288.7 fL
+  2024-01-22 : Platelets [#/volume] in Blood by Automated count 279.6 10*3/uL
+  2024-01-22 : Erythrocyte [DistWidth] in Blood by Automated count 39.5 fL
+  2024-01-22 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.5 g/dL
+  2024-01-22 : MCH [Entitic mass] by Automated count    31.9 pg
+  2024-01-22 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 83.7 fL
+  2024-01-22 : Hematocrit [Volume Fraction] of Blood by Automated count 49.6 %
+  2024-01-22 : Hemoglobin [Mass/volume] in Blood        12.2 g/dL
+  2024-01-22 : Erythrocytes [#/volume] in Blood by Automated count 4.9 10*6/uL
+  2024-01-22 : Leukocytes [#/volume] in Blood by Automated count 9.1 10*3/uL
+  2024-01-22 : Respiratory rate                         13.0 /min
+  2024-01-22 : Heart rate                               100.0 /min
+  2024-01-22 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 89.0 mm[Hg]
+           - Systolic Blood Pressure                  134.0 mm[Hg]
+  2024-01-22 : Body mass index (BMI) [Percentile] Per age and sex 54.5 %
+  2024-01-22 : Body mass index (BMI) [Ratio]            20.9 kg/m2
+  2024-01-22 : Body Weight                              53.0 kg
+  2024-01-22 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2024-01-22 : Body Height                              159.1 cm
+  2023-01-16 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 3.0 {score}
+  2023-01-16 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2023-01-16 : Respiratory rate                         13.0 /min
+  2023-01-16 : Heart rate                               72.0 /min
+  2023-01-16 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 91.0 mm[Hg]
+           - Systolic Blood Pressure                  134.0 mm[Hg]
+  2023-01-16 : Body mass index (BMI) [Percentile] Per age and sex 63.6 %
+  2023-01-16 : Body mass index (BMI) [Ratio]            20.9 kg/m2
+  2023-01-16 : Body Weight                              50.3 kg
+  2023-01-16 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2023-01-16 : Body Height                              155.0 cm
+  2022-01-10 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2022-01-10 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2022-01-10 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-01-10 : Respiratory rate                         16.0 /min
+  2022-01-10 : Heart rate                               88.0 /min
+  2022-01-10 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 94.0 mm[Hg]
+           - Systolic Blood Pressure                  133.0 mm[Hg]
+  2022-01-10 : Body mass index (BMI) [Percentile] Per age and sex 68.1 %
+  2022-01-10 : Body mass index (BMI) [Ratio]            20.6 kg/m2
+  2022-01-10 : Body Weight                              45.7 kg
+  2022-01-10 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2022-01-10 : Body Height                              149.1 cm
+  2021-01-04 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2021-01-04 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2021-01-04 : Respiratory rate                         14.0 /min
+  2021-01-04 : Heart rate                               80.0 /min
+  2021-01-04 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 98.0 mm[Hg]
+           - Systolic Blood Pressure                  136.0 mm[Hg]
+  2021-01-04 : Body mass index (BMI) [Percentile] Per age and sex 85.4 %
+  2021-01-04 : Body mass index (BMI) [Ratio]            21.9 kg/m2
+  2021-01-04 : Body Weight                              44.1 kg
+  2021-01-04 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2021-01-04 : Body Height                              141.7 cm
+  2019-12-30 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2019-12-30 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-12-30 : Respiratory rate                         13.0 /min
+  2019-12-30 : Heart rate                               81.0 /min
+  2019-12-30 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 91.0 mm[Hg]
+           - Systolic Blood Pressure                  145.0 mm[Hg]
+  2019-12-30 : Body mass index (BMI) [Percentile] Per age and sex 92.9 %
+  2019-12-30 : Body mass index (BMI) [Ratio]            23.1 kg/m2
+  2019-12-30 : Body Weight                              42.6 kg
+  2019-12-30 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2019-12-30 : Body Height                              135.7 cm
+  2018-12-24 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-12-24 : Platelet [Entitic mean volume] in Blood by Automated count 10.7 fL
+  2018-12-24 : Platelet distribution width [Entitic volume] in Blood by Automated count 179.2 fL
+  2018-12-24 : Platelets [#/volume] in Blood by Automated count 430.3 10*3/uL
+  2018-12-24 : Erythrocyte [DistWidth] in Blood by Automated count 45.3 fL
+  2018-12-24 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.5 g/dL
+  2018-12-24 : MCH [Entitic mass] by Automated count    31.8 pg
+  2018-12-24 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 92.6 fL
+  2018-12-24 : Hematocrit [Volume Fraction] of Blood by Automated count 39.8 %
+  2018-12-24 : Hemoglobin [Mass/volume] in Blood        13.0 g/dL
+  2018-12-24 : Erythrocytes [#/volume] in Blood by Automated count 4.2 10*6/uL
+  2018-12-24 : Leukocytes [#/volume] in Blood by Automated count 5.5 10*3/uL
+  2018-12-24 : Respiratory rate                         13.0 /min
+  2018-12-24 : Heart rate                               78.0 /min
+  2018-12-24 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 89.0 mm[Hg]
+           - Systolic Blood Pressure                  134.0 mm[Hg]
+  2018-12-24 : Body mass index (BMI) [Percentile] Per age and sex 94.9 %
+  2018-12-24 : Body mass index (BMI) [Ratio]            23.1 kg/m2
+  2018-12-24 : Body Weight                              39.6 kg
+  2018-12-24 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2018-12-24 : Body Height                              130.8 cm
+  2017-12-18 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-12-18 : Respiratory rate                         13.0 /min
+  2017-12-18 : Heart rate                               76.0 /min
+  2017-12-18 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 91.0 mm[Hg]
+           - Systolic Blood Pressure                  139.0 mm[Hg]
+  2017-12-18 : Body mass index (BMI) [Percentile] Per age and sex 84.6 %
+  2017-12-18 : Body mass index (BMI) [Ratio]            19.3 kg/m2
+  2017-12-18 : Body Weight                              31.0 kg
+  2017-12-18 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2017-12-18 : Body Height                              126.7 cm
+  2016-12-12 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-12-12 : Respiratory rate                         15.0 /min
+  2016-12-12 : Heart rate                               98.0 /min
+  2016-12-12 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 91.0 mm[Hg]
+           - Systolic Blood Pressure                  134.0 mm[Hg]
+  2016-12-12 : Body mass index (BMI) [Percentile] Per age and sex 79.3 %
+  2016-12-12 : Body mass index (BMI) [Ratio]            18.0 kg/m2
+  2016-12-12 : Body Weight                              26.9 kg
+  2016-12-12 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2016-12-12 : Body Height                              122.4 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-01-27 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2025-01-27 : Depression screening (procedure)
+  2025-01-27 : Assessment of anxiety (procedure)
+  2024-02-05 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2024-02-05 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2024-02-05 : Dental plain X-ray bitewing (procedure)
+  2024-02-05 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2024-02-05 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2024-02-05 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2024-02-05 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2024-01-22 : Patient referral for dental care (procedure)
+  2024-01-22 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2024-01-22 : Depression screening (procedure)
+  2024-01-22 : Assessment of anxiety (procedure)
+  2024-01-22 : Medication reconciliation (procedure)
+  2023-01-30 : Oral health education (procedure) for Gingivitis (disorder)
+  2023-01-30 : Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) for Loose dental filling (finding)
+  2023-01-30 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2023-01-30 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2023-01-30 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2023-01-30 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2023-01-30 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2023-01-16 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2023-01-16 : Anticipatory guidance (procedure)
+  2023-01-16 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2023-01-16 : Assessment of substance use (procedure)
+  2023-01-16 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2023-01-16 : Depression screening (procedure)
+  2022-01-10 : Anticipatory guidance (procedure)
+  2022-01-10 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2022-01-10 : Assessment of substance use (procedure)
+  2022-01-10 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2022-01-10 : Depression screening (procedure)
+  2022-01-10 : Assessment of anxiety (procedure)
+  2022-01-10 : Medication reconciliation (procedure)
+  2021-01-04 : Anticipatory guidance (procedure)
+  2021-01-04 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2021-01-04 : Assessment of substance use (procedure)
+  2021-01-04 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2021-01-04 : Depression screening (procedure)
+  2020-01-13 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2020-01-13 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2020-01-13 : Postoperative care for dental procedure (regime/therapy)
+  2020-01-13 : Gingivectomy or gingivoplasty, per tooth (procedure) for Gingival disease (disorder)
+  2020-01-13 : Dental application of desensitizing medicament (procedure) for Gingival disease (disorder)
+  2020-01-13 : Dental surgical procedure (procedure) for Gingival disease (disorder)
+  2020-01-13 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2020-01-13 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2020-01-13 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2020-01-13 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2020-01-13 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2019-12-30 : Patient referral for dental care (procedure)
+  2019-12-30 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2019-12-30 : Depression screening (procedure)
+  2019-12-30 : Medication reconciliation (procedure)
+  2018-12-24 : Medication reconciliation (procedure)
+  2017-12-18 : Medication reconciliation (procedure)
+  2016-12-19 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2016-12-19 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2016-12-19 : Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) for Primary dental caries (disorder)
+  2016-12-19 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2016-12-19 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2016-12-19 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2016-12-19 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2016-12-19 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2016-12-12 : Patient referral for dental care (procedure)
+  2016-12-12 : Medication reconciliation (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-01-27 : Influenza, split virus, trivalent, PF
+  2024-01-22 : meningococcal MCV4P
+  2024-01-22 : Influenza, split virus, trivalent, PF
+  2023-01-16 : Influenza, split virus, trivalent, PF
+  2022-01-10 : Influenza, split virus, trivalent, PF
+  2021-01-04 : HPV, quadrivalent
+  2021-01-04 : Influenza, split virus, trivalent, PF
+  2019-12-30 : HPV, quadrivalent
+  2019-12-30 : Influenza, split virus, trivalent, PF
+  2018-12-24 : meningococcal MCV4P
+  2018-12-24 : HPV, quadrivalent
+  2018-12-24 : Influenza, split virus, trivalent, PF
+  2018-12-24 : Tdap
+  2017-12-18 : Influenza, split virus, trivalent, PF
+  2016-12-12 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-01-27 (Dr. Natividad796 Davis923) : Encounter at HILLTOWN COMMUNITY HEALTH CENTERS INC
+2024-02-05 (Dr. Saundra460 Kuphal363) : Encounter at COOLEY DICKINSON HOSPITAL INC : Encounter for Patient referral for dental care (procedure)
+2024-01-22 (Dr. Natividad796 Davis923) : Encounter at HILLTOWN COMMUNITY HEALTH CENTERS INC
+2023-01-30 (Dr. Saundra460 Kuphal363) : Encounter at COOLEY DICKINSON HOSPITAL INC : Encounter for Gingivitis (disorder)
+2023-01-16 (Dr. Natividad796 Davis923) : Encounter at HILLTOWN COMMUNITY HEALTH CENTERS INC
+2022-01-10 (Dr. Natividad796 Davis923) : Encounter at HILLTOWN COMMUNITY HEALTH CENTERS INC
+2021-01-04 (Dr. Natividad796 Davis923) : Encounter at HILLTOWN COMMUNITY HEALTH CENTERS INC
+2020-01-13 (Dr. Saundra460 Kuphal363) : Encounter at COOLEY DICKINSON HOSPITAL INC : Encounter for Patient referral for dental care (procedure)
+2019-12-30 (Dr. Natividad796 Davis923) : Encounter at HILLTOWN COMMUNITY HEALTH CENTERS INC
+2019-03-22 (Dr. Saundra460 Kuphal363) : Encounter at COOLEY DICKINSON HOSPITAL INC : Encounter for Viral sinusitis (disorder)
+2018-12-24 (Dr. Natividad796 Davis923) : Encounter at HILLTOWN COMMUNITY HEALTH CENTERS INC
+2017-12-18 (Dr. Natividad796 Davis923) : Encounter at HILLTOWN COMMUNITY HEALTH CENTERS INC
+2016-12-19 (Dr. Saundra460 Kuphal363) : Encounter at COOLEY DICKINSON HOSPITAL INC : Encounter for Patient referral for dental care (procedure)
+2016-12-12 (Dr. Natividad796 Davis923) : Encounter at HILLTOWN COMMUNITY HEALTH CENTERS INC
+2008-04-22 (Dr. Lyndon118 Block661) : Encounter at HOSPICE OF THE FISHER HOME : Encounter for Seizure disorder (disorder)
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2024-02-05 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+--------------------------------------------------------------------------------

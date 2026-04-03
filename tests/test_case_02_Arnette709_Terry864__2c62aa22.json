@@ -1,0 +1,488 @@
+{
+  "test_case_id": "Arnette709_Terry864__2c62aa22",
+  "patient_id": "Arnette709_Terry864_2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+  "anchor_encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+  "anchor_date": "2025-04-15",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:42:54.260307",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "2c62aa22-a012-a4fd-0455-d1383d6a4dda",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "2093-3",
+        "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+        "value": 181.52,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 200.0
+        },
+        "status": "final",
+        "date": "2025-04-15T20:21:46-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-db7c-e71c456af2cc",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "2571-8",
+        "display": "Triglyceride [Mass/volume] in Serum or Plasma",
+        "value": 146.54,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 150.0
+        },
+        "status": "final",
+        "date": "2025-04-15T20:21:46-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-60f1-43528259d120",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "18262-6",
+        "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+        "value": 105.81,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 130.0
+        },
+        "status": "final",
+        "date": "2025-04-15T20:21:46-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-f2bc-187a345913b5",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "2085-9",
+        "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+        "value": 46.41,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 40.0,
+          "high": 999.0
+        },
+        "status": "final",
+        "date": "2025-04-15T20:21:46-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-3ea0-e8c09fede318",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 156.6,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-15T20:21:46-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-bcb5-7b8c29eb4dce",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 3,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-15T20:21:46-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-179f-288be23a5ecd",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 66.9,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-15T20:21:46-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-e866-d1556a5febce",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 27.28,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-04-15T20:21:46-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-5d11-9343d3032863",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 94,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-04-15T20:21:46-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-d36e-bc591c137134",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 14,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-04-15T20:21:46-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-c9c3-0c6db09a6acb",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-15T21:36:20-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-1f38-7f4f43a7dfdc",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "76504-0",
+        "display": "Total score [HARK]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-15T22:13:47-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-f912-25088febea5e",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-15T22:48:56-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-a4d0-5ceadfe8d1ab",
+        "patient_ref": "urn:uuid:2c62aa22-a012-a4fd-8d97-2e58837b7e22",
+        "encounter_ref": "urn:uuid:2c62aa22-a012-a4fd-6119-4afa70645c29",
+        "loinc_code": "75626-2",
+        "display": "Total score [AUDIT-C]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-04-15T23:28:32-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "2c62aa22-a012-a4fd-bfae-2eb06783becc",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "1989-02-21"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-1113-ca98a733b3c3",
+        "snomed_code": "266934004",
+        "display": "Transport problem (finding)",
+        "onset": "1989-02-21"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-1a96-11d80f475a27",
+        "snomed_code": "713458007",
+        "display": "Lack of access to transportation (finding)",
+        "onset": "1990-02-27"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-a198-8cc2587dbeb8",
+        "snomed_code": "162864005",
+        "display": "Body mass index 30+ - obesity (finding)",
+        "onset": "2002-03-12"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-df69-a64c6d4115ff",
+        "snomed_code": "161744009",
+        "display": "Past pregnancy history of miscarriage (situation)",
+        "onset": "2004-01-11"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-ddf4-78a372e3b84e",
+        "snomed_code": "82423001",
+        "display": "Chronic pain (finding)",
+        "onset": "2014-01-30"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-0b42-93238bbda79e",
+        "snomed_code": "278860009",
+        "display": "Chronic low back pain (finding)",
+        "onset": "2014-01-30"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-79cf-c8d91fa15d30",
+        "snomed_code": "1121000119107",
+        "display": "Chronic neck pain (finding)",
+        "onset": "2014-01-30"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-693b-437df0c547d1",
+        "snomed_code": "73595000",
+        "display": "Stress (finding)",
+        "onset": "2019-07-30"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-d3cb-7f97ea6f6f5a",
+        "snomed_code": "239873007",
+        "display": "Osteoarthritis of knee (disorder)",
+        "onset": "2020-09-08"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-25ee-aee84a07686f",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2025-04-15"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "2c62aa22-a012-a4fd-fc7c-2f6dd0a9f798",
+        "rxnorm_code": "849574",
+        "display": "Naproxen sodium 220 MG Oral Tablet",
+        "authored_on": "2020-09-08"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-9d13-6e340cfb97b0",
+        "rxnorm_code": "245134",
+        "display": "72 HR Fentanyl 0.025 MG/HR Transdermal System",
+        "authored_on": "2025-04-15"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-2204-d4af95b2d2e3",
+        "rxnorm_code": "1860491",
+        "display": "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule",
+        "authored_on": "2025-04-15"
+      },
+      {
+        "resource_id": "2c62aa22-a012-a4fd-04af-dfafbbefda41",
+        "rxnorm_code": "856987",
+        "display": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "authored_on": "2025-04-15"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 14,
+    "condition_count": 11,
+    "medication_count": 4,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nCholesterol [Mass/volume] in Serum or Plasma 2093-3           181.52 mg/dL        0.0-200.0            N\nTriglyceride [Mass/volume] in Serum or Plasma 2571-8           146.54 mg/dL        0.0-150.0            N\nCholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 18262-6          105.81 mg/dL        0.0-130.0            N\nCholesterol in HDL [Mass/volume] in Serum or Plasma 2085-9            46.41 mg/dL        40.0-999.0           N\nBody Height                              8302-2           156.60 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            3.00 {score}                           \nBody Weight                              29463-7           66.90 kg                                \nBody mass index (BMI) [Ratio]            39156-5           27.28 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            94.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            1.00 {score}                           \nTotal score [HARK]                       76504-0            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            0.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            1.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following a comprehensive evaluation and management of multiple chronic conditions. Active diagnoses include: received higher education, transport problem, lack of access to transportation, body mass index 30+ - obesity, past pregnancy history of miscarriage, chronic pain, chronic low back pain, chronic neck pain, stress, osteoarthritis of knee, and full-time employment. \n\nLaboratory results from the encounter on April 15, 2025, indicate the following: Cholesterol [Mass/volume] in Serum or Plasma was 181.52 mg/dL, which is normal; Triglyceride [Mass/volume] in Serum or Plasma was 146.54 mg/dL, which is normal; Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay was 105.81 mg/dL, which is normal; Cholesterol in HDL [Mass/volume] in Serum or Plasma was 46.41 mg/dL, which is normal. The patient's Body Height was recorded at 156.60 cm, and Body Weight was 66.90 kg. The Body mass index (BMI) was calculated at 27.28 kg/m2, which is elevated. The patient's heart rate was 94.00 /min, which is normal; respiratory rate was 14.00 /min, which is normal. Pain severity was reported as 3.00 on a 0-10 verbal numeric rating scale. The Generalized Anxiety Disorder 7-item (GAD-7) total score was 1.00, indicating minimal anxiety; the total score for the HARK assessment was 0.00, and the Patient Health Questionnaire 2-item (PHQ-2) total score was 0.00, indicating no depressive symptoms. The total score for the AUDIT-C was 1.00, suggesting low risk for alcohol use disorder.\n\nCurrent medications at discharge include: Naproxen sodium 220 MG Oral Tablet, 72 HR Fentanyl 0.025 MG/HR Transdermal System, 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule, and Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet. The patient is advised to follow up with their primary care provider for ongoing management of their chronic conditions and to address any transportation issues that may affect their access to care.",
+    "word_count": 303,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "value": 181.52,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Triglyceride [Mass/volume] in Serum or Plasma",
+          "value": 146.54,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+          "value": 105.81,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+          "value": 46.41,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Height",
+          "value": 156.6,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 3.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 66.9,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 27.28,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 94.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 14.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [HARK]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [AUDIT-C]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Transport problem"
+        },
+        {
+          "name": "Lack of access to transportation"
+        },
+        {
+          "name": "Body mass index 30+ - obesity"
+        },
+        {
+          "name": "Past pregnancy history of miscarriage"
+        },
+        {
+          "name": "Chronic pain"
+        },
+        {
+          "name": "Chronic low back pain"
+        },
+        {
+          "name": "Chronic neck pain"
+        },
+        {
+          "name": "Stress"
+        },
+        {
+          "name": "Osteoarthritis of knee"
+        },
+        {
+          "name": "Full-time employment"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Naproxen sodium 220 MG Oral Tablet"
+        },
+        {
+          "name": "72 HR Fentanyl 0.025 MG/HR Transdermal System"
+        },
+        {
+          "name": "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule"
+        },
+        {
+          "name": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Received higher education (SNOMED: 224299000)\n- Transport problem (SNOMED: 266934004)\n- Lack of access to transportation (SNOMED: 713458007)\n- Body mass index 30+ - obesity (SNOMED: 162864005)\n- Past pregnancy history of miscarriage (SNOMED: 161744009)\n- Chronic pain (SNOMED: 82423001)\n- Chronic low back pain (SNOMED: 278860009)\n- Chronic neck pain (SNOMED: 1121000119107)\n- Stress (SNOMED: 73595000)\n- Osteoarthritis of knee (SNOMED: 239873007)\n- Full-time employment (SNOMED: 160903007)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-04-15):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nCholesterol [Mass/volume] in Serum or Plasma 2093-3           181.52 mg/dL        0.0-200.0            N\nTriglyceride [Mass/volume] in Serum or Plasma 2571-8           146.54 mg/dL        0.0-150.0            N\nCholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 18262-6          105.81 mg/dL        0.0-130.0            N\nCholesterol in HDL [Mass/volume] in Serum or Plasma 2085-9            46.41 mg/dL        40.0-999.0           N\nBody Height                              8302-2           156.60 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            3.00 {score}                           \nBody Weight                              29463-7           66.90 kg                                \nBody mass index (BMI) [Ratio]            39156-5           27.28 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            94.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            1.00 {score}                           \nTotal score [HARK]                       76504-0            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            0.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            1.00 {score}                           \n\nCURRENT MEDICATIONS:\n- Naproxen sodium 220 MG Oral Tablet (RxNorm: 849574)\n- 72 HR Fentanyl 0.025 MG/HR Transdermal System (RxNorm: 245134)\n- 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule (RxNorm: 1860491)\n- Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet (RxNorm: 856987)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

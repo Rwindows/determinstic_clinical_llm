@@ -1,0 +1,1157 @@
+Maricarmen445 Virginia437 Moya426
+=================================
+Race:                White
+Ethnicity:           Hispanic
+Gender:              F
+Age:                 72
+Birth Date:          1953-08-08
+Marital Status:      M
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-12-27[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2023-12-16[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2022-06-05[CURRENT] : 24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule for Familial Alzheimer's disease of early onset (disorder)
+  2020-11-28[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2020-06-24[STOPPED] : Acetaminophen 325 MG Oral Tablet
+  2020-01-10[STOPPED] : Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution for Acute bronchitis (disorder)
+  2019-11-07[STOPPED] : Galantamine 4 MG Oral Tablet for Familial Alzheimer's disease of early onset (disorder)
+  2017-11-11[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-12-13 - 2025-12-27 : Gingivitis (disorder)
+  2025-12-13 -            : Part-time employment (finding)
+  2025-12-13 - 2025-12-13 : Medication review due (situation)
+  2024-12-07 - 2024-12-21 : Gingivitis (disorder)
+  2024-12-07 - 2025-12-13 : Full-time employment (finding)
+  2023-12-02 - 2025-12-13 : Social isolation (finding)
+  2023-12-02 - 2024-12-07 : Medication review due (situation)
+  2022-11-26 - 2024-12-07 : Not in labor force (finding)
+  2022-11-26 - 2022-11-26 : Medication review due (situation)
+  2021-11-20 - 2021-12-04 : Gingivitis (disorder)
+  2020-12-18 - 2021-01-20 : Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder)
+  2020-12-18 - 2021-01-20 : Loss of taste (finding)
+  2020-12-18 - 2021-01-20 : Fever (finding)
+  2020-12-18 - 2021-01-20 : Wheezing (finding)
+  2020-12-18 - 2021-01-20 : Dyspnea (finding)
+  2020-12-18 - 2021-01-20 : Fatigue (finding)
+  2020-12-18 - 2021-01-20 : Cough (finding)
+  2020-12-18 - 2020-12-18 : Suspected disease caused by Severe acute respiratory coronavirus 2 (situation)
+  2020-11-14 - 2020-11-28 : Gingivitis (disorder)
+  2020-11-14 - 2025-12-13 : Stress (finding)
+  2020-06-24 - 2020-08-06 : Fracture of ankle (disorder)
+  2020-06-24 - 2020-08-06 : Fracture of bone (disorder)
+  2020-01-25 - 2021-11-20 : Medication review due (situation)
+  2020-01-18 - 2020-02-01 : Gingivitis (disorder)
+  2020-01-18 - 2022-11-26 : Full-time employment (finding)
+  2020-01-18 - 2020-01-18 : Medication review due (situation)
+  2020-01-10 - 2020-01-20 : Acute bronchitis (disorder)
+  2019-11-09 - 2019-11-09 : Medication review due (situation)
+  2019-11-07 -            : Familial Alzheimer's disease of early onset (disorder)
+  2018-11-03 - 2019-11-09 : Stress (finding)
+  2018-11-03 - 2020-01-18 : Part-time employment (finding)
+  2018-10-13 - 2018-11-03 : Social isolation (finding)
+  2018-10-13 - 2018-11-03 : Full-time employment (finding)
+  2018-10-06 - 2018-10-16 : Acute viral pharyngitis (disorder)
+  2017-10-28 - 2017-11-11 : Gingivitis (disorder)
+  2017-10-28 - 2018-10-13 : Stress (finding)
+  2017-10-28 - 2018-10-13 : Part-time employment (finding)
+  2015-10-17 - 2017-10-28 : Full-time employment (finding)
+  2015-10-17 - 2018-11-03 : Medication review due (situation)
+  2003-04-05 -            : Prediabetes (finding)
+  2001-09-01 -            : Has a criminal record (finding)
+  1992-11-14 -            : Refugee (person)
+  1981-10-17 -            : Body mass index 30+ - obesity (finding)
+  1971-10-02 -            : Received higher education (finding)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2020-12-18[STOPPED] : Infectious disease care plan (record artifact)
+                         Activity: Airborne precautions (procedure)
+                         Activity: Isolation of infected patient (procedure)
+  2020-12-18[STOPPED] : Infectious disease care plan (record artifact)
+                         Activity: Airborne precautions (procedure)
+                         Activity: Personal protective equipment (physical object)
+  2020-06-24[STOPPED] : Fracture care (regime/therapy)
+                         Reason: Fracture of ankle (disorder)
+                         Activity: Recommendation to rest (procedure)
+                         Activity: Physical activity target light exercise (finding)
+  2020-01-10[STOPPED] : Respiratory therapy (procedure)
+                         Activity: Recommendation to avoid exercise (procedure)
+                         Activity: Deep breathing and coughing exercises (regime/therapy)
+  2019-11-07[CURRENT] : Dementia management (regime/therapy)
+                         Reason: Familial Alzheimer's disease of early onset (disorder)
+                         Activity: Patient education (procedure)
+                         Activity: Promotion of use of memory skills (procedure)
+                         Activity: Long term social support (regime/therapy)
+  2003-04-05[CURRENT] : Diabetes self management plan (record artifact)
+                         Reason: Prediabetes (finding)
+                         Activity: Diabetic diet (finding)
+                         Activity: Exercise therapy (regime/therapy)
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-12-13 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2025-12-13 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2025-12-13 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2025-12-13 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       39.0 {#}
+           - Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2025-12-13 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2025-12-13 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 8.4 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.1 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 42.2 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.3 fL
+           - MCH [Entitic mass] by Automated count    28.5 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.9 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 40.8 fL
+           - Platelets [#/volume] in Blood by Automated count 362.1 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 193.2 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 12.0 fL
+  2025-12-13 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           100.0 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     9.9 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.9 mg/dL
+           - Calcium [Mass/volume] in Blood           9.0 mg/dL
+           - Sodium [Moles/volume] in Blood           143.4 mmol/L
+           - Potassium [Moles/volume] in Blood        3.9 mmol/L
+           - Chloride [Moles/volume] in Blood         109.9 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 26.8 mmol/L
+  2024-12-07 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2024-12-07 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2024-12-07 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       116.0 {#}
+           - Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2024-12-07 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 0.0 {score}
+  2024-12-07 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 154.3 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 120.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 74.8 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.4 mg/dL
+  2024-12-07 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           71.6 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     15.0 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.7 mg/dL
+           - Calcium [Mass/volume] in Blood           10.2 mg/dL
+           - Sodium [Moles/volume] in Blood           138.7 mmol/L
+           - Potassium [Moles/volume] in Blood        5.1 mmol/L
+           - Chloride [Moles/volume] in Blood         106.8 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 26.5 mmol/L
+  2023-12-02 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    2.0 {score}
+  2023-12-02 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2023-12-02 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       31.0 {#}
+           - Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2023-12-02 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           92.4 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     17.4 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.7 mg/dL
+           - Calcium [Mass/volume] in Blood           9.6 mg/dL
+           - Sodium [Moles/volume] in Blood           141.3 mmol/L
+           - Potassium [Moles/volume] in Blood        4.2 mmol/L
+           - Chloride [Moles/volume] in Blood         110.5 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 23.3 mmol/L
+  2022-11-26 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2022-11-26 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2022-11-26 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           87.2 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     9.1 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.6 mg/dL
+           - Calcium [Mass/volume] in Blood           8.6 mg/dL
+           - Sodium [Moles/volume] in Blood           136.4 mmol/L
+           - Potassium [Moles/volume] in Blood        5.2 mmol/L
+           - Chloride [Moles/volume] in Blood         105.7 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 26.8 mmol/L
+  2021-11-20 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2021-11-20 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2021-11-20 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       54.0 {#}
+           - Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2021-11-20 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2021-11-20 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 180.2 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 115.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 102.5 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 54.6 mg/dL
+  2021-11-20 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           76.7 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     11.9 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.7 mg/dL
+           - Calcium [Mass/volume] in Blood           9.2 mg/dL
+           - Sodium [Moles/volume] in Blood           142.3 mmol/L
+           - Potassium [Moles/volume] in Blood        4.3 mmol/L
+           - Chloride [Moles/volume] in Blood         103.4 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 28.3 mmol/L
+  2020-12-18 : SARS-CoV-2 (COVID-19) RNA panel - Respiratory system specimen by NAA with probe detection
+           - SARS-CoV-2 (COVID-19) RNA panel - Respiratory system specimen by NAA with probe detection Detected (qualifier value) 
+  2020-12-18 : Influenza virus A and B Ag panel - Upper respiratory specimen by Rapid immunoassay
+           - Influenza virus A Ag [Presence] in Upper respiratory specimen by Rapid immunoassay Not detected (qualifier value) 
+           - Influenza virus B Ag [Presence] in Upper respiratory specimen by Rapid immunoassay Not detected (qualifier value) 
+  2020-11-14 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2020-11-14 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2020-11-14 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       33.0 {#}
+           - Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2020-11-14 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 8.8 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.4 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        16.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 43.0 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 88.7 fL
+           - MCH [Entitic mass] by Automated count    31.1 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.2 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 45.6 fL
+           - Platelets [#/volume] in Blood by Automated count 336.1 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 224.7 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.0 fL
+  2020-11-14 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           88.4 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     11.5 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.7 mg/dL
+           - Calcium [Mass/volume] in Blood           9.9 mg/dL
+           - Sodium [Moles/volume] in Blood           139.0 mmol/L
+           - Potassium [Moles/volume] in Blood        5.0 mmol/L
+           - Chloride [Moles/volume] in Blood         103.2 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 23.7 mmol/L
+  2020-01-18 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2020-01-18 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2020-01-18 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       8.0 {#}
+           - Fall risk level [Morse Fall Scale]       Low Risk (MFS Score 0 - 24) 
+  2020-01-18 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 11.0 {score}
+  2020-01-18 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           76.2 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     19.1 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.7 mg/dL
+           - Calcium [Mass/volume] in Blood           9.7 mg/dL
+           - Sodium [Moles/volume] in Blood           137.5 mmol/L
+           - Potassium [Moles/volume] in Blood        4.7 mmol/L
+           - Chloride [Moles/volume] in Blood         107.7 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 20.1 mmol/L
+  2019-11-09 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    0.0 {score}
+  2019-11-09 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2019-11-09 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2019-11-09 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       57.0 {#}
+           - Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2019-11-09 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2019-11-09 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           74.3 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     8.9 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.7 mg/dL
+           - Calcium [Mass/volume] in Blood           8.9 mg/dL
+           - Sodium [Moles/volume] in Blood           138.1 mmol/L
+           - Potassium [Moles/volume] in Blood        4.0 mmol/L
+           - Chloride [Moles/volume] in Blood         106.1 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 21.8 mmol/L
+  2018-11-03 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2018-11-03 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2018-11-03 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2018-11-03 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       33.0 {#}
+           - Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2018-11-03 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2018-11-03 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 163.0 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 112.8 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 82.7 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 57.7 mg/dL
+  2018-11-03 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           72.9 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     13.6 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.8 mg/dL
+           - Calcium [Mass/volume] in Blood           10.1 mg/dL
+           - Sodium [Moles/volume] in Blood           138.2 mmol/L
+           - Potassium [Moles/volume] in Blood        3.8 mmol/L
+           - Chloride [Moles/volume] in Blood         102.1 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 27.5 mmol/L
+  2018-10-13 : Morse Fall Scale panel
+           - Fall risk total [Morse Fall Scale]       67.0 {#}
+           - Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2018-10-13 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           80.4 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     12.8 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.9 mg/dL
+           - Calcium [Mass/volume] in Blood           9.3 mg/dL
+           - Sodium [Moles/volume] in Blood           140.5 mmol/L
+           - Potassium [Moles/volume] in Blood        3.9 mmol/L
+           - Chloride [Moles/volume] in Blood         102.3 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 26.7 mmol/L
+  2017-10-28 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2017-10-28 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2017-10-28 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2017-10-28 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           77.7 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     17.3 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.7 mg/dL
+           - Calcium [Mass/volume] in Blood           9.0 mg/dL
+           - Sodium [Moles/volume] in Blood           136.2 mmol/L
+           - Potassium [Moles/volume] in Blood        4.5 mmol/L
+           - Chloride [Moles/volume] in Blood         105.7 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 27.6 mmol/L
+  2016-10-22 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2016-10-22 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2016-10-22 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2016-10-22 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           68.6 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     8.6 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.7 mg/dL
+           - Calcium [Mass/volume] in Blood           9.9 mg/dL
+           - Sodium [Moles/volume] in Blood           136.0 mmol/L
+           - Potassium [Moles/volume] in Blood        4.4 mmol/L
+           - Chloride [Moles/volume] in Blood         107.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 28.6 mmol/L
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-12-13 : Total score [AUDIT-C]                    1.0 {score}
+  2025-12-13 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2025-12-13 : Total score [HARK]                       0.0 {score}
+  2025-12-13 : Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2025-12-13 : Fall risk total [Morse Fall Scale]       39.0 {#}
+  2025-12-13 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2025-12-13 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2025-12-13 : Tobacco smoking status                   Ex-smoker (finding) 
+  2025-12-13 : Platelet [Entitic mean volume] in Blood by Automated count 12.0 fL
+  2025-12-13 : Platelet distribution width [Entitic volume] in Blood by Automated count 193.2 fL
+  2025-12-13 : Platelets [#/volume] in Blood by Automated count 362.1 10*3/uL
+  2025-12-13 : Erythrocyte [DistWidth] in Blood by Automated count 40.8 fL
+  2025-12-13 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.9 g/dL
+  2025-12-13 : MCH [Entitic mass] by Automated count    28.5 pg
+  2025-12-13 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.3 fL
+  2025-12-13 : Hematocrit [Volume Fraction] of Blood by Automated count 42.2 %
+  2025-12-13 : Hemoglobin [Mass/volume] in Blood        13.6 g/dL
+  2025-12-13 : Erythrocytes [#/volume] in Blood by Automated count 4.1 10*6/uL
+  2025-12-13 : Leukocytes [#/volume] in Blood by Automated count 8.4 10*3/uL
+  2025-12-13 : Carbon dioxide, total [Moles/volume] in Blood 26.8 mmol/L
+  2025-12-13 : Chloride [Moles/volume] in Blood         109.9 mmol/L
+  2025-12-13 : Potassium [Moles/volume] in Blood        3.9 mmol/L
+  2025-12-13 : Sodium [Moles/volume] in Blood           143.4 mmol/L
+  2025-12-13 : Calcium [Mass/volume] in Blood           9.0 mg/dL
+  2025-12-13 : Creatinine [Mass/volume] in Blood        0.9 mg/dL
+  2025-12-13 : Urea nitrogen [Mass/volume] in Blood     9.9 mg/dL
+  2025-12-13 : Glucose [Mass/volume] in Blood           100.0 mg/dL
+  2025-12-13 : Respiratory rate                         14.0 /min
+  2025-12-13 : Heart rate                               63.0 /min
+  2025-12-13 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  115.0 mm[Hg]
+  2025-12-13 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2025-12-13 : Body Weight                              76.9 kg
+  2025-12-13 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2025-12-13 : Body Height                              166.7 cm
+  2025-12-13 : Hemoglobin A1c/Hemoglobin.total in Blood 6.3 %
+  2024-12-07 : Total score [DAST-10]                    1.0 {score}
+  2024-12-07 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2024-12-07 : Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2024-12-07 : Fall risk total [Morse Fall Scale]       116.0 {#}
+  2024-12-07 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 0.0 {score}
+  2024-12-07 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Quite a bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2024-12-07 : Tobacco smoking status                   Ex-smoker (finding) 
+  2024-12-07 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.4 mg/dL
+  2024-12-07 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 74.8 mg/dL
+  2024-12-07 : Triglyceride [Mass/volume] in Serum or Plasma 120.4 mg/dL
+  2024-12-07 : Cholesterol [Mass/volume] in Serum or Plasma 154.3 mg/dL
+  2024-12-07 : Carbon dioxide, total [Moles/volume] in Blood 26.5 mmol/L
+  2024-12-07 : Chloride [Moles/volume] in Blood         106.8 mmol/L
+  2024-12-07 : Potassium [Moles/volume] in Blood        5.1 mmol/L
+  2024-12-07 : Sodium [Moles/volume] in Blood           138.7 mmol/L
+  2024-12-07 : Calcium [Mass/volume] in Blood           10.2 mg/dL
+  2024-12-07 : Creatinine [Mass/volume] in Blood        0.7 mg/dL
+  2024-12-07 : Urea nitrogen [Mass/volume] in Blood     15.0 mg/dL
+  2024-12-07 : Glucose [Mass/volume] in Blood           71.6 mg/dL
+  2024-12-07 : Respiratory rate                         14.0 /min
+  2024-12-07 : Heart rate                               69.0 /min
+  2024-12-07 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  117.0 mm[Hg]
+  2024-12-07 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2024-12-07 : Body Weight                              76.9 kg
+  2024-12-07 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2024-12-07 : Body Height                              166.7 cm
+  2024-12-07 : Hemoglobin A1c/Hemoglobin.total in Blood 6.1 %
+  2023-12-02 : Total score [DAST-10]                    2.0 {score}
+  2023-12-02 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2023-12-02 : Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2023-12-02 : Fall risk total [Morse Fall Scale]       31.0 {#}
+  2023-12-02 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Otherwise unemployed but not seeking work (ex: student, retired, disabled, unpaid primary care giver) 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2023-12-02 : Tobacco smoking status                   Ex-smoker (finding) 
+  2023-12-02 : Carbon dioxide, total [Moles/volume] in Blood 23.3 mmol/L
+  2023-12-02 : Chloride [Moles/volume] in Blood         110.5 mmol/L
+  2023-12-02 : Potassium [Moles/volume] in Blood        4.2 mmol/L
+  2023-12-02 : Sodium [Moles/volume] in Blood           141.3 mmol/L
+  2023-12-02 : Calcium [Mass/volume] in Blood           9.6 mg/dL
+  2023-12-02 : Creatinine [Mass/volume] in Blood        0.7 mg/dL
+  2023-12-02 : Urea nitrogen [Mass/volume] in Blood     17.4 mg/dL
+  2023-12-02 : Glucose [Mass/volume] in Blood           92.4 mg/dL
+  2023-12-02 : Respiratory rate                         15.0 /min
+  2023-12-02 : Heart rate                               87.0 /min
+  2023-12-02 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 75.0 mm[Hg]
+           - Systolic Blood Pressure                  110.0 mm[Hg]
+  2023-12-02 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2023-12-02 : Body Weight                              76.9 kg
+  2023-12-02 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2023-12-02 : Body Height                              166.7 cm
+  2023-12-02 : Hemoglobin A1c/Hemoglobin.total in Blood 6.2 %
+  2023-10-20 : Total score [MMSE]                       7.6 {score}
+  2022-11-26 : Total score [DAST-10]                    1.0 {score}
+  2022-11-26 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2022-11-26 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Otherwise unemployed but not seeking work (ex: student, retired, disabled, unpaid primary care giver) 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2022-11-26 : Tobacco smoking status                   Ex-smoker (finding) 
+  2022-11-26 : Carbon dioxide, total [Moles/volume] in Blood 26.8 mmol/L
+  2022-11-26 : Chloride [Moles/volume] in Blood         105.7 mmol/L
+  2022-11-26 : Potassium [Moles/volume] in Blood        5.2 mmol/L
+  2022-11-26 : Sodium [Moles/volume] in Blood           136.4 mmol/L
+  2022-11-26 : Calcium [Mass/volume] in Blood           8.6 mg/dL
+  2022-11-26 : Creatinine [Mass/volume] in Blood        0.6 mg/dL
+  2022-11-26 : Urea nitrogen [Mass/volume] in Blood     9.1 mg/dL
+  2022-11-26 : Glucose [Mass/volume] in Blood           87.2 mg/dL
+  2022-11-26 : Respiratory rate                         13.0 /min
+  2022-11-26 : Heart rate                               68.0 /min
+  2022-11-26 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 77.0 mm[Hg]
+           - Systolic Blood Pressure                  115.0 mm[Hg]
+  2022-11-26 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2022-11-26 : Body Weight                              76.9 kg
+  2022-11-26 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2022-11-26 : Body Height                              166.7 cm
+  2022-11-26 : Hemoglobin A1c/Hemoglobin.total in Blood 6.1 %
+  2022-06-05 : Total score [MMSE]                       16.4 {score}
+  2021-11-20 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2021-11-20 : Total score [HARK]                       0.0 {score}
+  2021-11-20 : Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2021-11-20 : Fall risk total [Morse Fall Scale]       54.0 {#}
+  2021-11-20 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2021-11-20 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2021-11-20 : Tobacco smoking status                   Ex-smoker (finding) 
+  2021-11-20 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 54.6 mg/dL
+  2021-11-20 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 102.5 mg/dL
+  2021-11-20 : Triglyceride [Mass/volume] in Serum or Plasma 115.4 mg/dL
+  2021-11-20 : Cholesterol [Mass/volume] in Serum or Plasma 180.2 mg/dL
+  2021-11-20 : Carbon dioxide, total [Moles/volume] in Blood 28.3 mmol/L
+  2021-11-20 : Chloride [Moles/volume] in Blood         103.4 mmol/L
+  2021-11-20 : Potassium [Moles/volume] in Blood        4.3 mmol/L
+  2021-11-20 : Sodium [Moles/volume] in Blood           142.3 mmol/L
+  2021-11-20 : Calcium [Mass/volume] in Blood           9.2 mg/dL
+  2021-11-20 : Creatinine [Mass/volume] in Blood        0.7 mg/dL
+  2021-11-20 : Urea nitrogen [Mass/volume] in Blood     11.9 mg/dL
+  2021-11-20 : Glucose [Mass/volume] in Blood           76.7 mg/dL
+  2021-11-20 : Respiratory rate                         12.0 /min
+  2021-11-20 : Heart rate                               91.0 /min
+  2021-11-20 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  114.0 mm[Hg]
+  2021-11-20 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2021-11-20 : Body Weight                              76.9 kg
+  2021-11-20 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2021-11-20 : Body Height                              166.7 cm
+  2021-11-20 : Hemoglobin A1c/Hemoglobin.total in Blood 6.4 %
+  2020-12-18 : SARS-CoV-2 (COVID-19) RNA panel - Respiratory system specimen by NAA with probe detection Detected (qualifier value) 
+  2020-12-18 : Influenza virus B Ag [Presence] in Upper respiratory specimen by Rapid immunoassay Not detected (qualifier value) 
+  2020-12-18 : Influenza virus A Ag [Presence] in Upper respiratory specimen by Rapid immunoassay Not detected (qualifier value) 
+  2020-12-18 : Body Weight                              76.9 kg
+  2020-12-18 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 72.0 mm[Hg]
+           - Systolic Blood Pressure                  116.0 mm[Hg]
+  2020-12-18 : Oxygen saturation in Arterial blood      76.7 %
+  2020-12-18 : Heart rate                               199.5 /min
+  2020-12-18 : Respiratory rate                         21.9 /min
+  2020-12-18 : Body temperature                         38.3 Cel
+  2020-11-14 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2020-11-14 : Total score [HARK]                       0.0 {score}
+  2020-11-14 : Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2020-11-14 : Fall risk total [Morse Fall Scale]       33.0 {#}
+  2020-11-14 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2020-11-14 : Tobacco smoking status                   Ex-smoker (finding) 
+  2020-11-14 : Platelet [Entitic mean volume] in Blood by Automated count 10.0 fL
+  2020-11-14 : Platelet distribution width [Entitic volume] in Blood by Automated count 224.7 fL
+  2020-11-14 : Platelets [#/volume] in Blood by Automated count 336.1 10*3/uL
+  2020-11-14 : Erythrocyte [DistWidth] in Blood by Automated count 45.6 fL
+  2020-11-14 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.2 g/dL
+  2020-11-14 : MCH [Entitic mass] by Automated count    31.1 pg
+  2020-11-14 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 88.7 fL
+  2020-11-14 : Hematocrit [Volume Fraction] of Blood by Automated count 43.0 %
+  2020-11-14 : Hemoglobin [Mass/volume] in Blood        16.6 g/dL
+  2020-11-14 : Erythrocytes [#/volume] in Blood by Automated count 4.4 10*6/uL
+  2020-11-14 : Leukocytes [#/volume] in Blood by Automated count 8.8 10*3/uL
+  2020-11-14 : Carbon dioxide, total [Moles/volume] in Blood 23.7 mmol/L
+  2020-11-14 : Chloride [Moles/volume] in Blood         103.2 mmol/L
+  2020-11-14 : Potassium [Moles/volume] in Blood        5.0 mmol/L
+  2020-11-14 : Sodium [Moles/volume] in Blood           139.0 mmol/L
+  2020-11-14 : Calcium [Mass/volume] in Blood           9.9 mg/dL
+  2020-11-14 : Creatinine [Mass/volume] in Blood        0.7 mg/dL
+  2020-11-14 : Urea nitrogen [Mass/volume] in Blood     11.5 mg/dL
+  2020-11-14 : Glucose [Mass/volume] in Blood           88.4 mg/dL
+  2020-11-14 : Respiratory rate                         13.0 /min
+  2020-11-14 : Heart rate                               75.0 /min
+  2020-11-14 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 73.0 mm[Hg]
+           - Systolic Blood Pressure                  116.0 mm[Hg]
+  2020-11-14 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2020-11-14 : Body Weight                              76.9 kg
+  2020-11-14 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2020-11-14 : Body Height                              166.7 cm
+  2020-11-14 : Hemoglobin A1c/Hemoglobin.total in Blood 6.2 %
+  2020-06-24 : DXA Radius and Ulna [T-score] Bone density 0.5 {T-score}
+  2020-01-25 : Hemoglobin A1c/Hemoglobin.total in Blood 6.3 %
+  2020-01-18 : Total score [AUDIT-C]                    1.0 {score}
+  2020-01-18 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2020-01-18 : Fall risk level [Morse Fall Scale]       Low Risk (MFS Score 0 - 24) 
+  2020-01-18 : Fall risk total [Morse Fall Scale]       8.0 {#}
+  2020-01-18 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 11.0 {score}
+  2020-01-18 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2020-01-18 : Tobacco smoking status                   Ex-smoker (finding) 
+  2020-01-18 : Carbon dioxide, total [Moles/volume] in Blood 20.1 mmol/L
+  2020-01-18 : Chloride [Moles/volume] in Blood         107.7 mmol/L
+  2020-01-18 : Potassium [Moles/volume] in Blood        4.7 mmol/L
+  2020-01-18 : Sodium [Moles/volume] in Blood           137.5 mmol/L
+  2020-01-18 : Calcium [Mass/volume] in Blood           9.7 mg/dL
+  2020-01-18 : Creatinine [Mass/volume] in Blood        0.7 mg/dL
+  2020-01-18 : Urea nitrogen [Mass/volume] in Blood     19.1 mg/dL
+  2020-01-18 : Glucose [Mass/volume] in Blood           76.2 mg/dL
+  2020-01-18 : Respiratory rate                         12.0 /min
+  2020-01-18 : Heart rate                               87.0 /min
+  2020-01-18 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 74.0 mm[Hg]
+           - Systolic Blood Pressure                  120.0 mm[Hg]
+  2020-01-18 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2020-01-18 : Body Weight                              76.9 kg
+  2020-01-18 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2020-01-18 : Body Height                              166.7 cm
+  2020-01-18 : Hemoglobin A1c/Hemoglobin.total in Blood 6.1 %
+  2019-11-09 : Total score [DAST-10]                    0.0 {score}
+  2019-11-09 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2019-11-09 : Total score [HARK]                       0.0 {score}
+  2019-11-09 : Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2019-11-09 : Fall risk total [Morse Fall Scale]       57.0 {#}
+  2019-11-09 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2019-11-09 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I choose not to answer this question 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2019-11-09 : Tobacco smoking status                   Ex-smoker (finding) 
+  2019-11-09 : Carbon dioxide, total [Moles/volume] in Blood 21.8 mmol/L
+  2019-11-09 : Chloride [Moles/volume] in Blood         106.1 mmol/L
+  2019-11-09 : Potassium [Moles/volume] in Blood        4.0 mmol/L
+  2019-11-09 : Sodium [Moles/volume] in Blood           138.1 mmol/L
+  2019-11-09 : Calcium [Mass/volume] in Blood           8.9 mg/dL
+  2019-11-09 : Creatinine [Mass/volume] in Blood        0.7 mg/dL
+  2019-11-09 : Urea nitrogen [Mass/volume] in Blood     8.9 mg/dL
+  2019-11-09 : Glucose [Mass/volume] in Blood           74.3 mg/dL
+  2019-11-09 : Respiratory rate                         14.0 /min
+  2019-11-09 : Heart rate                               80.0 /min
+  2019-11-09 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 73.0 mm[Hg]
+           - Systolic Blood Pressure                  119.0 mm[Hg]
+  2019-11-09 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2019-11-09 : Body Weight                              76.9 kg
+  2019-11-09 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2019-11-09 : Body Height                              166.7 cm
+  2019-11-09 : Hemoglobin A1c/Hemoglobin.total in Blood 6.0 %
+  2019-11-07 : Total score [MMSE]                       18.4 {score}
+  2018-11-03 : Total score [AUDIT-C]                    1.0 {score}
+  2018-11-03 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2018-11-03 : Total score [HARK]                       0.0 {score}
+  2018-11-03 : Fall risk level [Morse Fall Scale]       Moderate Risk (MFS Score 25 - 45) 
+  2018-11-03 : Fall risk total [Morse Fall Scale]       33.0 {#}
+  2018-11-03 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2018-11-03 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2018-11-03 : Tobacco smoking status                   Ex-smoker (finding) 
+  2018-11-03 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 57.7 mg/dL
+  2018-11-03 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 82.7 mg/dL
+  2018-11-03 : Triglyceride [Mass/volume] in Serum or Plasma 112.8 mg/dL
+  2018-11-03 : Cholesterol [Mass/volume] in Serum or Plasma 163.0 mg/dL
+  2018-11-03 : Carbon dioxide, total [Moles/volume] in Blood 27.5 mmol/L
+  2018-11-03 : Chloride [Moles/volume] in Blood         102.1 mmol/L
+  2018-11-03 : Potassium [Moles/volume] in Blood        3.8 mmol/L
+  2018-11-03 : Sodium [Moles/volume] in Blood           138.2 mmol/L
+  2018-11-03 : Calcium [Mass/volume] in Blood           10.1 mg/dL
+  2018-11-03 : Creatinine [Mass/volume] in Blood        0.8 mg/dL
+  2018-11-03 : Urea nitrogen [Mass/volume] in Blood     13.6 mg/dL
+  2018-11-03 : Glucose [Mass/volume] in Blood           72.9 mg/dL
+  2018-11-03 : Respiratory rate                         14.0 /min
+  2018-11-03 : Heart rate                               61.0 /min
+  2018-11-03 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 77.0 mm[Hg]
+           - Systolic Blood Pressure                  112.0 mm[Hg]
+  2018-11-03 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2018-11-03 : Body Weight                              76.9 kg
+  2018-11-03 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2018-11-03 : Body Height                              166.7 cm
+  2018-11-03 : Hemoglobin A1c/Hemoglobin.total in Blood 6.2 %
+  2018-10-20 : Hemoglobin A1c/Hemoglobin.total in Blood 6.2 %
+  2018-10-13 : Fall risk level [Morse Fall Scale]       High Risk (MFS Score 50+) 
+  2018-10-13 : Fall risk total [Morse Fall Scale]       67.0 {#}
+  2018-10-13 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2018-10-13 : Tobacco smoking status                   Ex-smoker (finding) 
+  2018-10-13 : Carbon dioxide, total [Moles/volume] in Blood 26.7 mmol/L
+  2018-10-13 : Chloride [Moles/volume] in Blood         102.3 mmol/L
+  2018-10-13 : Potassium [Moles/volume] in Blood        3.9 mmol/L
+  2018-10-13 : Sodium [Moles/volume] in Blood           140.5 mmol/L
+  2018-10-13 : Calcium [Mass/volume] in Blood           9.3 mg/dL
+  2018-10-13 : Creatinine [Mass/volume] in Blood        0.9 mg/dL
+  2018-10-13 : Urea nitrogen [Mass/volume] in Blood     12.8 mg/dL
+  2018-10-13 : Glucose [Mass/volume] in Blood           80.4 mg/dL
+  2018-10-13 : Respiratory rate                         16.0 /min
+  2018-10-13 : Heart rate                               65.0 /min
+  2018-10-13 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 77.0 mm[Hg]
+           - Systolic Blood Pressure                  108.0 mm[Hg]
+  2018-10-13 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2018-10-13 : Body Weight                              76.9 kg
+  2018-10-13 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2018-10-13 : Body Height                              166.7 cm
+  2018-10-13 : Hemoglobin A1c/Hemoglobin.total in Blood 5.8 %
+  2018-10-06 : Body temperature                         37.1 Cel
+  2017-10-28 : Total score [AUDIT-C]                    1.0 {score}
+  2017-10-28 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2017-10-28 : Total score [HARK]                       0.0 {score}
+  2017-10-28 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2017-10-28 : Tobacco smoking status                   Ex-smoker (finding) 
+  2017-10-28 : Carbon dioxide, total [Moles/volume] in Blood 27.6 mmol/L
+  2017-10-28 : Chloride [Moles/volume] in Blood         105.7 mmol/L
+  2017-10-28 : Potassium [Moles/volume] in Blood        4.5 mmol/L
+  2017-10-28 : Sodium [Moles/volume] in Blood           136.2 mmol/L
+  2017-10-28 : Calcium [Mass/volume] in Blood           9.0 mg/dL
+  2017-10-28 : Creatinine [Mass/volume] in Blood        0.7 mg/dL
+  2017-10-28 : Urea nitrogen [Mass/volume] in Blood     17.3 mg/dL
+  2017-10-28 : Glucose [Mass/volume] in Blood           77.7 mg/dL
+  2017-10-28 : Respiratory rate                         13.0 /min
+  2017-10-28 : Heart rate                               75.0 /min
+  2017-10-28 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 65.0 mm[Hg]
+           - Systolic Blood Pressure                  115.0 mm[Hg]
+  2017-10-28 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2017-10-28 : Body Weight                              76.9 kg
+  2017-10-28 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2017-10-28 : Body Height                              166.7 cm
+  2017-10-28 : Hemoglobin A1c/Hemoglobin.total in Blood 6.0 %
+  2016-10-22 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2016-10-22 : Total score [HARK]                       0.0 {score}
+  2016-10-22 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2016-10-22 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        Yes 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 107169 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  463 Herman Estate Apt 58 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2016-10-22 : Tobacco smoking status                   Ex-smoker (finding) 
+  2016-10-22 : Carbon dioxide, total [Moles/volume] in Blood 28.6 mmol/L
+  2016-10-22 : Chloride [Moles/volume] in Blood         107.6 mmol/L
+  2016-10-22 : Potassium [Moles/volume] in Blood        4.4 mmol/L
+  2016-10-22 : Sodium [Moles/volume] in Blood           136.0 mmol/L
+  2016-10-22 : Calcium [Mass/volume] in Blood           9.9 mg/dL
+  2016-10-22 : Creatinine [Mass/volume] in Blood        0.7 mg/dL
+  2016-10-22 : Urea nitrogen [Mass/volume] in Blood     8.6 mg/dL
+  2016-10-22 : Glucose [Mass/volume] in Blood           68.6 mg/dL
+  2016-10-22 : Respiratory rate                         12.0 /min
+  2016-10-22 : Heart rate                               97.0 /min
+  2016-10-22 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 76.0 mm[Hg]
+           - Systolic Blood Pressure                  113.0 mm[Hg]
+  2016-10-22 : Body mass index (BMI) [Ratio]            27.7 kg/m2
+  2016-10-22 : Body Weight                              76.9 kg
+  2016-10-22 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2016-10-22 : Body Height                              166.7 cm
+  2016-10-22 : Hemoglobin A1c/Hemoglobin.total in Blood 6.1 %
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-12-27 : Oral health education (procedure) for Gingivitis (disorder)
+  2025-12-27 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2025-12-27 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2025-12-27 : Dental plain X-ray bitewing (procedure)
+  2025-12-27 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2025-12-27 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2025-12-27 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2025-12-27 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2025-12-13 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2025-12-13 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2025-12-13 : Assessment of substance use (procedure)
+  2025-12-13 : Depression screening (procedure)
+  2025-12-13 : Depression screening (procedure)
+  2025-12-13 : Screening for domestic abuse (procedure)
+  2025-12-13 : Assessment using Morse Fall Scale (procedure)
+  2025-12-13 : Assessment of anxiety (procedure)
+  2025-12-13 : Assessment of health and social care needs (procedure)
+  2025-12-13 : Medication reconciliation (procedure)
+  2024-12-21 : Oral health education (procedure) for Gingivitis (disorder)
+  2024-12-21 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2024-12-21 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2024-12-21 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2024-12-21 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2024-12-21 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2024-12-07 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2024-12-07 : Screening for drug abuse (procedure)
+  2024-12-07 : Assessment of substance use (procedure)
+  2024-12-07 : Depression screening (procedure)
+  2024-12-07 : Depression screening (procedure)
+  2024-12-07 : Assessment using Morse Fall Scale (procedure)
+  2024-12-07 : Assessment of anxiety (procedure)
+  2024-12-07 : Assessment of health and social care needs (procedure)
+  2024-12-07 : Medication reconciliation (procedure)
+  2023-12-16 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2023-12-16 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2023-12-16 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2023-12-16 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2023-12-16 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2023-12-16 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2023-12-16 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2023-12-02 : Patient referral for dental care (procedure)
+  2023-12-02 : Screening for drug abuse (procedure)
+  2023-12-02 : Assessment of substance use (procedure)
+  2023-12-02 : Depression screening (procedure)
+  2023-12-02 : Depression screening (procedure)
+  2023-12-02 : Assessment using Morse Fall Scale (procedure)
+  2023-12-02 : Assessment of health and social care needs (procedure)
+  2023-08-25 : Colonoscopy (procedure)
+  2022-11-26 : Screening for drug abuse (procedure)
+  2022-11-26 : Assessment of substance use (procedure)
+  2022-11-26 : Depression screening (procedure)
+  2022-11-26 : Depression screening (procedure)
+  2022-11-26 : Assessment of health and social care needs (procedure)
+  2022-11-26 : Medication reconciliation (procedure)
+  2021-12-04 : Oral health education (procedure) for Gingivitis (disorder)
+  2021-12-04 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2021-12-04 : Dental plain X-ray bitewing (procedure)
+  2021-12-04 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2021-12-04 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2021-12-04 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2021-12-04 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2021-11-20 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2021-11-20 : Depression screening (procedure)
+  2021-11-20 : Depression screening (procedure)
+  2021-11-20 : Screening for domestic abuse (procedure)
+  2021-11-20 : Assessment using Morse Fall Scale (procedure)
+  2021-11-20 : Assessment of anxiety (procedure)
+  2021-11-20 : Assessment of health and social care needs (procedure)
+  2021-11-20 : Medication reconciliation (procedure)
+  2020-12-18 : Face mask (physical object) for Suspected disease caused by Severe acute respiratory coronavirus 2 (situation)
+  2020-11-28 : Oral health education (procedure) for Gingivitis (disorder)
+  2020-11-28 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2020-11-28 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2020-11-28 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2020-11-28 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2020-11-28 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2020-11-28 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2020-11-14 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2020-11-14 : Depression screening (procedure)
+  2020-11-14 : Depression screening (procedure)
+  2020-11-14 : Screening for domestic abuse (procedure)
+  2020-11-14 : Assessment using Morse Fall Scale (procedure)
+  2020-11-14 : Assessment of health and social care needs (procedure)
+  2020-06-24 : Bone density scan (procedure) for Fracture of ankle (disorder)
+  2020-06-24 : Bone immobilization (procedure) for Fracture of ankle (disorder)
+  2020-06-24 : Plain X-ray of ankle region (procedure)
+  2020-02-01 : Oral health education (procedure) for Gingivitis (disorder)
+  2020-02-01 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2020-02-01 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2020-02-01 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2020-02-01 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2020-02-01 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2020-01-18 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2020-01-18 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2020-01-18 : Assessment of substance use (procedure)
+  2020-01-18 : Depression screening (procedure)
+  2020-01-18 : Depression screening (procedure)
+  2020-01-18 : Assessment using Morse Fall Scale (procedure)
+  2020-01-18 : Assessment of anxiety (procedure)
+  2020-01-18 : Assessment of health and social care needs (procedure)
+  2020-01-18 : Medication reconciliation (procedure)
+  2019-11-09 : Screening for drug abuse (procedure)
+  2019-11-09 : Assessment of substance use (procedure)
+  2019-11-09 : Depression screening (procedure)
+  2019-11-09 : Depression screening (procedure)
+  2019-11-09 : Screening for domestic abuse (procedure)
+  2019-11-09 : Assessment using Morse Fall Scale (procedure)
+  2019-11-09 : Assessment of anxiety (procedure)
+  2019-11-09 : Assessment of health and social care needs (procedure)
+  2019-11-09 : Medication reconciliation (procedure)
+  2018-11-17 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2018-11-17 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2018-11-17 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2018-11-17 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2018-11-17 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2018-11-17 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2018-11-03 : Patient referral for dental care (procedure)
+  2018-11-03 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2018-11-03 : Assessment of substance use (procedure)
+  2018-11-03 : Depression screening (procedure)
+  2018-11-03 : Depression screening (procedure)
+  2018-11-03 : Screening for domestic abuse (procedure)
+  2018-11-03 : Assessment using Morse Fall Scale (procedure)
+  2018-11-03 : Assessment of anxiety (procedure)
+  2018-11-03 : Assessment of health and social care needs (procedure)
+  2018-11-03 : Medication reconciliation (procedure)
+  2018-10-13 : Assessment using Morse Fall Scale (procedure)
+  2018-10-13 : Assessment of health and social care needs (procedure)
+  2018-08-25 : Colonoscopy (procedure)
+  2018-08-13 : Patient discharge (procedure)
+  2018-08-12 : Hospice care (regime/therapy)
+  2018-08-11 : Hospice care (regime/therapy)
+  2018-08-11 : Development of individualized plan of care (procedure)
+  2018-08-11 : Initial patient assessment (procedure)
+  2018-08-11 : Notifications (procedure)
+  2018-08-11 : Certification procedure (procedure)
+  2017-11-11 : Oral health education (procedure) for Gingivitis (disorder)
+  2017-11-11 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2017-11-11 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2017-11-11 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2017-11-11 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2017-11-11 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2017-11-11 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2017-10-28 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2017-10-28 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2017-10-28 : Assessment of substance use (procedure)
+  2017-10-28 : Depression screening (procedure)
+  2017-10-28 : Depression screening (procedure)
+  2017-10-28 : Screening for domestic abuse (procedure)
+  2017-10-28 : Assessment of health and social care needs (procedure)
+  2016-10-22 : Depression screening (procedure)
+  2016-10-22 : Depression screening (procedure)
+  2016-10-22 : Screening for domestic abuse (procedure)
+  2016-10-22 : Assessment of anxiety (procedure)
+  2016-10-22 : Assessment of health and social care needs (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-12-13 : Influenza, split virus, trivalent, PF
+  2024-12-07 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2024-12-07 : Influenza, split virus, trivalent, PF
+  2023-12-02 : Influenza, split virus, trivalent, PF
+  2022-11-26 : Influenza, split virus, trivalent, PF
+  2021-11-20 : Influenza, split virus, trivalent, PF
+  2021-02-27 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2021-01-30 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2020-11-14 : Influenza, split virus, trivalent, PF
+  2019-11-09 : pneumococcal polysaccharide vaccine, 23 valent
+  2019-11-09 : Influenza, split virus, trivalent, PF
+  2018-10-13 : Pneumococcal conjugate PCV 13
+  2018-10-13 : Influenza, split virus, trivalent, PF
+  2017-10-28 : Influenza, split virus, trivalent, PF
+  2016-10-22 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-12-27 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Gingivitis (disorder)
+2025-12-13 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+2024-12-21 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Gingivitis (disorder)
+2024-12-07 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+2023-12-16 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Patient referral for dental care (procedure)
+2023-12-02 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+2023-10-20 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Familial Alzheimer's disease of early onset (disorder)
+2023-08-25 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Screening for malignant neoplasm of colon (procedure)
+2022-11-26 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+2022-06-05 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Familial Alzheimer's disease of early onset (disorder)
+2021-12-04 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Gingivitis (disorder)
+2021-11-20 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+2021-02-27 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC
+2021-01-30 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC
+2020-12-18 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Suspected disease caused by Severe acute respiratory coronavirus 2 (situation)
+2020-11-28 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Gingivitis (disorder)
+2020-11-14 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+2020-08-06 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Fracture of ankle (disorder)
+2020-06-24 (Dr. Arminda86 Trantow673) : Encounter at OVERLOOK MASONIC HEALTH CENTER : Encounter for Fracture of bone (disorder)
+2020-02-01 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Gingivitis (disorder)
+2020-01-25 (Dr. Caroline183 Lang846) : Encounter at LE & CHANG FAMILY URGENT CARE PC
+2020-01-18 (Dr. Caroline183 Lang846) : Encounter at LE & CHANG FAMILY URGENT CARE PC
+2020-01-10 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Acute bronchitis (disorder)
+2019-11-09 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+2018-11-17 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Patient referral for dental care (procedure)
+2018-11-03 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+2018-10-20 (Dr. Caroline183 Lang846) : Encounter at LE & CHANG FAMILY URGENT CARE PC
+2018-10-13 (Dr. Caroline183 Lang846) : Encounter at LE & CHANG FAMILY URGENT CARE PC
+2018-10-06 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Acute viral pharyngitis (disorder)
+2018-08-25 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Screening for malignant neoplasm of colon (procedure)
+2018-08-11 (Dr. Glynda607 Harvey63) : Encounter at COMPASSUS - GREATER WESTERN MASSACHUSETTS : Encounter for Familial Alzheimer's disease of early onset (disorder)
+2017-11-11 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC : Encounter for Gingivitis (disorder)
+2017-10-28 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+2016-10-22 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+2015-10-17 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+2003-04-05 (Dr. Caroline183 Lang846) : Encounter at LE & CHANG FAMILY URGENT CARE PC
+2001-09-01 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+1992-11-14 (Dr. Noelle559 Padberg411) : Encounter at VIBRA HOSPITAL OF WESTERN MASSACHUSETTS LLC
+1981-10-17 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+1971-10-02 (Dr. Bettina657 Marquardt819) : Encounter at JEWISH FAMILY & CHILDREN'S SERVICE
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2025-12-27 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2021-12-04 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2020-06-24 : Digital Radiography, Ankle region structure (body structure)
+--------------------------------------------------------------------------------

@@ -1,0 +1,229 @@
+Theda286 Ankunding277
+=====================
+Race:                White
+Ethnicity:           Hispanic
+Gender:              F
+Age:                 1
+Birth Date:          2024-06-21
+Marital Status:      S
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-05-08[STOPPED] : Ibuprofen 100 MG Oral Tablet
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-11-15 - 2025-11-23 : Acute viral pharyngitis (disorder)
+  2025-08-29 -            : Medication review due (situation)
+  2025-05-30 - 2025-05-30 : Medication review due (situation)
+  2025-05-08 - 2025-09-12 : Bullet wound (disorder)
+  2025-05-08 - 2025-09-12 : Gunshot wound (disorder)
+  2024-11-29 - 2025-02-28 : Medication review due (situation)
+  2024-07-26 - 2024-09-27 : Medication review due (situation)
+  2024-06-21 - 2024-06-21 : Medication review due (situation)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2025-05-08[STOPPED] : Wound care (regime/therapy)
+                         Activity: Dressing change management (procedure)
+                         Activity: Behavior to prevent infection (observable entity)
+--------------------------------------------------------------------------------
+REPORTS:
+  2024-06-21 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 3.6 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.4 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.7 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 40.3 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 83.3 fL
+           - MCH [Entitic mass] by Automated count    28.2 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.9 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 44.6 fL
+           - Platelets [#/volume] in Blood by Automated count 357.0 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 383.1 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 11.7 fL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-11-28 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-11-28 : Respiratory rate                         14.0 /min
+  2025-11-28 : Heart rate                               88.0 /min
+  2025-11-28 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 61.0 mm[Hg]
+           - Systolic Blood Pressure                  98.0 mm[Hg]
+  2025-11-28 : Head Occipital-frontal circumference     46.7 cm
+  2025-11-28 : Head Occipital-frontal circumference Percentile 58.2 %
+  2025-11-28 : Weight-for-length Per age and sex        50.5 %
+  2025-11-28 : Body Weight                              10.7 kg
+  2025-11-28 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2025-11-28 : Body Height                              80.3 cm
+  2025-11-15 : Body temperature                         37.7 Cel
+  2025-08-29 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-08-29 : Respiratory rate                         14.0 /min
+  2025-08-29 : Heart rate                               96.0 /min
+  2025-08-29 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  105.0 mm[Hg]
+  2025-08-29 : Head Occipital-frontal circumference     46.0 cm
+  2025-08-29 : Head Occipital-frontal circumference Percentile 58.2 %
+  2025-08-29 : Weight-for-length Per age and sex        49.1 %
+  2025-08-29 : Body Weight                              10.0 kg
+  2025-08-29 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2025-08-29 : Body Height                              77.1 cm
+  2025-05-30 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-05-30 : Respiratory rate                         15.0 /min
+  2025-05-30 : Heart rate                               66.0 /min
+  2025-05-30 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 67.0 mm[Hg]
+           - Systolic Blood Pressure                  102.0 mm[Hg]
+  2025-05-30 : Head Occipital-frontal circumference     45.2 cm
+  2025-05-30 : Head Occipital-frontal circumference Percentile 58.2 %
+  2025-05-30 : Weight-for-length Per age and sex        42.9 %
+  2025-05-30 : Body Weight                              9.2 kg
+  2025-05-30 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2025-05-30 : Body Height                              73.6 cm
+  2025-02-28 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-02-28 : Respiratory rate                         12.0 /min
+  2025-02-28 : Heart rate                               88.0 /min
+  2025-02-28 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 63.0 mm[Hg]
+           - Systolic Blood Pressure                  95.0 mm[Hg]
+  2025-02-28 : Head Occipital-frontal circumference     44.0 cm
+  2025-02-28 : Head Occipital-frontal circumference Percentile 58.2 %
+  2025-02-28 : Weight-for-length Per age and sex        38.5 %
+  2025-02-28 : Body Weight                              8.2 kg
+  2025-02-28 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2025-02-28 : Body Height                              69.6 cm
+  2024-11-29 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-11-29 : Respiratory rate                         13.0 /min
+  2024-11-29 : Heart rate                               71.0 /min
+  2024-11-29 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 64.0 mm[Hg]
+           - Systolic Blood Pressure                  98.0 mm[Hg]
+  2024-11-29 : Head Occipital-frontal circumference     42.4 cm
+  2024-11-29 : Head Occipital-frontal circumference Percentile 58.2 %
+  2024-11-29 : Weight-for-length Per age and sex        25.3 %
+  2024-11-29 : Body Weight                              6.8 kg
+  2024-11-29 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2024-11-29 : Body Height                              64.8 cm
+  2024-09-27 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-09-27 : Respiratory rate                         15.0 /min
+  2024-09-27 : Heart rate                               62.0 /min
+  2024-09-27 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 65.0 mm[Hg]
+           - Systolic Blood Pressure                  98.0 mm[Hg]
+  2024-09-27 : Head Occipital-frontal circumference     40.8 cm
+  2024-09-27 : Head Occipital-frontal circumference Percentile 58.2 %
+  2024-09-27 : Weight-for-length Per age and sex        15.9 %
+  2024-09-27 : Body Weight                              5.7 kg
+  2024-09-27 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2024-09-27 : Body Height                              60.8 cm
+  2024-07-26 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-07-26 : Respiratory rate                         12.0 /min
+  2024-07-26 : Heart rate                               93.0 /min
+  2024-07-26 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 68.0 mm[Hg]
+           - Systolic Blood Pressure                  96.0 mm[Hg]
+  2024-07-26 : Head Occipital-frontal circumference     38.3 cm
+  2024-07-26 : Head Occipital-frontal circumference Percentile 58.2 %
+  2024-07-26 : Weight-for-length Per age and sex        8.8 %
+  2024-07-26 : Body Weight                              4.4 kg
+  2024-07-26 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2024-07-26 : Body Height                              55.6 cm
+  2024-06-21 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-06-21 : Platelet [Entitic mean volume] in Blood by Automated count 11.7 fL
+  2024-06-21 : Platelet distribution width [Entitic volume] in Blood by Automated count 383.1 fL
+  2024-06-21 : Platelets [#/volume] in Blood by Automated count 357.0 10*3/uL
+  2024-06-21 : Erythrocyte [DistWidth] in Blood by Automated count 44.6 fL
+  2024-06-21 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.9 g/dL
+  2024-06-21 : MCH [Entitic mass] by Automated count    28.2 pg
+  2024-06-21 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 83.3 fL
+  2024-06-21 : Hematocrit [Volume Fraction] of Blood by Automated count 40.3 %
+  2024-06-21 : Hemoglobin [Mass/volume] in Blood        13.7 g/dL
+  2024-06-21 : Erythrocytes [#/volume] in Blood by Automated count 4.4 10*6/uL
+  2024-06-21 : Leukocytes [#/volume] in Blood by Automated count 3.6 10*3/uL
+  2024-06-21 : Respiratory rate                         15.0 /min
+  2024-06-21 : Heart rate                               79.0 /min
+  2024-06-21 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 68.0 mm[Hg]
+           - Systolic Blood Pressure                  96.0 mm[Hg]
+  2024-06-21 : Head Occipital-frontal circumference     35.1 cm
+  2024-06-21 : Head Occipital-frontal circumference Percentile 58.2 %
+  2024-06-21 : Weight-for-length Per age and sex        24.0 %
+  2024-06-21 : Body Weight                              3.7 kg
+  2024-06-21 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2024-06-21 : Body Height                              52.1 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-05-30 : Medication reconciliation (procedure)
+  2025-05-22 : Discharge from hospital (procedure)
+  2025-05-22 : Pre-discharge assessment (procedure)
+  2025-05-21 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-20 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-19 : Occupational therapy (regime/therapy)
+  2025-05-19 : Physical therapy procedure (regime/therapy)
+  2025-05-19 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-18 : Professional / ancillary services care (regime/therapy)
+  2025-05-18 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-17 : Professional / ancillary services care (regime/therapy)
+  2025-05-17 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-16 : Occupational therapy (regime/therapy)
+  2025-05-16 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-15 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-14 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-13 : Professional / ancillary services care (regime/therapy)
+  2025-05-13 : Physical therapy procedure (regime/therapy)
+  2025-05-13 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-12 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-11 : Speech and language therapy regime (regime/therapy)
+  2025-05-11 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-10 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-09 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-08 : Nursing care/supplementary surveillance (regime/therapy)
+  2025-05-08 : Development of individualized plan of care (procedure)
+  2025-05-08 : Initial patient assessment (procedure)
+  2025-05-08 : History AND physical examination (procedure)
+  2025-05-08 : Admission to trauma surgery department (procedure) for Bullet wound (disorder)
+  2025-02-28 : Medication reconciliation (procedure)
+  2024-09-27 : Medication reconciliation (procedure)
+  2024-06-21 : Medication reconciliation (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-11-28 : DTaP
+  2025-08-29 : Hep A, ped/adol, 2 dose
+  2025-08-29 : Pneumococcal conjugate PCV 13
+  2025-08-29 : MMR
+  2025-08-29 : varicella
+  2025-08-29 : Hib (PRP-OMP)
+  2025-02-28 : Hep B, adolescent or pediatric
+  2025-02-28 : Pneumococcal conjugate PCV 13
+  2025-02-28 : DTaP
+  2025-02-28 : Influenza, split virus, trivalent, PF
+  2025-02-28 : IPV
+  2024-11-29 : Pneumococcal conjugate PCV 13
+  2024-11-29 : DTaP
+  2024-11-29 : IPV
+  2024-11-29 : rotavirus, monovalent
+  2024-11-29 : Hib (PRP-OMP)
+  2024-09-27 : Pneumococcal conjugate PCV 13
+  2024-09-27 : DTaP
+  2024-09-27 : IPV
+  2024-09-27 : rotavirus, monovalent
+  2024-09-27 : Hib (PRP-OMP)
+  2024-07-26 : Hep B, adolescent or pediatric
+  2024-06-21 : Hep B, adolescent or pediatric
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-11-28 (Dr. Quentin28 Fritsch593) : Encounter at RIVER'S EDGE PRIMARY CARE LLC
+2025-11-15 (Dr. Jean712 Koelpin146) : Encounter at THE SHRINERS HOSPITAL FOR CHILDREN : Encounter for Acute viral pharyngitis (disorder)
+2025-09-12 (Dr. Jean712 Koelpin146) : Encounter at THE SHRINERS HOSPITAL FOR CHILDREN : Encounter for Bullet wound (disorder)
+2025-08-29 (Dr. Quentin28 Fritsch593) : Encounter at RIVER'S EDGE PRIMARY CARE LLC
+2025-05-30 (Dr. Quentin28 Fritsch593) : Encounter at RIVER'S EDGE PRIMARY CARE LLC
+2025-05-08 (Dr. Lahoma872 Macejkovic424) : Encounter at THE NORTHEAST HEALTH GROUP, INC : Encounter for Patient transfer to skilled nursing facility (procedure)
+2025-05-08 (Dr. Dorotea472 Escamilla823) : Encounter at BEACON HOSPICE, AN AMYEDISYS COMPANY : Encounter for Gunshot wound (disorder)
+2025-02-28 (Dr. Quentin28 Fritsch593) : Encounter at RIVER'S EDGE PRIMARY CARE LLC
+2024-11-29 (Dr. Quentin28 Fritsch593) : Encounter at RIVER'S EDGE PRIMARY CARE LLC
+2024-09-27 (Dr. Quentin28 Fritsch593) : Encounter at RIVER'S EDGE PRIMARY CARE LLC
+2024-07-26 (Dr. Quentin28 Fritsch593) : Encounter at RIVER'S EDGE PRIMARY CARE LLC
+2024-06-21 (Dr. Quentin28 Fritsch593) : Encounter at RIVER'S EDGE PRIMARY CARE LLC
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+--------------------------------------------------------------------------------

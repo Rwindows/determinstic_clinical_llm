@@ -1,0 +1,716 @@
+{
+  "test_case_id": "Jonas187_Fritsch593__9d9de30d",
+  "patient_id": "Jonas187_Fritsch593_9d9de30d-7d33-619b-634f-9421ed2813f3",
+  "anchor_encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+  "anchor_date": "2025-09-08",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:43:41.927503",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "9d9de30d-7d33-619b-5038-205f4366a374",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "2339-0",
+        "display": "Glucose [Mass/volume] in Blood",
+        "value": 118.15,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 70.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-1b28-cc79adeb9959",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "6299-2",
+        "display": "Urea nitrogen [Mass/volume] in Blood",
+        "value": 11.2,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-cd13-1a8b990b7bb5",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "38483-4",
+        "display": "Creatinine [Mass/volume] in Blood",
+        "value": 3.3601,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-ccd7-851c92ee9f6c",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "49765-1",
+        "display": "Calcium [Mass/volume] in Blood",
+        "value": 9.67,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-235f-e3724799f320",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "2947-0",
+        "display": "Sodium [Moles/volume] in Blood",
+        "value": 141.84,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": 136.0,
+          "high": 145.0
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-19cd-7426f344bf89",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "6298-4",
+        "display": "Potassium [Moles/volume] in Blood",
+        "value": 4.82,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-114d-fd9681b12739",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "2069-3",
+        "display": "Chloride [Moles/volume] in Blood",
+        "value": 105.45,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-b901-cf97523ac21c",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "20565-8",
+        "display": "Carbon dioxide, total [Moles/volume] in Blood",
+        "value": 21.34,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-fb38-d30f888fcdf2",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "33914-3",
+        "display": "Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M",
+        "value": 68.223,
+        "unit": "mL/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 999.0
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-3162-2ec39ade77eb",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "2885-2",
+        "display": "Protein [Mass/volume] in Serum or Plasma",
+        "value": 7.3732,
+        "unit": "g/dL",
+        "reference_range": {
+          "low": 6.0,
+          "high": 8.3
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-b7c4-1a1594e30acb",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "1751-7",
+        "display": "Albumin [Mass/volume] in Serum or Plasma",
+        "value": 4.7002,
+        "unit": "g/dL",
+        "reference_range": {
+          "low": 3.5,
+          "high": 5.0
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-1ff2-6c80123df852",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "10834-0",
+        "display": "Globulin [Mass/volume] in Serum by calculation",
+        "value": 3.1849,
+        "unit": "g/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-efa3-e0b636c3c789",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "1975-2",
+        "display": "Bilirubin.total [Mass/volume] in Serum or Plasma",
+        "value": 0.92347,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.1,
+          "high": 1.2
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-b6f5-e60ad7ad145e",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "6768-6",
+        "display": "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma",
+        "value": 95.928,
+        "unit": "U/L",
+        "reference_range": {
+          "low": 44.0,
+          "high": 147.0
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-2ed1-a413c10e7473",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "1742-6",
+        "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+        "value": 55.135,
+        "unit": "U/L",
+        "reference_range": {
+          "low": 7.0,
+          "high": 40.0
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-962b-1489b1295532",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "1920-8",
+        "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+        "value": 15.899,
+        "unit": "U/L",
+        "reference_range": {
+          "low": 10.0,
+          "high": 40.0
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-935b-6a7a9614b2f0",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "2093-3",
+        "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+        "value": 194.29,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 200.0
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-445a-0be1571d8ec4",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "2571-8",
+        "display": "Triglyceride [Mass/volume] in Serum or Plasma",
+        "value": 157.99,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 150.0
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-a0cb-cc527e6220b2",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "18262-6",
+        "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+        "value": 138.77,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 130.0
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-71f4-794629ecdba4",
+        "patient_ref": "urn:uuid:9d9de30d-7d33-619b-634f-9421ed2813f3",
+        "encounter_ref": "urn:uuid:9d9de30d-7d33-619b-88c0-fc7883fe19e7",
+        "loinc_code": "2085-9",
+        "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+        "value": 51.584,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 40.0,
+          "high": 999.0
+        },
+        "status": "final",
+        "date": "2025-09-08T11:10:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "9d9de30d-7d33-619b-c210-4b80d18cfe03",
+        "snomed_code": "37320007",
+        "display": "Loss of teeth (disorder)",
+        "onset": "1964-11-16"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-e475-b971335d779d",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "1969-04-21"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-ceb1-e32465882fe9",
+        "snomed_code": "713458007",
+        "display": "Lack of access to transportation (finding)",
+        "onset": "1969-04-21"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-52ad-a0e724a368b6",
+        "snomed_code": "714628002",
+        "display": "Prediabetes (finding)",
+        "onset": "1973-01-22"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-7f04-59791bb8448d",
+        "snomed_code": "271737000",
+        "display": "Anemia (disorder)",
+        "onset": "1973-01-22"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-f3c9-9a79c724501f",
+        "snomed_code": "266934004",
+        "display": "Transport problem (finding)",
+        "onset": "1973-01-22"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-2827-07eebcab82f6",
+        "snomed_code": "162864005",
+        "display": "Body mass index 30+ - obesity (finding)",
+        "onset": "1988-05-16"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-fc78-dcabadf50ec9",
+        "snomed_code": "59621000",
+        "display": "Essential hypertension (disorder)",
+        "onset": "1995-03-13"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-09e0-bf45a34d018f",
+        "snomed_code": "237602007",
+        "display": "Metabolic syndrome X (disorder)",
+        "onset": "1995-03-13"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-ac1b-3eea8e4e440f",
+        "snomed_code": "414545008",
+        "display": "Ischemic heart disease (disorder)",
+        "onset": "1996-03-18"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-9cd8-72656d0f3aa2",
+        "snomed_code": "274531002",
+        "display": "Abnormal findings diagnostic imaging heart+coronary circulat (finding)",
+        "onset": "1996-03-26"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-aa44-ca42a9d653cb",
+        "snomed_code": "55822004",
+        "display": "Hyperlipidemia (disorder)",
+        "onset": "1999-04-05"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-adb6-ff00235663e4",
+        "snomed_code": "706893006",
+        "display": "Victim of intimate partner abuse (finding)",
+        "onset": "2012-06-18"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-bc48-cd062c0ce590",
+        "snomed_code": "266948004",
+        "display": "Has a criminal record (finding)",
+        "onset": "2016-07-11"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-5b71-431e654c0fb2",
+        "snomed_code": "44054006",
+        "display": "Diabetes mellitus type 2 (disorder)",
+        "onset": "2018-07-23"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-b1c2-8e04d7fa232a",
+        "snomed_code": "302870006",
+        "display": "Hypertriglyceridemia (disorder)",
+        "onset": "2019-07-29"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-1682-8143c387b311",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2025-03-31"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-8d10-787b8cc4f0fe",
+        "snomed_code": "314529007",
+        "display": "Medication review due (situation)",
+        "onset": "2025-09-01"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "9d9de30d-7d33-619b-e314-2e8312ac1972",
+        "rxnorm_code": "312961",
+        "display": "Simvastatin 20 MG Oral Tablet",
+        "authored_on": "1996-03-25"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-09e9-28da3e28f32d",
+        "rxnorm_code": "866412",
+        "display": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+        "authored_on": "1996-03-25"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-743b-b5f250cfb09d",
+        "rxnorm_code": "705129",
+        "display": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "authored_on": "1996-03-25"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-d42c-e9e2a6a11260",
+        "rxnorm_code": "310798",
+        "display": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "authored_on": "2025-09-01"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-704f-9f5e6a96e1db",
+        "rxnorm_code": "314076",
+        "display": "lisinopril 10 MG Oral Tablet",
+        "authored_on": "2025-09-01"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-dfc4-6ab520ee6598",
+        "rxnorm_code": "308136",
+        "display": "amLODIPine 2.5 MG Oral Tablet",
+        "authored_on": "2025-09-01"
+      },
+      {
+        "resource_id": "9d9de30d-7d33-619b-c0a7-20b9a5287c4f",
+        "rxnorm_code": "314231",
+        "display": "Simvastatin 10 MG Oral Tablet",
+        "authored_on": "2025-09-08"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 20,
+    "condition_count": 18,
+    "medication_count": 7,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nGlucose [Mass/volume] in Blood           2339-0           118.15 mg/dL        70.0-100.0           H\nUrea nitrogen [Mass/volume] in Blood     6299-2            11.20 mg/dL                             \nCreatinine [Mass/volume] in Blood        38483-4            3.36 mg/dL                             \nCalcium [Mass/volume] in Blood           49765-1            9.67 mg/dL                             \nSodium [Moles/volume] in Blood           2947-0           141.84 mmol/L       136.0-145.0          N\nPotassium [Moles/volume] in Blood        6298-4             4.82 mmol/L                            \nChloride [Moles/volume] in Blood         2069-3           105.45 mmol/L                            \nCarbon dioxide, total [Moles/volume] in Blood 20565-8           21.34 mmol/L                            \nGlomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 33914-3           68.22 mL/min       60.0-999.0           N\nProtein [Mass/volume] in Serum or Plasma 2885-2             7.37 g/dL         6.0-8.3              N\nAlbumin [Mass/volume] in Serum or Plasma 1751-7             4.70 g/dL         3.5-5.0              N\nGlobulin [Mass/volume] in Serum by calculation 10834-0            3.18 g/L                               \nBilirubin.total [Mass/volume] in Serum or Plasma 1975-2             0.92 mg/dL        0.1-1.2              N\nAlkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 6768-6            95.93 U/L          44.0-147.0           N\nAlanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 1742-6            55.13 U/L          7.0-40.0             H\nAspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 1920-8            15.90 U/L          10.0-40.0            N\nCholesterol [Mass/volume] in Serum or Plasma 2093-3           194.29 mg/dL        0.0-200.0            N\nTriglyceride [Mass/volume] in Serum or Plasma 2571-8           157.99 mg/dL        0.0-150.0            H\nCholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 18262-6          138.77 mg/dL        0.0-130.0            H\nCholesterol in HDL [Mass/volume] in Serum or Plasma 2085-9            51.58 mg/dL        40.0-999.0           N"
+  },
+  "output": {
+    "narrative": "The patient was discharged following a comprehensive evaluation and management of multiple chronic conditions. The active diagnoses include loss of teeth, received higher education, lack of access to transportation, prediabetes, anemia, transport problem, body mass index 30+ indicating obesity, essential hypertension, metabolic syndrome X, ischemic heart disease, abnormal findings in diagnostic imaging of the heart and coronary circulation, hyperlipidemia, victim of intimate partner abuse, has a criminal record, diabetes mellitus type 2, hypertriglyceridemia, full-time employment, and medication review due. \n\nLaboratory results from the encounter on 2025-09-08 revealed the following: \n- Glucose: 118.15 mg/dL (elevated) \n- Urea nitrogen: 11.20 mg/dL (normal) \n- Creatinine: 3.36 mg/dL (normal) \n- Calcium: 9.67 mg/dL (normal) \n- Sodium: 141.84 mmol/L (normal) \n- Potassium: 4.82 mmol/L (normal) \n- Chloride: 105.45 mmol/L (normal) \n- Carbon dioxide, total: 21.34 mmol/L (normal) \n- Glomerular filtration rate: 68.22 mL/min (normal) \n- Protein: 7.37 g/dL (normal) \n- Albumin: 4.70 g/dL (normal) \n- Globulin: 3.18 g/L (normal) \n- Bilirubin total: 0.92 mg/dL (normal) \n- Alkaline phosphatase: 95.93 U/L (normal) \n- Alanine aminotransferase: 55.13 U/L (elevated) \n- Aspartate aminotransferase: 15.90 U/L (normal) \n- Cholesterol: 194.29 mg/dL (normal) \n- Triglyceride: 157.99 mg/dL (elevated) \n- LDL cholesterol: 138.77 mg/dL (elevated) \n- HDL cholesterol: 51.58 mg/dL (normal) \n\nThe patient was prescribed the following medications upon discharge: \n- Simvastatin 20 MG Oral Tablet \n- 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet \n- Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray \n- Hydrochlorothiazide 25 MG Oral Tablet \n- Lisinopril 10 MG Oral Tablet \n- Amlodipine 2.5 MG Oral Tablet \n- Simvastatin 10 MG Oral Tablet \n\nThe patient is advised to follow up with their primary care provider for ongoing management of their chronic conditions and to address any barriers to care, including transportation issues. A medication review is also recommended to ensure optimal management of their health conditions.",
+    "word_count": 299,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Glucose [Mass/volume] in Blood",
+          "value": 118.15,
+          "unit": "mg/dL",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Urea nitrogen [Mass/volume] in Blood",
+          "value": 11.2,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Creatinine [Mass/volume] in Blood",
+          "value": 3.36,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Calcium [Mass/volume] in Blood",
+          "value": 9.67,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Sodium [Moles/volume] in Blood",
+          "value": 141.84,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Potassium [Moles/volume] in Blood",
+          "value": 4.82,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Chloride [Moles/volume] in Blood",
+          "value": 105.45,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Carbon dioxide, total [Moles/volume] in Blood",
+          "value": 21.34,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M",
+          "value": 68.22,
+          "unit": "mL/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Protein [Mass/volume] in Serum or Plasma",
+          "value": 7.37,
+          "unit": "g/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Albumin [Mass/volume] in Serum or Plasma",
+          "value": 4.7,
+          "unit": "g/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Globulin [Mass/volume] in Serum by calculation",
+          "value": 3.18,
+          "unit": "g/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Bilirubin.total [Mass/volume] in Serum or Plasma",
+          "value": 0.92,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma",
+          "value": 95.93,
+          "unit": "U/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "value": 55.13,
+          "unit": "U/L",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "value": 15.9,
+          "unit": "U/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "value": 194.29,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Triglyceride [Mass/volume] in Serum or Plasma",
+          "value": 157.99,
+          "unit": "mg/dL",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+          "value": 138.77,
+          "unit": "mg/dL",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+          "value": 51.58,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Loss of teeth"
+        },
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Lack of access to transportation"
+        },
+        {
+          "name": "Prediabetes"
+        },
+        {
+          "name": "Anemia"
+        },
+        {
+          "name": "Transport problem"
+        },
+        {
+          "name": "Body mass index 30+ - obesity"
+        },
+        {
+          "name": "Essential hypertension"
+        },
+        {
+          "name": "Metabolic syndrome X"
+        },
+        {
+          "name": "Ischemic heart disease"
+        },
+        {
+          "name": "Abnormal findings diagnostic imaging heart+coronary circulat"
+        },
+        {
+          "name": "Hyperlipidemia"
+        },
+        {
+          "name": "Victim of intimate partner abuse"
+        },
+        {
+          "name": "Has a criminal record"
+        },
+        {
+          "name": "Diabetes mellitus type 2"
+        },
+        {
+          "name": "Hypertriglyceridemia"
+        },
+        {
+          "name": "Full-time employment"
+        },
+        {
+          "name": "Medication review due"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Simvastatin 20 MG Oral Tablet"
+        },
+        {
+          "name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet"
+        },
+        {
+          "name": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray"
+        },
+        {
+          "name": "Hydrochlorothiazide 25 MG Oral Tablet"
+        },
+        {
+          "name": "lisinopril 10 MG Oral Tablet"
+        },
+        {
+          "name": "amLODIPine 2.5 MG Oral Tablet"
+        },
+        {
+          "name": "Simvastatin 10 MG Oral Tablet"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Loss of teeth (SNOMED: 37320007)\n- Received higher education (SNOMED: 224299000)\n- Lack of access to transportation (SNOMED: 713458007)\n- Prediabetes (SNOMED: 714628002)\n- Anemia (SNOMED: 271737000)\n- Transport problem (SNOMED: 266934004)\n- Body mass index 30+ - obesity (SNOMED: 162864005)\n- Essential hypertension (SNOMED: 59621000)\n- Metabolic syndrome X (SNOMED: 237602007)\n- Ischemic heart disease (SNOMED: 414545008)\n- Abnormal findings diagnostic imaging heart+coronary circulat (SNOMED: 274531002)\n- Hyperlipidemia (SNOMED: 55822004)\n- Victim of intimate partner abuse (SNOMED: 706893006)\n- Has a criminal record (SNOMED: 266948004)\n- Diabetes mellitus type 2 (SNOMED: 44054006)\n- Hypertriglyceridemia (SNOMED: 302870006)\n- Full-time employment (SNOMED: 160903007)\n- Medication review due (SNOMED: 314529007)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-09-08):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nGlucose [Mass/volume] in Blood           2339-0           118.15 mg/dL        70.0-100.0           H\nUrea nitrogen [Mass/volume] in Blood     6299-2            11.20 mg/dL                             \nCreatinine [Mass/volume] in Blood        38483-4            3.36 mg/dL                             \nCalcium [Mass/volume] in Blood           49765-1            9.67 mg/dL                             \nSodium [Moles/volume] in Blood           2947-0           141.84 mmol/L       136.0-145.0          N\nPotassium [Moles/volume] in Blood        6298-4             4.82 mmol/L                            \nChloride [Moles/volume] in Blood         2069-3           105.45 mmol/L                            \nCarbon dioxide, total [Moles/volume] in Blood 20565-8           21.34 mmol/L                            \nGlomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 33914-3           68.22 mL/min       60.0-999.0           N\nProtein [Mass/volume] in Serum or Plasma 2885-2             7.37 g/dL         6.0-8.3              N\nAlbumin [Mass/volume] in Serum or Plasma 1751-7             4.70 g/dL         3.5-5.0              N\nGlobulin [Mass/volume] in Serum by calculation 10834-0            3.18 g/L                               \nBilirubin.total [Mass/volume] in Serum or Plasma 1975-2             0.92 mg/dL        0.1-1.2              N\nAlkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 6768-6            95.93 U/L          44.0-147.0           N\nAlanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 1742-6            55.13 U/L          7.0-40.0             H\nAspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 1920-8            15.90 U/L          10.0-40.0            N\nCholesterol [Mass/volume] in Serum or Plasma 2093-3           194.29 mg/dL        0.0-200.0            N\nTriglyceride [Mass/volume] in Serum or Plasma 2571-8           157.99 mg/dL        0.0-150.0            H\nCholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 18262-6          138.77 mg/dL        0.0-130.0            H\nCholesterol in HDL [Mass/volume] in Serum or Plasma 2085-9            51.58 mg/dL        40.0-999.0           N\n\nCURRENT MEDICATIONS:\n- Simvastatin 20 MG Oral Tablet (RxNorm: 312961)\n- 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet (RxNorm: 866412)\n- Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray (RxNorm: 705129)\n- Hydrochlorothiazide 25 MG Oral Tablet (RxNorm: 310798)\n- lisinopril 10 MG Oral Tablet (RxNorm: 314076)\n- amLODIPine 2.5 MG Oral Tablet (RxNorm: 308136)\n- Simvastatin 10 MG Oral Tablet (RxNorm: 314231)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

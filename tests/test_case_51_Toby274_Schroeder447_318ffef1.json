@@ -1,0 +1,399 @@
+{
+  "test_case_id": "Toby274_Schroeder447_318ffef1",
+  "patient_id": "Toby274_Schroeder447_318ffef1-a207-d160-a7c5-47f6df85727a",
+  "anchor_encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+  "anchor_date": "2013-06-19",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:44:39.480333",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "318ffef1-a207-d160-d25c-ef8e3b4e6d21",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "2093-3",
+        "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+        "value": 179.69,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 200.0
+        },
+        "status": "final",
+        "date": "2013-06-19T06:11:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-4096-7bd7a6dc8145",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "2571-8",
+        "display": "Triglyceride [Mass/volume] in Serum or Plasma",
+        "value": 142.28,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 150.0
+        },
+        "status": "final",
+        "date": "2013-06-19T06:11:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-4482-e95b1ea41adc",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "18262-6",
+        "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+        "value": 97.75,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 130.0
+        },
+        "status": "final",
+        "date": "2013-06-19T06:11:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-412d-d111a3700efd",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "2085-9",
+        "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+        "value": 53.48,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 40.0,
+          "high": 999.0
+        },
+        "status": "final",
+        "date": "2013-06-19T06:11:14-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-f26a-f326ee93d17f",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 184.5,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2013-06-19T06:11:14-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-216e-8bbe742aeb9a",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2013-06-19T06:11:14-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-a394-9be815c71944",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 103.3,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2013-06-19T06:11:14-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-5e60-df6fd2a77870",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 30.35,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2013-06-19T06:11:14-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-874b-25db639a27b3",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 94,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2013-06-19T06:11:14-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-dc46-e0ac25db3ef8",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 12,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2013-06-19T06:11:14-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-db09-12a0765957f1",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2013-06-19T07:14:27-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-edbb-ff67c68b0a44",
+        "patient_ref": "urn:uuid:318ffef1-a207-d160-a7c5-47f6df85727a",
+        "encounter_ref": "urn:uuid:318ffef1-a207-d160-dc83-875acae63fdb",
+        "loinc_code": "75626-2",
+        "display": "Total score [AUDIT-C]",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2013-06-19T07:52:16-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "318ffef1-a207-d160-0449-2684bbafbd37",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "1976-02-11"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-fafc-18c4e10f7583",
+        "snomed_code": "59621000",
+        "display": "Essential hypertension (disorder)",
+        "onset": "1995-03-08"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-c6c3-9ad7649035b8",
+        "snomed_code": "60234000",
+        "display": "Aortic valve regurgitation (disorder)",
+        "onset": "2003-12-07"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-87c5-38256f9cd73a",
+        "snomed_code": "73595000",
+        "display": "Stress (finding)",
+        "onset": "2010-06-02"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-2c83-c838e83a48f7",
+        "snomed_code": "314529007",
+        "display": "Medication review due (situation)",
+        "onset": "2013-06-19"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-e0b3-fd4b1df56552",
+        "snomed_code": "162864005",
+        "display": "Body mass index 30+ - obesity (finding)",
+        "onset": "2013-06-19"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-56d5-52532152abed",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2013-06-19"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "318ffef1-a207-d160-afbc-ee8bfeafac61",
+        "rxnorm_code": "310798",
+        "display": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "authored_on": "2013-06-19"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-26e5-bc96690bf1af",
+        "rxnorm_code": "314076",
+        "display": "lisinopril 10 MG Oral Tablet",
+        "authored_on": "2013-06-19"
+      },
+      {
+        "resource_id": "318ffef1-a207-d160-91f0-886cfd83a82a",
+        "rxnorm_code": "308136",
+        "display": "amLODIPine 2.5 MG Oral Tablet",
+        "authored_on": "2013-06-19"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 12,
+    "condition_count": 7,
+    "medication_count": 3,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nCholesterol [Mass/volume] in Serum or Plasma 2093-3           179.69 mg/dL        0.0-200.0            N\nTriglyceride [Mass/volume] in Serum or Plasma 2571-8           142.28 mg/dL        0.0-150.0            N\nCholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 18262-6           97.75 mg/dL        0.0-130.0            N\nCholesterol in HDL [Mass/volume] in Serum or Plasma 2085-9            53.48 mg/dL        40.0-999.0           N\nBody Height                              8302-2           184.50 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7          103.30 kg                                \nBody mass index (BMI) [Ratio]            39156-5           30.35 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            94.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            12.00 /min         12.0-20.0            N\nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            0.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            2.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following a comprehensive evaluation and management of multiple health conditions. Active diagnoses include essential hypertension, aortic valve regurgitation, stress, obesity (BMI 30+), and the need for a medication review. The patient has also received higher education and is currently employed full-time. \n\nLaboratory results from the encounter on June 19, 2013, indicate the following: \n- Cholesterol [Mass/volume] in Serum or Plasma: 179.69 mg/dL, interpreted as normal (reference range: 0.0-200.0 mg/dL). \n- Triglyceride [Mass/volume] in Serum or Plasma: 142.28 mg/dL, interpreted as normal (reference range: 0.0-150.0 mg/dL). \n- Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay: 97.75 mg/dL, interpreted as normal (reference range: 0.0-130.0 mg/dL). \n- Cholesterol in HDL [Mass/volume] in Serum or Plasma: 53.48 mg/dL, interpreted as normal (reference range: 40.0-999.0 mg/dL). \n- Body mass index (BMI): 30.35 kg/m2, interpreted as elevated (reference range: 18.5-24.9 kg/m2). \n- Body Height: 184.50 cm. \n- Body Weight: 103.30 kg. \n- Heart rate: 94.00 /min, interpreted as normal (reference range: 60.0-100.0 /min). \n- Respiratory rate: 12.00 /min, interpreted as normal (reference range: 12.0-20.0 /min). \n- Pain severity (0-10 verbal numeric rating): 2.00. \n- Patient Health Questionnaire 2 item (PHQ-2) total score: 0.00. \n- Total score [AUDIT-C]: 2.00. \n\nCurrent medications at discharge include hydrochlorothiazide 25 MG oral tablet, lisinopril 10 MG oral tablet, and amLODIPine 2.5 MG oral tablet. The patient is advised to continue monitoring their health conditions and adhere to the prescribed medication regimen. Follow-up appointments should be scheduled to reassess the patient's hypertension and overall health status.",
+    "word_count": 251,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "value": 179.69,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Triglyceride [Mass/volume] in Serum or Plasma",
+          "value": 142.28,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+          "value": 97.75,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+          "value": 53.48,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 30.35,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Body Height",
+          "value": 184.5,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 103.3,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 94.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 12.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [AUDIT-C]",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Essential hypertension"
+        },
+        {
+          "name": "Aortic valve regurgitation"
+        },
+        {
+          "name": "Stress"
+        },
+        {
+          "name": "Medication review due"
+        },
+        {
+          "name": "Body mass index 30+ - obesity"
+        },
+        {
+          "name": "Full-time employment"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Hydrochlorothiazide 25 MG Oral Tablet"
+        },
+        {
+          "name": "lisinopril 10 MG Oral Tablet"
+        },
+        {
+          "name": "amLODIPine 2.5 MG Oral Tablet"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Received higher education (SNOMED: 224299000)\n- Essential hypertension (SNOMED: 59621000)\n- Aortic valve regurgitation (SNOMED: 60234000)\n- Stress (SNOMED: 73595000)\n- Medication review due (SNOMED: 314529007)\n- Body mass index 30+ - obesity (SNOMED: 162864005)\n- Full-time employment (SNOMED: 160903007)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2013-06-19):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nCholesterol [Mass/volume] in Serum or Plasma 2093-3           179.69 mg/dL        0.0-200.0            N\nTriglyceride [Mass/volume] in Serum or Plasma 2571-8           142.28 mg/dL        0.0-150.0            N\nCholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 18262-6           97.75 mg/dL        0.0-130.0            N\nCholesterol in HDL [Mass/volume] in Serum or Plasma 2085-9            53.48 mg/dL        40.0-999.0           N\nBody Height                              8302-2           184.50 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7          103.30 kg                                \nBody mass index (BMI) [Ratio]            39156-5           30.35 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            94.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            12.00 /min         12.0-20.0            N\nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            0.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            2.00 {score}                           \n\nCURRENT MEDICATIONS:\n- Hydrochlorothiazide 25 MG Oral Tablet (RxNorm: 310798)\n- lisinopril 10 MG Oral Tablet (RxNorm: 314076)\n- amLODIPine 2.5 MG Oral Tablet (RxNorm: 308136)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

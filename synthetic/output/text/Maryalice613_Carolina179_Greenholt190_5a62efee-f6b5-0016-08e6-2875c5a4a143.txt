@@ -1,0 +1,562 @@
+Maryalice613 Carolina179 Greenholt190
+=====================================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              F
+Age:                 28
+Birth Date:          1997-03-07
+Marital Status:      M
+--------------------------------------------------------------------------------
+ALLERGIES:
+  1998-04-20 -            : Tree nut (substance)
+  1998-04-20 -            : Eggs (edible) (substance)
+  1998-04-20 -            : Penicillin V
+  1998-04-20 -            : Tree pollen (substance)
+  1998-04-20 -            : Grass pollen (substance)
+  1998-04-20 -            : Animal dander (substance)
+  1998-04-20 -            : Mold (organism)
+  1998-04-20 -            : Allergic disposition (finding)
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-12-27[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2025-12-19[STOPPED] : Acetaminophen 325 MG Oral Tablet for Acute bronchitis (disorder)
+  2025-05-03[CURRENT] : {24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day]
+  2023-01-06[STOPPED] : 1 ML medroxyprogesterone acetate 150 MG/ML Injection
+  2022-05-28[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2021-01-16[STOPPED] : {7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day]
+  2019-01-27[STOPPED] : {7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day]
+  2018-02-01[STOPPED] : {7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique]
+  2017-02-12[STOPPED] : ciprofloxacin 250 MG Oral Tablet for Acute infective cystitis (disorder)
+  2017-02-03[STOPPED] : levonorgestrel 0.000729 MG/HR Intrauterine System [Kyleena]
+  2016-05-07[STOPPED] : albuterol 0.83 MG/ML Inhalation Solution for Childhood asthma (disorder)
+  2016-05-07[STOPPED] : budesonide 0.125 MG/ML Inhalation Suspension for Childhood asthma (disorder)
+  2016-03-04[STOPPED] : Acetaminophen 325 MG Oral Tablet
+  2016-02-09[STOPPED] : {21 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Levora 0.15/30 28 Day]
+  2015-05-02[STOPPED] : albuterol 0.83 MG/ML Inhalation Solution for Childhood asthma (disorder)
+  2015-05-02[STOPPED] : budesonide 0.125 MG/ML Inhalation Suspension for Childhood asthma (disorder)
+  2015-02-14[STOPPED] : {7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day]
+  2000-06-14[STOPPED] : albuterol 0.83 MG/ML Inhalation Solution for Childhood asthma (disorder)
+  2000-06-14[STOPPED] : budesonide 0.125 MG/ML Inhalation Suspension for Childhood asthma (disorder)
+  1998-10-17[CURRENT] : doxycycline hyclate 100 MG for Viral sinusitis (disorder)
+  1998-04-20[CURRENT] : NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector
+  1998-04-20[CURRENT] : Loratadine 5 MG Chewable Tablet
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-12-19 - 2025-12-27 : Acute bronchitis (disorder)
+  2025-05-17 -            : Stress (finding)
+  2025-05-17 -            : Full-time employment (finding)
+  2025-02-28 - 2025-03-15 : Eclampsia in pregnancy (disorder)
+  2024-08-17 - 2025-03-15 : Normal pregnancy (finding)
+  2022-05-14 - 2022-05-28 : Gingivitis (disorder)
+  2022-05-14 - 2025-05-17 : Unhealthy alcohol drinking behavior (finding)
+  2022-05-14 - 2025-12-12 : Medication review due (situation)
+  2019-05-30 - 2019-05-30 : Alveolitis of jaw (disorder)
+  2019-05-25 - 2019-05-25 : Infection of tooth (disorder)
+  2019-05-11 - 2019-05-25 : Gingivitis (disorder)
+  2019-05-11 -            : Misuses drugs (finding)
+  2019-05-11 - 2022-05-14 : Stress (finding)
+  2019-05-11 - 2025-05-17 : Part-time employment (finding)
+  2018-06-09 - 2018-06-20 : Acute viral pharyngitis (disorder)
+  2017-02-11 - 2017-02-12 : Acute infective cystitis (disorder)
+  2017-02-01 - 2017-02-12 : Acute viral pharyngitis (disorder)
+  2016-05-07 -            : Has a criminal record (finding)
+  2016-05-07 - 2019-05-11 : Not in labor force (finding)
+  2016-03-04 - 2016-04-05 : Sprain of wrist (disorder)
+  2016-03-04 - 2016-04-05 : Sprain (morphologic abnormality)
+  2015-05-02 - 2019-05-11 : Limited social contact (finding)
+  2015-05-02 - 2016-05-07 : Unemployed (finding)
+  2015-05-02 -            : Received higher education (finding)
+  2015-05-02 -            : Housing unsatisfactory (finding)
+  2014-04-26 - 2019-05-11 : Medication review due (situation)
+  2000-06-14 - 2016-05-07 : Childhood asthma (disorder)
+  1999-11-11 - 2016-03-11 : Seasonal allergic rhinitis (disorder)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2025-12-19[CURRENT] : Respiratory therapy (procedure)
+                         Activity: Recommendation to avoid exercise (procedure)
+                         Activity: Deep breathing and coughing exercises (regime/therapy)
+  2024-08-17[STOPPED] : Routine antenatal care (regime/therapy)
+                         Activity: Antenatal education (procedure)
+                         Activity: Antenatal risk assessment (procedure)
+                         Activity: Antenatal blood tests (procedure)
+  2016-03-04[STOPPED] : Physiotherapy care plan (record artifact)
+                         Reason: Sprain of wrist (disorder)
+                         Activity: Rest, ice, compression and elevation treatment program (regime/therapy)
+                         Activity: Stretching exercises (regime/therapy)
+  2000-06-14[STOPPED] : Asthma self management (regime/therapy)
+                         Reason: Childhood asthma (disorder)
+                         Activity: Inhaled steroid therapy (procedure)
+                         Activity: Home nebulizer therapy (procedure)
+                         Activity: Breathing control (regime/therapy)
+  1998-04-06[CURRENT] : Self-care interventions (procedure)
+                         Activity: Food allergy diet (finding)
+                         Activity: Allergy education (procedure)
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-12-13 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2025-12-13 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2025-12-13 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2025-05-17 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    2.0 {score}
+  2025-05-17 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2025-05-17 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2025-05-17 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 4.5 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.0 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        12.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 36.4 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 90.9 fL
+           - MCH [Entitic mass] by Automated count    30.4 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.6 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 40.2 fL
+           - Platelets [#/volume] in Blood by Automated count 298.7 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 450.7 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.7 fL
+  2022-05-14 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    10.0 {score}
+  2022-05-14 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2022-05-14 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2019-05-11 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    8.0 {score}
+  2019-05-11 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2019-05-11 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 8.4 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.6 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        16.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 39.6 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 86.5 fL
+           - MCH [Entitic mass] by Automated count    28.3 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.2 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 43.2 fL
+           - Platelets [#/volume] in Blood by Automated count 173.0 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 151.1 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 11.3 fL
+  2017-02-12 : Urinalysis macro (dipstick) panel - Urine
+           - Glucose [Mass/volume] in Urine by Test strip 10.9 mg/dL
+           - Ketones [Presence] in Urine by Test strip Urine ketones not detected (finding) {nominal}
+           - Specific gravity of Urine by Test strip  1.0 {nominal}
+           - pH of Urine by Test strip                5.6 pH
+           - Protein [Mass/volume] in Urine by Test strip 11.4 mg/dL
+           - Nitrite [Presence] in Urine by Test strip Nitrite detected in urine (finding) {nominal}
+           - Hemoglobin [Presence] in Urine by Test strip Urine blood test = + (finding) {nominal}
+           - Leukocyte esterase [Presence] in Urine by Test strip Urine leukocyte test one plus (finding) {nominal}
+           - Leukocytes [#/area] in Urine sediment by Microscopy high power field 31.6 /[HPF]
+           - Erythrocytes [#/area] in Urine sediment by Microscopy high power field 2.5 /[HPF]
+           - Epithelial cells [#/area] in Urine sediment by Microscopy high power field 0.8 /[HPF]
+           - Casts [Presence] in Urine sediment by Light microscopy Urine microscopy: no casts (finding) {nominal}
+           - Mucus [Presence] in Urine sediment by Light microscopy Mucus in urine (finding) {nominal}
+           - Bacteria [#/area] in Urine sediment by Microscopy high power field Finding of presence of bacteria (finding) {nominal}
+  2016-05-07 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2016-05-07 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2016-05-07 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-12-13 : Total score [AUDIT-C]                    1.0 {score}
+  2025-12-13 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2025-12-13 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2025-12-12 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Utilities 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 41096 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  163 Abbott Well 
+           - Are you worried about losing your housing [PRAPARE] Yes 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2025-12-12 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-12-12 : Respiratory rate                         13.0 /min
+  2025-12-12 : Heart rate                               80.0 /min
+  2025-12-12 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 87.0 mm[Hg]
+           - Systolic Blood Pressure                  104.0 mm[Hg]
+  2025-12-12 : Body mass index (BMI) [Ratio]            29.5 kg/m2
+  2025-12-12 : Body Weight                              82.5 kg
+  2025-12-12 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2025-12-12 : Body Height                              167.3 cm
+  2025-05-17 : Total score [AUDIT-C]                    2.0 {score}
+  2025-05-17 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2025-05-17 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2025-05-17 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Utilities 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 41096 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  163 Abbott Well 
+           - Are you worried about losing your housing [PRAPARE] Yes 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2025-05-17 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-05-17 : Platelet [Entitic mean volume] in Blood by Automated count 10.7 fL
+  2025-05-17 : Platelet distribution width [Entitic volume] in Blood by Automated count 450.7 fL
+  2025-05-17 : Platelets [#/volume] in Blood by Automated count 298.7 10*3/uL
+  2025-05-17 : Erythrocyte [DistWidth] in Blood by Automated count 40.2 fL
+  2025-05-17 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.6 g/dL
+  2025-05-17 : MCH [Entitic mass] by Automated count    30.4 pg
+  2025-05-17 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 90.9 fL
+  2025-05-17 : Hematocrit [Volume Fraction] of Blood by Automated count 36.4 %
+  2025-05-17 : Hemoglobin [Mass/volume] in Blood        12.6 g/dL
+  2025-05-17 : Erythrocytes [#/volume] in Blood by Automated count 5.0 10*6/uL
+  2025-05-17 : Leukocytes [#/volume] in Blood by Automated count 4.5 10*3/uL
+  2025-05-17 : Respiratory rate                         16.0 /min
+  2025-05-17 : Heart rate                               100.0 /min
+  2025-05-17 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 93.0 mm[Hg]
+           - Systolic Blood Pressure                  112.0 mm[Hg]
+  2025-05-17 : Body mass index (BMI) [Ratio]            29.5 kg/m2
+  2025-05-17 : Body Weight                              82.5 kg
+  2025-05-17 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2025-05-17 : Body Height                              167.3 cm
+  2024-06-22 : Pregnancy status                         Pregnant 
+  2022-05-14 : Total score [AUDIT-C]                    10.0 {score}
+  2022-05-14 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2022-05-14 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2022-05-14 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 41096 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  163 Abbott Well 
+           - Are you worried about losing your housing [PRAPARE] Yes 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2022-05-14 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-05-14 : Respiratory rate                         12.0 /min
+  2022-05-14 : Heart rate                               84.0 /min
+  2022-05-14 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 91.0 mm[Hg]
+           - Systolic Blood Pressure                  108.0 mm[Hg]
+  2022-05-14 : Body mass index (BMI) [Ratio]            27.9 kg/m2
+  2022-05-14 : Body Weight                              78.1 kg
+  2022-05-14 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2022-05-14 : Body Height                              167.3 cm
+  2019-05-11 : Total score [DAST-10]                    8.0 {score}
+  2019-05-11 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2019-05-11 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 41096 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  163 Abbott Well 
+           - Are you worried about losing your housing [PRAPARE] Yes 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2019-05-11 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-05-11 : Platelet [Entitic mean volume] in Blood by Automated count 11.3 fL
+  2019-05-11 : Platelet distribution width [Entitic volume] in Blood by Automated count 151.1 fL
+  2019-05-11 : Platelets [#/volume] in Blood by Automated count 173.0 10*3/uL
+  2019-05-11 : Erythrocyte [DistWidth] in Blood by Automated count 43.2 fL
+  2019-05-11 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.2 g/dL
+  2019-05-11 : MCH [Entitic mass] by Automated count    28.3 pg
+  2019-05-11 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 86.5 fL
+  2019-05-11 : Hematocrit [Volume Fraction] of Blood by Automated count 39.6 %
+  2019-05-11 : Hemoglobin [Mass/volume] in Blood        16.6 g/dL
+  2019-05-11 : Erythrocytes [#/volume] in Blood by Automated count 4.6 10*6/uL
+  2019-05-11 : Leukocytes [#/volume] in Blood by Automated count 8.4 10*3/uL
+  2019-05-11 : Respiratory rate                         14.0 /min
+  2019-05-11 : Heart rate                               82.0 /min
+  2019-05-11 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 88.0 mm[Hg]
+           - Systolic Blood Pressure                  112.0 mm[Hg]
+  2019-05-11 : Body mass index (BMI) [Ratio]            26.4 kg/m2
+  2019-05-11 : Body Weight                              73.8 kg
+  2019-05-11 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2019-05-11 : Body Height                              167.3 cm
+  2018-06-09 : Body temperature                         37.3 Cel
+  2017-02-12 : Bacteria identified in Urine by Culture  Greater than 100,000 colony forming units per mL Klebsiella pneumoniae 
+  2017-02-12 : Bacteria [#/area] in Urine sediment by Microscopy high power field Finding of presence of bacteria (finding) {nominal}
+  2017-02-12 : Mucus [Presence] in Urine sediment by Light microscopy Mucus in urine (finding) {nominal}
+  2017-02-12 : Casts [Presence] in Urine sediment by Light microscopy Urine microscopy: no casts (finding) {nominal}
+  2017-02-12 : Epithelial cells [#/area] in Urine sediment by Microscopy high power field 0.8 /[HPF]
+  2017-02-12 : Erythrocytes [#/area] in Urine sediment by Microscopy high power field 2.5 /[HPF]
+  2017-02-12 : Leukocytes [#/area] in Urine sediment by Microscopy high power field 31.6 /[HPF]
+  2017-02-12 : Leukocyte esterase [Presence] in Urine by Test strip Urine leukocyte test one plus (finding) {nominal}
+  2017-02-12 : Hemoglobin [Presence] in Urine by Test strip Urine blood test = + (finding) {nominal}
+  2017-02-12 : Nitrite [Presence] in Urine by Test strip Nitrite detected in urine (finding) {nominal}
+  2017-02-12 : Protein [Mass/volume] in Urine by Test strip 11.4 mg/dL
+  2017-02-12 : pH of Urine by Test strip                5.6 pH
+  2017-02-12 : Specific gravity of Urine by Test strip  1.0 {nominal}
+  2017-02-12 : Ketones [Presence] in Urine by Test strip Urine ketones not detected (finding) {nominal}
+  2017-02-12 : Glucose [Mass/volume] in Urine by Test strip 10.9 mg/dL
+  2017-02-01 : Body temperature                         37.6 Cel
+  2016-05-07 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2016-05-07 : Total score [HARK]                       0.0 {score}
+  2016-05-07 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2016-05-07 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] Yes 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 1 or 2 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 41096 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Otherwise unemployed but not seeking work (ex: student, retired, disabled, unpaid primary care giver) 
+           - Highest level of education               More than high school 
+           - Address                                  163 Abbott Well 
+           - Are you worried about losing your housing [PRAPARE] Yes 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 8.0 {#}
+           - Preferred language                       Language other than English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2016-05-07 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-05-07 : Respiratory rate                         15.0 /min
+  2016-05-07 : Heart rate                               87.0 /min
+  2016-05-07 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 94.0 mm[Hg]
+           - Systolic Blood Pressure                  116.0 mm[Hg]
+  2016-05-07 : Body mass index (BMI) [Percentile] Per age and sex 68.9 %
+  2016-05-07 : Body mass index (BMI) [Ratio]            23.4 kg/m2
+  2016-05-07 : Body Weight                              65.4 kg
+  2016-05-07 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2016-05-07 : Body Height                              167.2 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-12-27 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2025-12-27 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2025-12-27 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2025-12-27 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2025-12-27 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2025-12-26 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2025-12-26 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2025-12-19 : Plain X-ray of chest (procedure) for Acute bronchitis (disorder)
+  2025-12-13 : Patient referral for dental care (procedure)
+  2025-12-13 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2025-12-13 : Assessment of substance use (procedure)
+  2025-12-13 : Depression screening (procedure)
+  2025-12-13 : Depression screening (procedure)
+  2025-12-12 : Assessment of anxiety (procedure)
+  2025-12-12 : Assessment of health and social care needs (procedure)
+  2025-12-12 : Medication reconciliation (procedure)
+  2025-05-17 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2025-05-17 : Assessment of substance use (procedure)
+  2025-05-17 : Depression screening (procedure)
+  2025-05-17 : Depression screening (procedure)
+  2025-05-17 : Assessment of anxiety (procedure)
+  2025-05-17 : Assessment of health and social care needs (procedure)
+  2025-04-26 : Depression screening (procedure)
+  2025-04-26 : Physical examination procedure (procedure)
+  2025-03-15 : Human parturition, function (observable entity) for Normal pregnancy (finding)
+  2025-02-28 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2025-02-28 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2025-02-28 : Streptococcus pneumoniae group B antigen assay (procedure) for Normal pregnancy (finding)
+  2025-01-31 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2025-01-31 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2025-01-03 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2025-01-03 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2025-01-03 : Urine screening for glucose (procedure) for Normal pregnancy (finding)
+  2025-01-03 : Administration of vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens (procedure) for Normal pregnancy (finding)
+  2025-01-03 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2024-12-06 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-12-06 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-11-08 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-11-08 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-10-12 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-10-12 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-10-12 : Alpha-fetoprotein test - antenatal (procedure) for Normal pregnancy (finding)
+  2024-10-12 : Fetal anatomy study (procedure) for Normal pregnancy (finding)
+  2024-09-14 : Detection of chromosomal aneuploidy in prenatal amniotic fluid specimen using fluorescence in situ hybridization screening technique (procedure) for Normal pregnancy (finding)
+  2024-09-14 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-09-14 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Urinalysis, protein, qualitative (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Skin test for tuberculosis, Tine test (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Measurement of Varicella-zoster virus antibody (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Rubella screening test (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Hepatitis C antibody, confirmatory test (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Urine screening test for diabetes (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Cytopathology procedure, preparation of smear, genital source (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Urine culture (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Syphilis infectious titer test (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Gonorrhea infection titer test (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Chlamydia antigen test (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Human immunodeficiency virus antigen test (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Hepatitis B surface antigen measurement (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Blood group typing (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2024-08-17 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2024-06-29 : Removal of intrauterine contraceptive device (procedure)
+  2023-01-06 : Intramuscular injection (procedure)
+  2022-05-28 : Oral health education (procedure) for Gingivitis (disorder)
+  2022-05-28 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2022-05-28 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2022-05-28 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2022-05-28 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2022-05-28 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2022-05-28 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2022-05-14 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2022-05-14 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2022-05-14 : Assessment of substance use (procedure)
+  2022-05-14 : Depression screening (procedure)
+  2022-05-14 : Depression screening (procedure)
+  2022-05-14 : Assessment of anxiety (procedure)
+  2022-05-14 : Assessment of health and social care needs (procedure)
+  2022-02-11 : Replacement of contraceptive intrauterine device (procedure)
+  2019-05-30 : Oral health education (procedure)
+  2019-05-30 : Postoperative care for dental procedure (regime/therapy)
+  2019-05-30 : Tooth socket procedure (procedure) for Alveolitis of jaw (disorder)
+  2019-05-30 : Dental surgical procedure (procedure) for Alveolitis of jaw (disorder)
+  2019-05-30 : Dental consultation and report (procedure) for Alveolitis of jaw (disorder)
+  2019-05-25 : Oral health education (procedure) for Gingivitis (disorder)
+  2019-05-25 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2019-05-25 : Postoperative care for dental procedure (regime/therapy)
+  2019-05-25 : Simple extraction of tooth (procedure) for Infection of tooth (disorder)
+  2019-05-25 : Dental application of desensitizing medicament (procedure) for Infection of tooth (disorder)
+  2019-05-25 : Dental surgical procedure (procedure) for Infection of tooth (disorder)
+  2019-05-25 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2019-05-25 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2019-05-25 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2019-05-25 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2019-05-11 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2019-05-11 : Screening for drug abuse (procedure)
+  2019-05-11 : Assessment of substance use (procedure)
+  2019-05-11 : Depression screening (procedure)
+  2019-05-11 : Depression screening (procedure)
+  2019-05-11 : Assessment of health and social care needs (procedure)
+  2019-05-11 : Medication reconciliation (procedure)
+  2018-06-09 : Throat culture (procedure) for Acute viral pharyngitis (disorder)
+  2017-02-12 : Antibiotic therapy (procedure)
+  2017-02-12 : Urinalysis with reflex to microscopy and culture (procedure)
+  2017-02-12 : Urine specimen collection (procedure)
+  2017-02-12 : Discussion about pregnancy (procedure)
+  2017-02-11 : Evaluation procedure (procedure)
+  2017-02-11 : History and physical examination, limited (procedure)
+  2017-02-11 : Discussion about signs and symptoms (procedure)
+  2017-02-11 : History taking (procedure)
+  2017-02-05 : Insertion of intrauterine contraceptive device (procedure)
+  2016-05-07 : Depression screening (procedure)
+  2016-05-07 : Depression screening (procedure)
+  2016-05-07 : Screening for domestic abuse (procedure)
+  2016-05-07 : Assessment of anxiety (procedure)
+  2016-05-07 : Assessment of health and social care needs (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-12-12 : Influenza, split virus, trivalent, PF
+  2025-05-17 : Influenza, split virus, trivalent, PF
+  2022-05-14 : Influenza, split virus, trivalent, PF
+  2021-06-05 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2021-05-08 : COVID-19, mRNA, LNP-S, PF, 100 mcg/0.5mL dose or 50 mcg/0.25mL dose
+  2019-05-11 : meningococcal MCV4P
+  2019-05-11 : Hep B, adult
+  2019-05-11 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2019-05-11 : Influenza, split virus, trivalent, PF
+  2016-05-07 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-12-26 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Patient referral for dental care (procedure)
+2025-12-19 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Acute bronchitis (disorder)
+2025-12-12 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC
+2025-05-17 (Dr. Londa304 Veum823) : Encounter at CAPE ANN MEDICAL CENTER LLC
+2025-05-03 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2025-04-26 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC
+2025-03-15 (Dr. Soledad678 Calderón210) : Encounter at BLUEBERRY HILL REHABILITATION AND HEALTHCARE CTR : Encounter for Normal pregnancy (finding)
+2025-02-28 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2025-01-31 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2025-01-03 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-12-06 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-11-08 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-10-12 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-09-14 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-08-17 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-06-29 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2023-01-06 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2022-05-28 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Gingivitis (disorder)
+2022-05-14 (Dr. Londa304 Veum823) : Encounter at CAPE ANN MEDICAL CENTER LLC
+2022-02-11 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2021-06-05 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC
+2021-05-08 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC
+2021-01-16 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2019-05-30 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Alveolitis of jaw (disorder)
+2019-05-25 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Gingivitis (disorder)
+2019-05-11 (Dr. Londa304 Veum823) : Encounter at CAPE ANN MEDICAL CENTER LLC
+2019-01-27 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2018-06-09 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Acute viral pharyngitis (disorder)
+2018-02-01 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2017-02-11 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Acute infective cystitis (disorder)
+2017-02-05 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2017-02-01 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Acute viral pharyngitis (disorder)
+2017-02-03 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2016-05-07 (Dr. Londa304 Veum823) : Encounter at CAPE ANN MEDICAL CENTER LLC
+2016-03-04 (Dr. Soledad678 Calderón210) : Encounter at BLUEBERRY HILL REHABILITATION AND HEALTHCARE CTR : Encounter for Sprain (morphologic abnormality)
+2016-02-09 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2015-05-02 (Dr. Londa304 Veum823) : Encounter at CAPE ANN MEDICAL CENTER LLC
+2015-02-14 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2014-04-26 (Dr. Londa304 Veum823) : Encounter at CAPE ANN MEDICAL CENTER LLC
+2000-06-14 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Childhood asthma (disorder)
+1999-11-11 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Seasonal allergic rhinitis (disorder)
+1998-10-17 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Viral sinusitis (disorder)
+1998-04-20 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Allergic disposition (finding)
+1998-04-06 (Dr. Trevor374 Walker122) : Encounter at NORTH SHORE MEDICAL CENTER INC : Encounter for Eggs (edible) (substance)
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+--------------------------------------------------------------------------------

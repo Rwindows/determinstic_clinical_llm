@@ -1,0 +1,85 @@
+Marcelino726 Crona259
+=====================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              M
+Age:                 0
+Birth Date:          2025-11-16
+Marital Status:      S
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-12-21 - 2025-12-21 : Medication review due (situation)
+  2025-11-16 - 2025-11-16 : Medication review due (situation)
+--------------------------------------------------------------------------------
+CARE PLANS:
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-11-16 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 5.2 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.4 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        16.2 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 46.5 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 81.1 fL
+           - MCH [Entitic mass] by Automated count    30.5 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.9 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 44.5 fL
+           - Platelets [#/volume] in Blood by Automated count 358.7 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 244.5 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 11.2 fL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-12-21 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-12-21 : Respiratory rate                         15.0 /min
+  2025-12-21 : Heart rate                               99.0 /min
+  2025-12-21 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 72.0 mm[Hg]
+           - Systolic Blood Pressure                  103.0 mm[Hg]
+  2025-12-21 : Head Occipital-frontal circumference     38.5 cm
+  2025-12-21 : Head Occipital-frontal circumference Percentile 32.9 %
+  2025-12-21 : Weight-for-length Per age and sex        22.0 %
+  2025-12-21 : Body Weight                              4.4 kg
+  2025-12-21 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2025-12-21 : Body Height                              55.3 cm
+  2025-11-16 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-11-16 : Platelet [Entitic mean volume] in Blood by Automated count 11.2 fL
+  2025-11-16 : Platelet distribution width [Entitic volume] in Blood by Automated count 244.5 fL
+  2025-11-16 : Platelets [#/volume] in Blood by Automated count 358.7 10*3/uL
+  2025-11-16 : Erythrocyte [DistWidth] in Blood by Automated count 44.5 fL
+  2025-11-16 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.9 g/dL
+  2025-11-16 : MCH [Entitic mass] by Automated count    30.5 pg
+  2025-11-16 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 81.1 fL
+  2025-11-16 : Hematocrit [Volume Fraction] of Blood by Automated count 46.5 %
+  2025-11-16 : Hemoglobin [Mass/volume] in Blood        16.2 g/dL
+  2025-11-16 : Erythrocytes [#/volume] in Blood by Automated count 4.4 10*6/uL
+  2025-11-16 : Leukocytes [#/volume] in Blood by Automated count 5.2 10*3/uL
+  2025-11-16 : Respiratory rate                         16.0 /min
+  2025-11-16 : Heart rate                               94.0 /min
+  2025-11-16 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 67.0 mm[Hg]
+           - Systolic Blood Pressure                  109.0 mm[Hg]
+  2025-11-16 : Head Occipital-frontal circumference     35.0 cm
+  2025-11-16 : Head Occipital-frontal circumference Percentile 32.9 %
+  2025-11-16 : Weight-for-length Per age and sex        38.0 %
+  2025-11-16 : Body Weight                              3.6 kg
+  2025-11-16 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2025-11-16 : Body Height                              51.4 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-12-21 : Medication reconciliation (procedure)
+  2025-11-16 : Medication reconciliation (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-12-21 : Hep B, adolescent or pediatric
+  2025-11-16 : Hep B, adolescent or pediatric
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-12-21 (Dr. Elma843 McCullough561) : Encounter at GREATER LAWRENCE FAMILY HEALTH CENTER INC
+2025-11-16 (Dr. Elma843 McCullough561) : Encounter at GREATER LAWRENCE FAMILY HEALTH CENTER INC
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+--------------------------------------------------------------------------------

@@ -1,0 +1,8 @@
+openai>=1.0.0
+instructor>=0.6.0
+spacy>=3.7.0
+scispacy>=0.5.4
+python-dotenv>=1.0.0
+requests>=2.31.0
+# Install biomedical NER model separately:
+# pip install https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_md-0.5.4.tar.gz

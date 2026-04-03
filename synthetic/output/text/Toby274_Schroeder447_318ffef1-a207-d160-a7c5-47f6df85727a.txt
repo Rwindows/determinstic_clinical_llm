@@ -1,0 +1,772 @@
+Toby274 Schroeder447
+====================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              M
+Age:                 DECEASED
+Birth Date:          1957-12-18
+Marital Status:      D
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2013-06-19[CURRENT] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2013-06-19[CURRENT] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2013-06-19[CURRENT] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2012-06-13[STOPPED] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2012-06-13[STOPPED] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2012-06-13[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2011-06-08[STOPPED] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2011-06-08[STOPPED] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2011-06-08[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2010-06-02[STOPPED] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2010-06-02[STOPPED] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2010-06-02[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2009-05-27[STOPPED] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2009-05-27[STOPPED] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2009-05-27[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2008-06-04[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2008-05-21[STOPPED] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2008-05-21[STOPPED] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2008-05-21[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2008-01-09[STOPPED] : Naproxen sodium 220 MG Oral Tablet
+  2007-05-16[STOPPED] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2007-05-16[STOPPED] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2007-05-16[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2006-05-10[STOPPED] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2006-05-10[STOPPED] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2006-05-10[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2005-05-04[STOPPED] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2005-05-04[STOPPED] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2005-05-04[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2004-11-17[STOPPED] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2004-11-17[STOPPED] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2004-11-17[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2004-11-08[STOPPED] : Acetaminophen 325 MG Oral Tablet for Acute bronchitis (disorder)
+  2004-04-28[STOPPED] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2004-04-28[STOPPED] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2004-04-28[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+  2003-04-23[STOPPED] : amLODIPine 2.5 MG Oral Tablet for Essential hypertension (disorder)
+  2003-04-23[STOPPED] : lisinopril 10 MG Oral Tablet for Essential hypertension (disorder)
+  2003-04-23[STOPPED] : Hydrochlorothiazide 25 MG Oral Tablet for Essential hypertension (disorder)
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2013-11-03 -            : Concussion injury of brain (disorder)
+  2013-06-19 -            : Full-time employment (finding)
+  2013-06-19 -            : Body mass index 30+ - obesity (finding)
+  2013-06-19 -            : Medication review due (situation)
+  2012-06-13 - 2013-06-19 : Social isolation (finding)
+  2012-06-13 - 2012-06-13 : Medication review due (situation)
+  2011-06-22 - 2011-06-22 : Fractured dental filling (finding)
+  2011-06-08 - 2013-06-19 : Part-time employment (finding)
+  2011-06-08 - 2011-06-08 : Medication review due (situation)
+  2010-06-02 -            : Stress (finding)
+  2010-06-02 - 2011-06-08 : Social isolation (finding)
+  2010-06-02 - 2011-06-08 : Full-time employment (finding)
+  2010-06-02 - 2010-06-02 : Medication review due (situation)
+  2009-06-10 - 2009-06-19 : Viral sinusitis (disorder)
+  2009-05-27 - 2010-06-02 : Not in labor force (finding)
+  2008-05-21 - 2009-05-27 : Stress (finding)
+  2008-05-21 - 2009-05-27 : Medication review due (situation)
+  2008-01-09 - 2008-02-13 : Sprain of ankle (disorder)
+  2008-01-09 - 2008-02-13 : Sprain (morphologic abnormality)
+  2007-05-16 - 2009-05-27 : Full-time employment (finding)
+  2007-05-16 - 2007-05-16 : Medication review due (situation)
+  2006-05-10 - 2007-05-16 : Social isolation (finding)
+  2006-05-10 - 2007-05-16 : Part-time employment (finding)
+  2005-05-04 - 2007-05-16 : Stress (finding)
+  2005-05-04 - 2006-05-10 : Medication review due (situation)
+  2004-11-08 - 2004-11-17 : Acute bronchitis (disorder)
+  2004-04-28 - 2004-11-17 : Stress (finding)
+  2003-12-07 -            : Aortic valve regurgitation (disorder)
+  2002-04-17 - 2006-05-10 : Full-time employment (finding)
+  2002-04-17 - 2004-11-17 : Medication review due (situation)
+  1995-03-08 -            : Essential hypertension (disorder)
+  1976-02-11 -            : Received higher education (finding)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2008-01-09[STOPPED] : Physiotherapy care plan (record artifact)
+                         Reason: Sprain of ankle (disorder)
+                         Activity: Rest, ice, compression and elevation treatment program (regime/therapy)
+                         Activity: Stretching exercises (regime/therapy)
+  2004-11-08[STOPPED] : Respiratory therapy (procedure)
+                         Activity: Recommendation to avoid exercise (procedure)
+                         Activity: Deep breathing and coughing exercises (regime/therapy)
+  1995-03-08[CURRENT] : Lifestyle education regarding hypertension (procedure)
+                         Reason: Essential hypertension (disorder)
+                         Activity: Prescribed activity/exercise education (procedure)
+                         Activity: Counseling about alcohol consumption (procedure)
+                         Activity: Dietary Approaches to Stop Hypertension diet (regime/therapy)
+                         Activity: Smoking cessation education (procedure)
+--------------------------------------------------------------------------------
+REPORTS:
+  2013-11-13 : U.S. standard certificate of death - 2003 revision
+           - Cause of Death [US Standard Certificate of Death] Concussion injury of brain (disorder) 
+  2013-06-19 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    2.0 {score}
+  2013-06-19 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2013-06-19 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 179.7 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 142.3 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 97.8 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 53.5 mg/dL
+  2012-06-13 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    2.0 {score}
+  2012-06-13 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2012-06-13 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 8.9 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.3 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        17.0 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 43.9 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 90.7 fL
+           - MCH [Entitic mass] by Automated count    29.8 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.4 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 43.2 fL
+           - Platelets [#/volume] in Blood by Automated count 167.4 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 361.4 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.3 fL
+  2011-06-08 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    0.0 {score}
+  2011-06-08 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2011-06-08 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2010-06-02 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    2.0 {score}
+  2010-06-02 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2010-06-02 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2010-06-02 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 209.7 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 100.2 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 137.8 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 51.8 mg/dL
+  2009-05-27 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2008-05-21 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2008-05-21 : PHQ-9 quick depression assessment panel [Reported.PHQ]
+           - Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 21.0 {score}
+  2008-05-21 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 4.0 {score}
+  2007-05-16 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    2.0 {score}
+  2007-05-16 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2007-05-16 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 4.2 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.3 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        14.5 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 42.4 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 95.0 fL
+           - MCH [Entitic mass] by Automated count    29.6 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.0 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 40.7 fL
+           - Platelets [#/volume] in Blood by Automated count 174.6 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 232.6 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.9 fL
+  2007-05-16 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 155.0 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 103.0 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 74.3 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 60.1 mg/dL
+  2006-05-10 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2005-05-04 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2005-05-04 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2005-05-04 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2004-11-17 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2004-11-17 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2004-11-17 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2004-04-28 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2004-04-28 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2004-04-28 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 13.0 {score}
+  2004-04-28 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 221.4 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 124.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 133.1 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 63.4 mg/dL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2013-11-13 : Cause of Death [US Standard Certificate of Death] Concussion injury of brain (disorder) 
+  2013-06-19 : Total score [AUDIT-C]                    2.0 {score}
+  2013-06-19 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2013-06-19 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Medicine or Any Health Care (Medical, Dental, Mental Health, Vision) 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 86419 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  123 Goodwin Meadow Unit 8 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2013-06-19 : Tobacco smoking status                   Ex-smoker (finding) 
+  2013-06-19 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 53.5 mg/dL
+  2013-06-19 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 97.8 mg/dL
+  2013-06-19 : Triglyceride [Mass/volume] in Serum or Plasma 142.3 mg/dL
+  2013-06-19 : Cholesterol [Mass/volume] in Serum or Plasma 179.7 mg/dL
+  2013-06-19 : Respiratory rate                         12.0 /min
+  2013-06-19 : Heart rate                               94.0 /min
+  2013-06-19 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 66.0 mm[Hg]
+           - Systolic Blood Pressure                  112.0 mm[Hg]
+  2013-06-19 : Body mass index (BMI) [Ratio]            30.4 kg/m2
+  2013-06-19 : Body Weight                              103.3 kg
+  2013-06-19 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2013-06-19 : Body Height                              184.5 cm
+  2012-06-13 : Total score [AUDIT-C]                    2.0 {score}
+  2012-06-13 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2012-06-13 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 86419 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  123 Goodwin Meadow Unit 8 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2012-06-13 : Tobacco smoking status                   Ex-smoker (finding) 
+  2012-06-13 : Platelet [Entitic mean volume] in Blood by Automated count 10.3 fL
+  2012-06-13 : Platelet distribution width [Entitic volume] in Blood by Automated count 361.4 fL
+  2012-06-13 : Platelets [#/volume] in Blood by Automated count 167.4 10*3/uL
+  2012-06-13 : Erythrocyte [DistWidth] in Blood by Automated count 43.2 fL
+  2012-06-13 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.4 g/dL
+  2012-06-13 : MCH [Entitic mass] by Automated count    29.8 pg
+  2012-06-13 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 90.7 fL
+  2012-06-13 : Hematocrit [Volume Fraction] of Blood by Automated count 43.9 %
+  2012-06-13 : Hemoglobin [Mass/volume] in Blood        17.0 g/dL
+  2012-06-13 : Erythrocytes [#/volume] in Blood by Automated count 5.3 10*6/uL
+  2012-06-13 : Leukocytes [#/volume] in Blood by Automated count 8.9 10*3/uL
+  2012-06-13 : Respiratory rate                         14.0 /min
+  2012-06-13 : Heart rate                               78.0 /min
+  2012-06-13 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  109.0 mm[Hg]
+  2012-06-13 : Body mass index (BMI) [Ratio]            30.0 kg/m2
+  2012-06-13 : Body Weight                              102.0 kg
+  2012-06-13 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2012-06-13 : Body Height                              184.5 cm
+  2011-06-08 : Total score [AUDIT-C]                    0.0 {score}
+  2011-06-08 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2011-06-08 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2011-06-08 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Utilities 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 86419 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  123 Goodwin Meadow Unit 8 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2011-06-08 : Tobacco smoking status                   Ex-smoker (finding) 
+  2011-06-08 : Respiratory rate                         16.0 /min
+  2011-06-08 : Heart rate                               89.0 /min
+  2011-06-08 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 72.0 mm[Hg]
+           - Systolic Blood Pressure                  112.0 mm[Hg]
+  2011-06-08 : Body mass index (BMI) [Ratio]            29.3 kg/m2
+  2011-06-08 : Body Weight                              99.9 kg
+  2011-06-08 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2011-06-08 : Body Height                              184.5 cm
+  2010-06-02 : Total score [DAST-10]                    2.0 {score}
+  2010-06-02 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2010-06-02 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2010-06-02 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Utilities 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 86419 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  123 Goodwin Meadow Unit 8 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2010-06-02 : Tobacco smoking status                   Ex-smoker (finding) 
+  2010-06-02 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 51.8 mg/dL
+  2010-06-02 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 137.8 mg/dL
+  2010-06-02 : Triglyceride [Mass/volume] in Serum or Plasma 100.2 mg/dL
+  2010-06-02 : Cholesterol [Mass/volume] in Serum or Plasma 209.7 mg/dL
+  2010-06-02 : Respiratory rate                         13.0 /min
+  2010-06-02 : Heart rate                               66.0 /min
+  2010-06-02 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 67.0 mm[Hg]
+           - Systolic Blood Pressure                  124.0 mm[Hg]
+  2010-06-02 : Body mass index (BMI) [Ratio]            28.7 kg/m2
+  2010-06-02 : Body Weight                              97.8 kg
+  2010-06-02 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2010-06-02 : Body Height                              184.5 cm
+  2009-05-27 : Total score [HARK]                       0.0 {score}
+  2009-05-27 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 86419 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Otherwise unemployed but not seeking work (ex: student, retired, disabled, unpaid primary care giver) 
+           - Highest level of education               More than high school 
+           - Address                                  123 Goodwin Meadow Unit 8 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2009-05-27 : Tobacco smoking status                   Ex-smoker (finding) 
+  2009-05-27 : Respiratory rate                         13.0 /min
+  2009-05-27 : Heart rate                               81.0 /min
+  2009-05-27 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  109.0 mm[Hg]
+  2009-05-27 : Body mass index (BMI) [Ratio]            28.1 kg/m2
+  2009-05-27 : Body Weight                              95.7 kg
+  2009-05-27 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2009-05-27 : Body Height                              184.5 cm
+  2008-05-21 : Total score [DAST-10]                    1.0 {score}
+  2008-05-21 : Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 21.0 {score}
+  2008-05-21 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 4.0 {score}
+  2008-05-21 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 86419 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  123 Goodwin Meadow Unit 8 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2008-05-21 : Tobacco smoking status                   Ex-smoker (finding) 
+  2008-05-21 : Respiratory rate                         15.0 /min
+  2008-05-21 : Heart rate                               79.0 /min
+  2008-05-21 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 71.0 mm[Hg]
+           - Systolic Blood Pressure                  113.0 mm[Hg]
+  2008-05-21 : Body mass index (BMI) [Ratio]            29.6 kg/m2
+  2008-05-21 : Body Weight                              100.7 kg
+  2008-05-21 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2008-05-21 : Body Height                              184.5 cm
+  2007-05-16 : Total score [AUDIT-C]                    2.0 {score}
+  2007-05-16 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2007-05-16 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Utilities 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 86419 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  123 Goodwin Meadow Unit 8 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2007-05-16 : Tobacco smoking status                   Ex-smoker (finding) 
+  2007-05-16 : Platelet [Entitic mean volume] in Blood by Automated count 10.9 fL
+  2007-05-16 : Platelet distribution width [Entitic volume] in Blood by Automated count 232.6 fL
+  2007-05-16 : Platelets [#/volume] in Blood by Automated count 174.6 10*3/uL
+  2007-05-16 : Erythrocyte [DistWidth] in Blood by Automated count 40.7 fL
+  2007-05-16 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.0 g/dL
+  2007-05-16 : MCH [Entitic mass] by Automated count    29.6 pg
+  2007-05-16 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 95.0 fL
+  2007-05-16 : Hematocrit [Volume Fraction] of Blood by Automated count 42.4 %
+  2007-05-16 : Hemoglobin [Mass/volume] in Blood        14.5 g/dL
+  2007-05-16 : Erythrocytes [#/volume] in Blood by Automated count 5.3 10*6/uL
+  2007-05-16 : Leukocytes [#/volume] in Blood by Automated count 4.2 10*3/uL
+  2007-05-16 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 60.1 mg/dL
+  2007-05-16 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 74.3 mg/dL
+  2007-05-16 : Triglyceride [Mass/volume] in Serum or Plasma 103.0 mg/dL
+  2007-05-16 : Cholesterol [Mass/volume] in Serum or Plasma 155.0 mg/dL
+  2007-05-16 : Respiratory rate                         14.0 /min
+  2007-05-16 : Heart rate                               80.0 /min
+  2007-05-16 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 67.0 mm[Hg]
+           - Systolic Blood Pressure                  106.0 mm[Hg]
+  2007-05-16 : Body mass index (BMI) [Ratio]            29.9 kg/m2
+  2007-05-16 : Body Weight                              101.8 kg
+  2007-05-16 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2007-05-16 : Body Height                              184.5 cm
+  2006-05-10 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2006-05-10 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 86419 /a
+           - Primary insurance                        None/uninsured 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  123 Goodwin Meadow Unit 8 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2006-05-10 : Tobacco smoking status                   Ex-smoker (finding) 
+  2006-05-10 : Respiratory rate                         15.0 /min
+  2006-05-10 : Heart rate                               76.0 /min
+  2006-05-10 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  114.0 mm[Hg]
+  2006-05-10 : Body mass index (BMI) [Ratio]            29.2 kg/m2
+  2006-05-10 : Body Weight                              99.5 kg
+  2006-05-10 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2006-05-10 : Body Height                              184.5 cm
+  2005-05-04 : Total score [DAST-10]                    1.0 {score}
+  2005-05-04 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2005-05-04 : Total score [HARK]                       0.0 {score}
+  2005-05-04 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 86419 /a
+           - Primary insurance                        None/uninsured 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  123 Goodwin Meadow Unit 8 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2005-05-04 : Tobacco smoking status                   Ex-smoker (finding) 
+  2005-05-04 : Respiratory rate                         12.0 /min
+  2005-05-04 : Heart rate                               62.0 /min
+  2005-05-04 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  107.0 mm[Hg]
+  2005-05-04 : Body mass index (BMI) [Ratio]            28.5 kg/m2
+  2005-05-04 : Body Weight                              97.1 kg
+  2005-05-04 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2005-05-04 : Body Height                              184.5 cm
+  2004-11-17 : Total score [AUDIT-C]                    1.0 {score}
+  2004-11-17 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2004-11-17 : Total score [HARK]                       0.0 {score}
+  2004-11-17 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 86419 /a
+           - Primary insurance                        None/uninsured 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  123 Goodwin Meadow Unit 8 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2004-11-17 : Tobacco smoking status                   Ex-smoker (finding) 
+  2004-11-17 : Respiratory rate                         14.0 /min
+  2004-11-17 : Heart rate                               73.0 /min
+  2004-11-17 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 65.0 mm[Hg]
+           - Systolic Blood Pressure                  117.0 mm[Hg]
+  2004-11-17 : Body mass index (BMI) [Ratio]            28.2 kg/m2
+  2004-11-17 : Body Weight                              96.0 kg
+  2004-11-17 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2004-11-17 : Body Height                              184.5 cm
+  2004-04-28 : Total score [DAST-10]                    1.0 {score}
+  2004-04-28 : Total score [HARK]                       0.0 {score}
+  2004-04-28 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 13.0 {score}
+  2004-04-28 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 86419 /a
+           - Primary insurance                        None/uninsured 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  123 Goodwin Meadow Unit 8 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2004-04-28 : Tobacco smoking status                   Ex-smoker (finding) 
+  2004-04-28 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 63.4 mg/dL
+  2004-04-28 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 133.1 mg/dL
+  2004-04-28 : Triglyceride [Mass/volume] in Serum or Plasma 124.4 mg/dL
+  2004-04-28 : Cholesterol [Mass/volume] in Serum or Plasma 221.4 mg/dL
+  2004-04-28 : Respiratory rate                         14.0 /min
+  2004-04-28 : Heart rate                               98.0 /min
+  2004-04-28 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 72.0 mm[Hg]
+           - Systolic Blood Pressure                  111.0 mm[Hg]
+  2004-04-28 : Body mass index (BMI) [Ratio]            27.8 kg/m2
+  2004-04-28 : Body Weight                              94.7 kg
+  2004-04-28 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2004-04-28 : Body Height                              184.5 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2013-06-19 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2013-06-19 : Assessment of substance use (procedure)
+  2013-06-19 : Depression screening (procedure)
+  2013-06-19 : Depression screening (procedure)
+  2013-06-19 : Assessment of health and social care needs (procedure)
+  2012-06-13 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2012-06-13 : Assessment of substance use (procedure)
+  2012-06-13 : Assessment of anxiety (procedure)
+  2012-06-13 : Assessment of health and social care needs (procedure)
+  2012-06-13 : Medication reconciliation (procedure)
+  2011-06-22 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2011-06-22 : Restoration of tooth with coverage of all cusps using dental filling material (procedure) for Fractured dental filling (finding)
+  2011-06-22 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2011-06-22 : Dental plain X-ray bitewing (procedure)
+  2011-06-22 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2011-06-22 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2011-06-22 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2011-06-22 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2011-06-08 : Patient referral for dental care (procedure)
+  2011-06-08 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2011-06-08 : Assessment of substance use (procedure)
+  2011-06-08 : Depression screening (procedure)
+  2011-06-08 : Depression screening (procedure)
+  2011-06-08 : Assessment of anxiety (procedure)
+  2011-06-08 : Assessment of health and social care needs (procedure)
+  2011-06-08 : Medication reconciliation (procedure)
+  2011-03-28 : Transthoracic echocardiography (procedure)
+  2011-03-28 : Referral for echocardiography (procedure) for Aortic valve regurgitation (disorder)
+  2010-06-02 : Screening for drug abuse (procedure)
+  2010-06-02 : Assessment of substance use (procedure)
+  2010-06-02 : Depression screening (procedure)
+  2010-06-02 : Depression screening (procedure)
+  2010-06-02 : Assessment of anxiety (procedure)
+  2010-06-02 : Assessment of health and social care needs (procedure)
+  2010-06-02 : Medication reconciliation (procedure)
+  2009-09-05 : Transthoracic echocardiography (procedure)
+  2009-09-05 : Referral for echocardiography (procedure) for Aortic valve regurgitation (disorder)
+  2009-05-27 : Screening for domestic abuse (procedure)
+  2009-05-27 : Assessment of health and social care needs (procedure)
+  2009-05-27 : Medication reconciliation (procedure)
+  2008-06-13 : Transthoracic echocardiography (procedure)
+  2008-06-13 : Referral for echocardiography (procedure) for Aortic valve regurgitation (disorder)
+  2008-06-04 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2008-06-04 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2008-06-04 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2008-06-04 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2008-06-04 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2008-06-04 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2008-06-04 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2008-05-21 : Patient referral for dental care (procedure)
+  2008-05-21 : Screening for drug abuse (procedure)
+  2008-05-21 : Assessment of substance use (procedure)
+  2008-05-21 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2008-05-21 : Depression screening (procedure)
+  2008-05-21 : Depression screening (procedure)
+  2008-05-21 : Assessment of health and social care needs (procedure)
+  2007-08-04 : Transthoracic echocardiography (procedure)
+  2007-08-04 : Referral for echocardiography (procedure) for Aortic valve regurgitation (disorder)
+  2007-05-16 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2007-05-16 : Assessment of substance use (procedure)
+  2007-05-16 : Depression screening (procedure)
+  2007-05-16 : Depression screening (procedure)
+  2007-05-16 : Assessment of health and social care needs (procedure)
+  2007-05-16 : Medication reconciliation (procedure)
+  2006-07-14 : Transthoracic echocardiography (procedure)
+  2006-07-14 : Referral for echocardiography (procedure) for Aortic valve regurgitation (disorder)
+  2006-05-10 : Depression screening (procedure)
+  2006-05-10 : Depression screening (procedure)
+  2006-05-10 : Assessment of health and social care needs (procedure)
+  2006-05-10 : Medication reconciliation (procedure)
+  2005-05-04 : Screening for drug abuse (procedure)
+  2005-05-04 : Assessment of substance use (procedure)
+  2005-05-04 : Depression screening (procedure)
+  2005-05-04 : Depression screening (procedure)
+  2005-05-04 : Screening for domestic abuse (procedure)
+  2005-05-04 : Assessment of health and social care needs (procedure)
+  2004-11-17 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2004-11-17 : Assessment of substance use (procedure)
+  2004-11-17 : Depression screening (procedure)
+  2004-11-17 : Depression screening (procedure)
+  2004-11-17 : Screening for domestic abuse (procedure)
+  2004-11-17 : Assessment of health and social care needs (procedure)
+  2004-11-17 : Medication reconciliation (procedure)
+  2004-10-08 : Transthoracic echocardiography (procedure)
+  2004-10-08 : Referral for echocardiography (procedure) for Aortic valve regurgitation (disorder)
+  2004-04-28 : Screening for drug abuse (procedure)
+  2004-04-28 : Assessment of substance use (procedure)
+  2004-04-28 : Screening for domestic abuse (procedure)
+  2004-04-28 : Assessment of anxiety (procedure)
+  2004-04-28 : Assessment of health and social care needs (procedure)
+  2003-12-07 : Transthoracic echocardiography (procedure)
+  2003-12-07 : Referral for echocardiography (procedure) for Aortic valve regurgitation (disorder)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2013-06-19 : Influenza, split virus, trivalent, PF
+  2012-06-13 : Influenza, split virus, trivalent, PF
+  2011-06-08 : Influenza, split virus, trivalent, PF
+  2010-06-02 : Influenza, split virus, trivalent, PF
+  2009-05-27 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2009-05-27 : Influenza, split virus, trivalent, PF
+  2009-05-27 : zoster vaccine, live
+  2008-05-21 : Influenza, split virus, trivalent, PF
+  2008-05-21 : zoster vaccine, live
+  2007-05-16 : Influenza, split virus, trivalent, PF
+  2006-05-10 : Influenza, split virus, trivalent, PF
+  2004-11-17 : Influenza, split virus, trivalent, PF
+  2004-04-28 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2013-11-13 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC : Encounter for Concussion injury of brain (disorder)
+2013-11-03 (Dr. Jody426 Bernhard322) : Encounter at ELAINE CENTER AT HADLEY : Encounter for Concussion injury of brain (disorder)
+2013-06-19 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+2012-06-13 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+2011-06-22 (Dr. Saundra460 Kuphal363) : Encounter at COOLEY DICKINSON HOSPITAL INC : Encounter for Patient referral for dental care (procedure)
+2011-06-08 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+2011-03-28 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Aortic valve regurgitation (disorder)
+2010-06-02 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+2009-09-05 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Aortic valve regurgitation (disorder)
+2009-06-10 (Dr. Saundra460 Kuphal363) : Encounter at COOLEY DICKINSON HOSPITAL INC : Encounter for Viral sinusitis (disorder)
+2009-05-27 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+2008-06-13 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Aortic valve regurgitation (disorder)
+2008-06-04 (Dr. Saundra460 Kuphal363) : Encounter at COOLEY DICKINSON HOSPITAL INC : Encounter for Patient referral for dental care (procedure)
+2008-05-21 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+2008-01-09 (Dr. Jody426 Bernhard322) : Encounter at ELAINE CENTER AT HADLEY : Encounter for Sprain (morphologic abnormality)
+2007-08-04 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Aortic valve regurgitation (disorder)
+2007-05-16 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+2006-07-14 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Aortic valve regurgitation (disorder)
+2006-05-10 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+2005-05-04 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+2004-11-17 (Dr. Saundra460 Kuphal363) : Encounter at COOLEY DICKINSON HOSPITAL INC
+2004-11-08 (Dr. Saundra460 Kuphal363) : Encounter at COOLEY DICKINSON HOSPITAL INC : Encounter for Acute bronchitis (disorder)
+2004-10-08 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Aortic valve regurgitation (disorder)
+2004-04-28 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+2003-12-07 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Aortic valve regurgitation (disorder)
+2003-05-07 (Dr. Saundra460 Kuphal363) : Encounter at COOLEY DICKINSON HOSPITAL INC : Encounter for Patient referral for dental care (procedure)
+2003-04-23 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+2002-04-17 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+1995-03-08 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+1976-02-11 (Dr. Sammie902 Hermann103) : Encounter at PARADIGM HEALTHCARE, PC
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2011-06-22 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2011-03-28 : Ultrasound, Heart structure (body structure)
+  2009-09-05 : Ultrasound, Heart structure (body structure)
+  2008-06-13 : Ultrasound, Heart structure (body structure)
+  2007-08-04 : Ultrasound, Heart structure (body structure)
+  2006-07-14 : Ultrasound, Heart structure (body structure)
+  2004-10-08 : Ultrasound, Heart structure (body structure)
+  2003-12-07 : Ultrasound, Heart structure (body structure)
+--------------------------------------------------------------------------------

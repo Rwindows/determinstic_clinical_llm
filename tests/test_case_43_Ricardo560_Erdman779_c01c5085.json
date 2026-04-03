@@ -1,0 +1,295 @@
+{
+  "test_case_id": "Ricardo560_Erdman779_c01c5085",
+  "patient_id": "Ricardo560_Erdman779_c01c5085-67d3-8ff1-0625-cececfffbef4",
+  "anchor_encounter_ref": "urn:uuid:c01c5085-67d3-8ff1-b275-c5d48fe32573",
+  "anchor_date": "2025-10-31",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:44:15.204627",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "c01c5085-67d3-8ff1-4eb7-a6020540c2ae",
+        "patient_ref": "urn:uuid:c01c5085-67d3-8ff1-0625-cececfffbef4",
+        "encounter_ref": "urn:uuid:c01c5085-67d3-8ff1-b275-c5d48fe32573",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 180,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-31T06:37:22-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-2575-ff8322a8567e",
+        "patient_ref": "urn:uuid:c01c5085-67d3-8ff1-0625-cececfffbef4",
+        "encounter_ref": "urn:uuid:c01c5085-67d3-8ff1-b275-c5d48fe32573",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 3,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-31T06:37:22-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-c350-99fcadbec062",
+        "patient_ref": "urn:uuid:c01c5085-67d3-8ff1-0625-cececfffbef4",
+        "encounter_ref": "urn:uuid:c01c5085-67d3-8ff1-b275-c5d48fe32573",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 95.7,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-31T06:37:22-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-2ec0-989d338b527b",
+        "patient_ref": "urn:uuid:c01c5085-67d3-8ff1-0625-cececfffbef4",
+        "encounter_ref": "urn:uuid:c01c5085-67d3-8ff1-b275-c5d48fe32573",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 29.54,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-10-31T06:37:22-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-f202-10513e9a2cd7",
+        "patient_ref": "urn:uuid:c01c5085-67d3-8ff1-0625-cececfffbef4",
+        "encounter_ref": "urn:uuid:c01c5085-67d3-8ff1-b275-c5d48fe32573",
+        "loinc_code": "59576-9",
+        "display": "Body mass index (BMI) [Percentile] Per age and sex",
+        "value": 94.574,
+        "unit": "%",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-31T06:37:22-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-402c-8fa824c05489",
+        "patient_ref": "urn:uuid:c01c5085-67d3-8ff1-0625-cececfffbef4",
+        "encounter_ref": "urn:uuid:c01c5085-67d3-8ff1-b275-c5d48fe32573",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 61,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-10-31T06:37:22-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-d9d8-9be73640a290",
+        "patient_ref": "urn:uuid:c01c5085-67d3-8ff1-0625-cececfffbef4",
+        "encounter_ref": "urn:uuid:c01c5085-67d3-8ff1-b275-c5d48fe32573",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 15,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-10-31T06:37:22-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-e23f-a8ef97f5a221",
+        "patient_ref": "urn:uuid:c01c5085-67d3-8ff1-0625-cececfffbef4",
+        "encounter_ref": "urn:uuid:c01c5085-67d3-8ff1-b275-c5d48fe32573",
+        "loinc_code": "76504-0",
+        "display": "Total score [HARK]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-31T07:49:43-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-0979-f4dda0efe6ff",
+        "patient_ref": "urn:uuid:c01c5085-67d3-8ff1-0625-cececfffbef4",
+        "encounter_ref": "urn:uuid:c01c5085-67d3-8ff1-b275-c5d48fe32573",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-31T08:28:08-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-4443-a21150756be2",
+        "patient_ref": "urn:uuid:c01c5085-67d3-8ff1-0625-cececfffbef4",
+        "encounter_ref": "urn:uuid:c01c5085-67d3-8ff1-b275-c5d48fe32573",
+        "loinc_code": "75626-2",
+        "display": "Total score [AUDIT-C]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-31T09:06:26-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "c01c5085-67d3-8ff1-6560-9af1d585645b",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "2024-10-25"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-bf5f-766e49874e76",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2025-10-31"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-1f3b-434745430935",
+        "snomed_code": "423315002",
+        "display": "Limited social contact (finding)",
+        "onset": "2025-10-31"
+      },
+      {
+        "resource_id": "c01c5085-67d3-8ff1-4b9b-a9af6d11fe35",
+        "snomed_code": "73595000",
+        "display": "Stress (finding)",
+        "onset": "2025-10-31"
+      }
+    ],
+    "medications": []
+  },
+  "input": {
+    "observation_count": 10,
+    "condition_count": 4,
+    "medication_count": 0,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           180.00 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            3.00 {score}                           \nBody Weight                              29463-7           95.70 kg                                \nBody mass index (BMI) [Ratio]            39156-5           29.54 kg/m2        18.5-24.9            H\nBody mass index (BMI) [Percentile] Per age and sex 59576-9           94.57 %                                 \nHeart rate                               8867-4            61.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N\nTotal score [HARK]                       76504-0            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            2.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            0.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was evaluated and discharged on 2025-10-31. The active diagnoses include: received higher education, full-time employment, limited social contact, and stress. During the encounter, the patient's height was measured at 180.00 cm. The pain severity was reported as 3.00 on a 0-10 verbal numeric rating scale. The patient's weight was recorded at 95.70 kg, resulting in a body mass index (BMI) of 29.54 kg/m2, which is interpreted as elevated, as it exceeds the normal reference range of 18.5-24.9 kg/m2. The BMI percentile for age and sex was noted to be 94.57%. Vital signs were stable, with a heart rate of 61.00 beats per minute, which is within the normal range of 60.0-100.0 beats per minute, and a respiratory rate of 15.00 breaths per minute, also within the normal range of 12.0-20.0 breaths per minute. The total score on the HARK assessment was 0.00, indicating no reported history of abuse. The Patient Health Questionnaire 2 item (PHQ-2) total score was 2.00, suggesting mild depressive symptoms. The total score on the AUDIT-C was 0.00, indicating no alcohol use disorder symptoms. No current medications were documented at the time of discharge. The patient is advised to follow up with their primary care provider for ongoing management of their conditions and to address any concerns regarding their mental health and social interactions.",
+    "word_count": 219,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 180.0,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 3.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 95.7,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 29.54,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Percentile] Per age and sex",
+          "value": 94.57,
+          "unit": "%",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 61.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 15.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [HARK]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [AUDIT-C]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Full-time employment"
+        },
+        {
+          "name": "Limited social contact"
+        },
+        {
+          "name": "Stress"
+        }
+      ],
+      "medications": []
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Received higher education (SNOMED: 224299000)\n- Full-time employment (SNOMED: 160903007)\n- Limited social contact (SNOMED: 423315002)\n- Stress (SNOMED: 73595000)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-10-31):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           180.00 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            3.00 {score}                           \nBody Weight                              29463-7           95.70 kg                                \nBody mass index (BMI) [Ratio]            39156-5           29.54 kg/m2        18.5-24.9            H\nBody mass index (BMI) [Percentile] Per age and sex 59576-9           94.57 %                                 \nHeart rate                               8867-4            61.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N\nTotal score [HARK]                       76504-0            0.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            2.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            0.00 {score}                           \n\nCURRENT MEDICATIONS:\nNone documented\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

@@ -1,0 +1,980 @@
+{
+  "test_case_id": "Hayley136_Nicolas769_cc5a8d36",
+  "patient_id": "Hayley136_Nicolas769_cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+  "anchor_encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+  "anchor_date": "2026-01-07",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:43:36.236472",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-cff5-93092b37eeb0",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "2345-7",
+        "display": "Glucose [Mass/volume] in Serum or Plasma",
+        "value": 98.73,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-1d90-37a07ea72c1f",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "3094-0",
+        "display": "Urea nitrogen [Mass/volume] in Serum or Plasma",
+        "value": 17.79,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 7.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-9893-cd6ebe7c7bf6",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "2160-0",
+        "display": "Creatinine [Mass/volume] in Serum or Plasma",
+        "value": 1.6322,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.6,
+          "high": 1.2
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-2783-76f7f899a8f7",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "17861-6",
+        "display": "Calcium [Mass/volume] in Serum or Plasma",
+        "value": 9.72,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 8.5,
+          "high": 10.5
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-69d4-990ba79c3842",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "2951-2",
+        "display": "Sodium [Moles/volume] in Serum or Plasma",
+        "value": 140.13,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": 136.0,
+          "high": 145.0
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-7b7f-728166ebb5c0",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "2823-3",
+        "display": "Potassium [Moles/volume] in Serum or Plasma",
+        "value": 4.39,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": 3.5,
+          "high": 5.0
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-f6d1-bc906ddd8405",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "2075-0",
+        "display": "Chloride [Moles/volume] in Serum or Plasma",
+        "value": 105.71,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": 98.0,
+          "high": 107.0
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-05ef-f35407805760",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "2028-9",
+        "display": "Carbon dioxide, total [Moles/volume] in Serum or Plasma",
+        "value": 25.5,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-843f-b7ed64de0f6a",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "33914-3",
+        "display": "Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M",
+        "value": 140.74,
+        "unit": "mL/min/{1.73_m2}",
+        "reference_range": {
+          "low": 60.0,
+          "high": 999.0
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-65bb-0eed0c9820ab",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "5792-7",
+        "display": "Glucose [Mass/volume] in Urine by Test strip",
+        "value": 0.62507,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-67bf-86dccf84568e",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "20505-4",
+        "display": "Bilirubin.total [Mass/volume] in Urine by Test strip",
+        "value": 1.0689,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-5d17-5040764dbee9",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "5797-6",
+        "display": "Ketones [Mass/volume] in Urine by Test strip",
+        "value": 11.873,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-8ae7-0150de4fe509",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "5811-5",
+        "display": "Specific gravity of Urine by Test strip",
+        "value": 1.032,
+        "unit": "{nominal}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-1f0b-4caec47ac3e2",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "5803-2",
+        "display": "pH of Urine by Test strip",
+        "value": 5.4933,
+        "unit": "pH",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-2b14-949eaca850d0",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "5804-0",
+        "display": "Protein [Mass/volume] in Urine by Test strip",
+        "value": 106.33,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-36d2-41dac5e10228",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "4548-4",
+        "display": "Hemoglobin A1c/Hemoglobin.total in Blood",
+        "value": 3.03,
+        "unit": "%",
+        "reference_range": {
+          "low": 0.0,
+          "high": 5.7
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-c875-b712ab23a2af",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "2339-0",
+        "display": "Glucose [Mass/volume] in Blood",
+        "value": 98.73,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 70.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-b68a-2541b4f4567e",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "6299-2",
+        "display": "Urea nitrogen [Mass/volume] in Blood",
+        "value": 17.79,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-cdbf-e379caed549d",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "38483-4",
+        "display": "Creatinine [Mass/volume] in Blood",
+        "value": 0.85,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-72b2-5d6af82e65d9",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "49765-1",
+        "display": "Calcium [Mass/volume] in Blood",
+        "value": 9.72,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-7f6b-530303f4d426",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "2947-0",
+        "display": "Sodium [Moles/volume] in Blood",
+        "value": 140.13,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": 136.0,
+          "high": 145.0
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-c92e-ec33e95cf070",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "6298-4",
+        "display": "Potassium [Moles/volume] in Blood",
+        "value": 4.39,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-8441-bc1eaf581103",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "2069-3",
+        "display": "Chloride [Moles/volume] in Blood",
+        "value": 105.71,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-9d6b-935e903e00b4",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "20565-8",
+        "display": "Carbon dioxide, total [Moles/volume] in Blood",
+        "value": 25.5,
+        "unit": "mmol/L",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "laboratory"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-0675-649c10f17089",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 160.1,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-6027-e0947dd23da6",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-77a4-b6df4e918486",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 72.7,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-869f-86801c256c98",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 28.38,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-2596-b70aa44172e8",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 62,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-ba4b-c483e4d5c26d",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 15,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2026-01-07T07:25:49-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-7788-cad774a5e6a2",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T08:24:02-05:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-f9e8-427563df1204",
+        "patient_ref": "urn:uuid:cc5a8d36-3d4e-e4af-f962-814ee0f4c892",
+        "encounter_ref": "urn:uuid:cc5a8d36-3d4e-e4af-1977-fd81e44a9fe6",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-07T09:02:18-05:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-8345-9a5b7009c8c2",
+        "snomed_code": "224295006",
+        "display": "Only received primary school education (finding)",
+        "onset": "1970-10-21"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-b23d-63fd9d4b4350",
+        "snomed_code": "714628002",
+        "display": "Prediabetes (finding)",
+        "onset": "1983-11-09"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-304e-05f316491a6e",
+        "snomed_code": "271737000",
+        "display": "Anemia (disorder)",
+        "onset": "1986-11-12"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-f144-cec26173c4b8",
+        "snomed_code": "91302008",
+        "display": "Sepsis (disorder)",
+        "onset": "1991-10-02"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-75d5-36d82dc5ba7c",
+        "snomed_code": "59621000",
+        "display": "Essential hypertension (disorder)",
+        "onset": "1992-09-02"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-1c79-9f372d78e2e4",
+        "snomed_code": "162864005",
+        "display": "Body mass index 30+ - obesity (finding)",
+        "onset": "1993-09-08"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-b681-13792531800a",
+        "snomed_code": "237602007",
+        "display": "Metabolic syndrome X (disorder)",
+        "onset": "2004-11-10"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-b52d-146f639f900f",
+        "snomed_code": "239872002",
+        "display": "Osteoarthritis of hip (disorder)",
+        "onset": "2012-07-30"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-7363-d65ccd0cac2d",
+        "snomed_code": "82423001",
+        "display": "Chronic pain (finding)",
+        "onset": "2014-01-31"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-e80c-26b9bbd68f02",
+        "snomed_code": "1121000119107",
+        "display": "Chronic neck pain (finding)",
+        "onset": "2014-01-31"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-3e20-39d6068e2001",
+        "snomed_code": "60234000",
+        "display": "Aortic valve regurgitation (disorder)",
+        "onset": "2015-08-12"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-a981-6b3c838bfc17",
+        "snomed_code": "26929004",
+        "display": "Alzheimer's disease (disorder)",
+        "onset": "2022-02-16"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-7d09-8cd46617b16f",
+        "snomed_code": "1231000119100",
+        "display": "History of aortic valve replacement (situation)",
+        "onset": "2022-06-26"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-6ad8-cae9cf4a82f0",
+        "snomed_code": "431855005",
+        "display": "Chronic kidney disease stage 1 (disorder)",
+        "onset": "2025-09-10"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-af92-38fb350efa10",
+        "snomed_code": "127013003",
+        "display": "Disorder of kidney due to diabetes mellitus (disorder)",
+        "onset": "2025-09-10"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-5cb5-d41f5483247c",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2025-11-05"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-8df9-d6dd76250a76",
+        "snomed_code": "423315002",
+        "display": "Limited social contact (finding)",
+        "onset": "2026-01-07"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-e15b-f0eaf9aed0d5",
+        "snomed_code": "73595000",
+        "display": "Stress (finding)",
+        "onset": "2026-01-07"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-c407-ea0e0383f872",
+        "rxnorm_code": "1599803",
+        "display": "24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule",
+        "authored_on": "2023-09-11"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-4010-d0d390d49932",
+        "rxnorm_code": "106892",
+        "display": "insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]",
+        "authored_on": "2026-01-07"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-70e2-26d4d0b190ef",
+        "rxnorm_code": "310798",
+        "display": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "authored_on": "2026-01-07"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-537c-4e00a724845c",
+        "rxnorm_code": "206905",
+        "display": "Ibuprofen 400 MG Oral Tablet [Ibu]",
+        "authored_on": "2026-01-07"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-4b22-2443acdce084",
+        "rxnorm_code": "314076",
+        "display": "lisinopril 10 MG Oral Tablet",
+        "authored_on": "2026-01-07"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-c5b3-6e190be28fa8",
+        "rxnorm_code": "2563431",
+        "display": "aspirin 81 MG Oral Capsule [Vazalore]",
+        "authored_on": "2026-01-07"
+      },
+      {
+        "resource_id": "cc5a8d36-3d4e-e4af-df51-6d6acc088697",
+        "rxnorm_code": "308136",
+        "display": "amLODIPine 2.5 MG Oral Tablet",
+        "authored_on": "2026-01-07"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 32,
+    "condition_count": 18,
+    "medication_count": 7,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nGlucose [Mass/volume] in Serum or Plasma 2345-7            98.73 mg/dL                             \nUrea nitrogen [Mass/volume] in Serum or Plasma 3094-0            17.79 mg/dL        7.0-20.0             N\nCreatinine [Mass/volume] in Serum or Plasma 2160-0             1.63 mg/dL        0.6-1.2              H\nCalcium [Mass/volume] in Serum or Plasma 17861-6            9.72 mg/dL        8.5-10.5             N\nSodium [Moles/volume] in Serum or Plasma 2951-2           140.13 mmol/L       136.0-145.0          N\nPotassium [Moles/volume] in Serum or Plasma 2823-3             4.39 mmol/L       3.5-5.0              N\nChloride [Moles/volume] in Serum or Plasma 2075-0           105.71 mmol/L       98.0-107.0           N\nCarbon dioxide, total [Moles/volume] in Serum or Plasma 2028-9            25.50 mmol/L                            \nGlomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 33914-3          140.74 mL/min/{1.73_m2} 60.0-999.0           N\nGlucose [Mass/volume] in Urine by Test strip 5792-7             0.63 mg/dL                             \nBilirubin.total [Mass/volume] in Urine by Test strip 20505-4            1.07 mg/dL                             \nKetones [Mass/volume] in Urine by Test strip 5797-6            11.87 mg/dL                             \nSpecific gravity of Urine by Test strip  5811-5             1.03 {nominal}                         \npH of Urine by Test strip                5803-2             5.49 pH                                \nProtein [Mass/volume] in Urine by Test strip 5804-0           106.33 mg/dL                             \nHemoglobin A1c/Hemoglobin.total in Blood 4548-4             3.03 %            0.0-5.7              N\nGlucose [Mass/volume] in Blood           2339-0            98.73 mg/dL        70.0-100.0           N\nUrea nitrogen [Mass/volume] in Blood     6299-2            17.79 mg/dL                             \nCreatinine [Mass/volume] in Blood        38483-4            0.85 mg/dL                             \nCalcium [Mass/volume] in Blood           49765-1            9.72 mg/dL                             \nSodium [Moles/volume] in Blood           2947-0           140.13 mmol/L       136.0-145.0          N\nPotassium [Moles/volume] in Blood        6298-4             4.39 mmol/L                            \nChloride [Moles/volume] in Blood         2069-3           105.71 mmol/L                            \nCarbon dioxide, total [Moles/volume] in Blood 20565-8           25.50 mmol/L                            \nBody Height                              8302-2           160.10 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            1.00 {score}                           \nBody Weight                              29463-7           72.70 kg                                \nBody mass index (BMI) [Ratio]            39156-5           28.38 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            62.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            2.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            1.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following a comprehensive evaluation and management of multiple chronic conditions. The active diagnoses include: only received primary school education, prediabetes, anemia, sepsis, essential hypertension, body mass index 30+ - obesity, metabolic syndrome X, osteoarthritis of the hip, chronic pain, chronic neck pain, aortic valve regurgitation, Alzheimer's disease, history of aortic valve replacement, chronic kidney disease stage 1, disorder of kidney due to diabetes mellitus, full-time employment, limited social contact, and stress. \n\nLaboratory results indicated the following: \n- Glucose in serum or plasma was 98.73 mg/dL, interpreted as normal. \n- Urea nitrogen in serum or plasma was 17.79 mg/dL, interpreted as normal. \n- Creatinine in serum or plasma was 1.63 mg/dL, interpreted as elevated. \n- Calcium in serum or plasma was 9.72 mg/dL, interpreted as normal. \n- Sodium in serum or plasma was 140.13 mmol/L, interpreted as normal. \n- Potassium in serum or plasma was 4.39 mmol/L, interpreted as normal. \n- Chloride in serum or plasma was 105.71 mmol/L, interpreted as normal. \n- Carbon dioxide, total in serum or plasma was 25.50 mmol/L, interpreted as normal. \n- Glomerular filtration rate was 140.74 mL/min/1.73 m2, interpreted as normal. \n- Glucose in urine by test strip was 0.63 mg/dL. \n- Bilirubin total in urine by test strip was 1.07 mg/dL. \n- Ketones in urine by test strip were 11.87 mg/dL. \n- Specific gravity of urine by test strip was 1.03. \n- pH of urine by test strip was 5.49. \n- Protein in urine by test strip was 106.33 mg/dL. \n- Hemoglobin A1c was 3.03%, interpreted as normal. \n- Glucose in blood was 98.73 mg/dL, interpreted as normal. \n- Urea nitrogen in blood was 17.79 mg/dL. \n- Creatinine in blood was 0.85 mg/dL. \n- Calcium in blood was 9.72 mg/dL. \n- Sodium in blood was 140.13 mmol/L, interpreted as normal. \n- Potassium in blood was 4.39 mmol/L. \n- Chloride in blood was 105.71 mmol/L. \n- Carbon dioxide, total in blood was 25.50 mmol/L. \n- Body height was 160.10 cm. \n- Pain severity was reported as 1.00 on a scale of 0-10. \n- Body weight was 72.70 kg. \n- Body mass index (BMI) was 28.38 kg/m2, interpreted as elevated. \n- Heart rate was 62.00 /min, interpreted as normal. \n- Respiratory rate was 15.00 /min, interpreted as normal. \n- Generalized anxiety disorder 7 item (GAD-7) total score was 2.00. \n- Patient Health Questionnaire 2 item (PHQ-2) total score was 1.00. \n\nThe patient was prescribed the following medications at discharge: 24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule, insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin], Hydrochlorothiazide 25 MG Oral Tablet, Ibuprofen 400 MG Oral Tablet [Ibu], lisinopril 10 MG Oral Tablet, aspirin 81 MG Oral Capsule [Vazalore], and amLODIPine 2.5 MG Oral Tablet. The patient is advised to follow up with their primary care physician for ongoing management of their chronic conditions and to monitor their laboratory values closely.",
+    "word_count": 490,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Glucose [Mass/volume] in Serum or Plasma",
+          "value": 98.73,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Urea nitrogen [Mass/volume] in Serum or Plasma",
+          "value": 17.79,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Creatinine [Mass/volume] in Serum or Plasma",
+          "value": 1.63,
+          "unit": "mg/dL",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Calcium [Mass/volume] in Serum or Plasma",
+          "value": 9.72,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Sodium [Moles/volume] in Serum or Plasma",
+          "value": 140.13,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Potassium [Moles/volume] in Serum or Plasma",
+          "value": 4.39,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Chloride [Moles/volume] in Serum or Plasma",
+          "value": 105.71,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Carbon dioxide, total [Moles/volume] in Serum or Plasma",
+          "value": 25.5,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M",
+          "value": 140.74,
+          "unit": "mL/min/{1.73_m2}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Glucose [Mass/volume] in Urine by Test strip",
+          "value": 0.63,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Bilirubin.total [Mass/volume] in Urine by Test strip",
+          "value": 1.07,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Ketones [Mass/volume] in Urine by Test strip",
+          "value": 11.87,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Specific gravity of Urine by Test strip",
+          "value": 1.03,
+          "unit": "{nominal}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "pH of Urine by Test strip",
+          "value": 5.49,
+          "unit": "pH",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Protein [Mass/volume] in Urine by Test strip",
+          "value": 106.33,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Hemoglobin A1c/Hemoglobin.total in Blood",
+          "value": 3.03,
+          "unit": "%",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Glucose [Mass/volume] in Blood",
+          "value": 98.73,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Urea nitrogen [Mass/volume] in Blood",
+          "value": 17.79,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Creatinine [Mass/volume] in Blood",
+          "value": 0.85,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Calcium [Mass/volume] in Blood",
+          "value": 9.72,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Sodium [Moles/volume] in Blood",
+          "value": 140.13,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Potassium [Moles/volume] in Blood",
+          "value": 4.39,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Chloride [Moles/volume] in Blood",
+          "value": 105.71,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Carbon dioxide, total [Moles/volume] in Blood",
+          "value": 25.5,
+          "unit": "mmol/L",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Height",
+          "value": 160.1,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 72.7,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 28.38,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 62.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 15.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Only received primary school education"
+        },
+        {
+          "name": "Prediabetes"
+        },
+        {
+          "name": "Anemia"
+        },
+        {
+          "name": "Sepsis"
+        },
+        {
+          "name": "Essential hypertension"
+        },
+        {
+          "name": "Body mass index 30+ - obesity"
+        },
+        {
+          "name": "Metabolic syndrome X"
+        },
+        {
+          "name": "Osteoarthritis of hip"
+        },
+        {
+          "name": "Chronic pain"
+        },
+        {
+          "name": "Chronic neck pain"
+        },
+        {
+          "name": "Aortic valve regurgitation"
+        },
+        {
+          "name": "Alzheimer's disease"
+        },
+        {
+          "name": "History of aortic valve replacement"
+        },
+        {
+          "name": "Chronic kidney disease stage 1"
+        },
+        {
+          "name": "Disorder of kidney due to diabetes mellitus"
+        },
+        {
+          "name": "Full-time employment"
+        },
+        {
+          "name": "Limited social contact"
+        },
+        {
+          "name": "Stress"
+        }
+      ],
+      "medications": [
+        {
+          "name": "24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule"
+        },
+        {
+          "name": "insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]"
+        },
+        {
+          "name": "Hydrochlorothiazide 25 MG Oral Tablet"
+        },
+        {
+          "name": "Ibuprofen 400 MG Oral Tablet [Ibu]"
+        },
+        {
+          "name": "lisinopril 10 MG Oral Tablet"
+        },
+        {
+          "name": "aspirin 81 MG Oral Capsule [Vazalore]"
+        },
+        {
+          "name": "amLODIPine 2.5 MG Oral Tablet"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Only received primary school education (SNOMED: 224295006)\n- Prediabetes (SNOMED: 714628002)\n- Anemia (SNOMED: 271737000)\n- Sepsis (SNOMED: 91302008)\n- Essential hypertension (SNOMED: 59621000)\n- Body mass index 30+ - obesity (SNOMED: 162864005)\n- Metabolic syndrome X (SNOMED: 237602007)\n- Osteoarthritis of hip (SNOMED: 239872002)\n- Chronic pain (SNOMED: 82423001)\n- Chronic neck pain (SNOMED: 1121000119107)\n- Aortic valve regurgitation (SNOMED: 60234000)\n- Alzheimer's disease (SNOMED: 26929004)\n- History of aortic valve replacement (SNOMED: 1231000119100)\n- Chronic kidney disease stage 1 (SNOMED: 431855005)\n- Disorder of kidney due to diabetes mellitus (SNOMED: 127013003)\n- Full-time employment (SNOMED: 160903007)\n- Limited social contact (SNOMED: 423315002)\n- Stress (SNOMED: 73595000)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2026-01-07):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nGlucose [Mass/volume] in Serum or Plasma 2345-7            98.73 mg/dL                             \nUrea nitrogen [Mass/volume] in Serum or Plasma 3094-0            17.79 mg/dL        7.0-20.0             N\nCreatinine [Mass/volume] in Serum or Plasma 2160-0             1.63 mg/dL        0.6-1.2              H\nCalcium [Mass/volume] in Serum or Plasma 17861-6            9.72 mg/dL        8.5-10.5             N\nSodium [Moles/volume] in Serum or Plasma 2951-2           140.13 mmol/L       136.0-145.0          N\nPotassium [Moles/volume] in Serum or Plasma 2823-3             4.39 mmol/L       3.5-5.0              N\nChloride [Moles/volume] in Serum or Plasma 2075-0           105.71 mmol/L       98.0-107.0           N\nCarbon dioxide, total [Moles/volume] in Serum or Plasma 2028-9            25.50 mmol/L                            \nGlomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 33914-3          140.74 mL/min/{1.73_m2} 60.0-999.0           N\nGlucose [Mass/volume] in Urine by Test strip 5792-7             0.63 mg/dL                             \nBilirubin.total [Mass/volume] in Urine by Test strip 20505-4            1.07 mg/dL                             \nKetones [Mass/volume] in Urine by Test strip 5797-6            11.87 mg/dL                             \nSpecific gravity of Urine by Test strip  5811-5             1.03 {nominal}                         \npH of Urine by Test strip                5803-2             5.49 pH                                \nProtein [Mass/volume] in Urine by Test strip 5804-0           106.33 mg/dL                             \nHemoglobin A1c/Hemoglobin.total in Blood 4548-4             3.03 %            0.0-5.7              N\nGlucose [Mass/volume] in Blood           2339-0            98.73 mg/dL        70.0-100.0           N\nUrea nitrogen [Mass/volume] in Blood     6299-2            17.79 mg/dL                             \nCreatinine [Mass/volume] in Blood        38483-4            0.85 mg/dL                             \nCalcium [Mass/volume] in Blood           49765-1            9.72 mg/dL                             \nSodium [Moles/volume] in Blood           2947-0           140.13 mmol/L       136.0-145.0          N\nPotassium [Moles/volume] in Blood        6298-4             4.39 mmol/L                            \nChloride [Moles/volume] in Blood         2069-3           105.71 mmol/L                            \nCarbon dioxide, total [Moles/volume] in Blood 20565-8           25.50 mmol/L                            \nBody Height                              8302-2           160.10 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            1.00 {score}                           \nBody Weight                              29463-7           72.70 kg                                \nBody mass index (BMI) [Ratio]            39156-5           28.38 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            62.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            15.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            2.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            1.00 {score}                           \n\nCURRENT MEDICATIONS:\n- 24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule (RxNorm: 1599803)\n- insulin isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin] (RxNorm: 106892)\n- Hydrochlorothiazide 25 MG Oral Tablet (RxNorm: 310798)\n- Ibuprofen 400 MG Oral Tablet [Ibu] (RxNorm: 206905)\n- lisinopril 10 MG Oral Tablet (RxNorm: 314076)\n- aspirin 81 MG Oral Capsule [Vazalore] (RxNorm: 2563431)\n- amLODIPine 2.5 MG Oral Tablet (RxNorm: 308136)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "test_case_id": "Cyril535_Veum823_bad_bada8528",
+  "patient_id": "Cyril535_Veum823_bada8528-b5ab-752d-2910-259954897039",
+  "anchor_encounter_ref": "urn:uuid:bada8528-b5ab-752d-e76f-906528c6dc3e",
+  "anchor_date": "2026-01-22",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:43:04.111862",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "bada8528-b5ab-752d-81c0-dabe37842750",
+        "patient_ref": "urn:uuid:bada8528-b5ab-752d-2910-259954897039",
+        "encounter_ref": "urn:uuid:bada8528-b5ab-752d-e76f-906528c6dc3e",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 170.3,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-22T07:02:05-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-0180-a7004d64bb8b",
+        "patient_ref": "urn:uuid:bada8528-b5ab-752d-2910-259954897039",
+        "encounter_ref": "urn:uuid:bada8528-b5ab-752d-e76f-906528c6dc3e",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-22T07:02:05-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-65a7-fb916a81c759",
+        "patient_ref": "urn:uuid:bada8528-b5ab-752d-2910-259954897039",
+        "encounter_ref": "urn:uuid:bada8528-b5ab-752d-e76f-906528c6dc3e",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 74.1,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2026-01-22T07:02:05-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-6073-c819e2bd5613",
+        "patient_ref": "urn:uuid:bada8528-b5ab-752d-2910-259954897039",
+        "encounter_ref": "urn:uuid:bada8528-b5ab-752d-e76f-906528c6dc3e",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 25.54,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2026-01-22T07:02:05-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-6d79-1536f3302477",
+        "patient_ref": "urn:uuid:bada8528-b5ab-752d-2910-259954897039",
+        "encounter_ref": "urn:uuid:bada8528-b5ab-752d-e76f-906528c6dc3e",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 78,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2026-01-22T07:02:05-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-5640-ba25d08a928d",
+        "patient_ref": "urn:uuid:bada8528-b5ab-752d-2910-259954897039",
+        "encounter_ref": "urn:uuid:bada8528-b5ab-752d-e76f-906528c6dc3e",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 12,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2026-01-22T07:02:05-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "bada8528-b5ab-752d-0dea-ec38faa4cd7e",
+        "snomed_code": "82423001",
+        "display": "Chronic pain (finding)",
+        "onset": "2023-12-23"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-c047-23bbcf4dce39",
+        "snomed_code": "278860009",
+        "display": "Chronic low back pain (finding)",
+        "onset": "2023-12-23"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-79a3-ac0dfc634e7a",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "2024-01-11"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-30fc-1799495bad5a",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2024-01-11"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-16f0-bbaf2c87b8a3",
+        "snomed_code": "73595000",
+        "display": "Stress (finding)",
+        "onset": "2025-01-16"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "bada8528-b5ab-752d-d225-dd7737c924d4",
+        "rxnorm_code": "857005",
+        "display": "Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet",
+        "authored_on": "2020-07-01"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-8403-da54718234fc",
+        "rxnorm_code": "856987",
+        "display": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "authored_on": "2024-02-08"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-d23d-a390382c0c0c",
+        "rxnorm_code": "993770",
+        "display": "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet",
+        "authored_on": "2026-01-22"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-0fad-bf434ac653d0",
+        "rxnorm_code": "1049625",
+        "display": "Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]",
+        "authored_on": "2026-01-22"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-8ea0-2412bb6ceee3",
+        "rxnorm_code": "209387",
+        "display": "Acetaminophen 325 MG Oral Tablet [Tylenol]",
+        "authored_on": "2026-01-22"
+      },
+      {
+        "resource_id": "bada8528-b5ab-752d-03e1-6547fb5b94e0",
+        "rxnorm_code": "835603",
+        "display": "tramadol hydrochloride 50 MG Oral Tablet",
+        "authored_on": "2026-01-22"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 6,
+    "condition_count": 5,
+    "medication_count": 6,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           170.30 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            1.00 {score}                           \nBody Weight                              29463-7           74.10 kg                                \nBody mass index (BMI) [Ratio]            39156-5           25.54 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            78.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            12.00 /min         12.0-20.0            N"
+  },
+  "output": {
+    "narrative": "The patient was discharged following an encounter on January 22, 2026. The active diagnoses include chronic pain, chronic low back pain, stress, and the patient's status of receiving higher education and full-time employment. \n\nDuring the encounter, the patient's vital signs were assessed. The heart rate was recorded at 78.00 /min, which is within the normal range of 60.0-100.0. The respiratory rate was 12.00 /min, also within the normal range of 12.0-20.0. \n\nThe patient's body height was measured at 170.30 cm, and the body weight was recorded at 74.10 kg. The body mass index (BMI) was calculated at 25.54 kg/m2, which is considered elevated as it exceeds the reference range of 18.5-24.9. The patient reported a pain severity score of 1.00 on a 0-10 verbal numeric rating scale, indicating minimal pain. \n\nThe patient was prescribed several medications for pain management, including: Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet, Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet, Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet, Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet], Acetaminophen 325 MG Oral Tablet [Tylenol], and tramadol hydrochloride 50 MG Oral Tablet. \n\nIn summary, the patient is being discharged with ongoing management for chronic pain and related conditions, with a focus on pain control through prescribed medications. Follow-up care should be arranged to monitor the patient's progress and adjust treatment as necessary.",
+    "word_count": 234,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 170.3,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 74.1,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 25.54,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 78.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 12.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Chronic pain"
+        },
+        {
+          "name": "Chronic low back pain"
+        },
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Full-time employment"
+        },
+        {
+          "name": "Stress"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet"
+        },
+        {
+          "name": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet"
+        },
+        {
+          "name": "Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet"
+        },
+        {
+          "name": "Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]"
+        },
+        {
+          "name": "Acetaminophen 325 MG Oral Tablet [Tylenol]"
+        },
+        {
+          "name": "tramadol hydrochloride 50 MG Oral Tablet"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Chronic pain (SNOMED: 82423001)\n- Chronic low back pain (SNOMED: 278860009)\n- Received higher education (SNOMED: 224299000)\n- Full-time employment (SNOMED: 160903007)\n- Stress (SNOMED: 73595000)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2026-01-22):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           170.30 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            1.00 {score}                           \nBody Weight                              29463-7           74.10 kg                                \nBody mass index (BMI) [Ratio]            39156-5           25.54 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            78.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            12.00 /min         12.0-20.0            N\n\nCURRENT MEDICATIONS:\n- Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet (RxNorm: 857005)\n- Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet (RxNorm: 856987)\n- Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet (RxNorm: 993770)\n- Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet] (RxNorm: 1049625)\n- Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm: 209387)\n- tramadol hydrochloride 50 MG Oral Tablet (RxNorm: 835603)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

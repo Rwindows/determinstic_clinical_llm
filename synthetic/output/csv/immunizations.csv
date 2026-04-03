@@ -1,0 +1,818 @@
+DATE,PATIENT,ENCOUNTER,CODE,DESCRIPTION,BASE_COST
+2016-06-06T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-c060-c87c4e235306,08,Hep B  adolescent or pediatric,136.00
+2016-07-11T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-5fb0-d96fe42189e1,08,Hep B  adolescent or pediatric,136.00
+2016-09-12T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-da52-31cc1fd3771b,49,Hib (PRP-OMP),136.00
+2016-09-12T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-da52-31cc1fd3771b,119,rotavirus  monovalent,136.00
+2016-09-12T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-da52-31cc1fd3771b,10,IPV,136.00
+2016-09-12T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-da52-31cc1fd3771b,20,DTaP,136.00
+2016-09-12T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-da52-31cc1fd3771b,133,Pneumococcal conjugate PCV 13,136.00
+2016-11-14T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-4b91-58dfd4b41c9b,49,Hib (PRP-OMP),136.00
+2016-11-14T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-4b91-58dfd4b41c9b,119,rotavirus  monovalent,136.00
+2016-11-14T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-4b91-58dfd4b41c9b,10,IPV,136.00
+2016-11-14T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-4b91-58dfd4b41c9b,20,DTaP,136.00
+2016-11-14T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-4b91-58dfd4b41c9b,133,Pneumococcal conjugate PCV 13,136.00
+2017-02-13T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-3cab-48ef9d9c0e0d,10,IPV,136.00
+2017-02-13T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-3cab-48ef9d9c0e0d,140,Influenza  split virus  trivalent  PF,136.00
+2017-02-13T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-3cab-48ef9d9c0e0d,20,DTaP,136.00
+2017-02-13T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-3cab-48ef9d9c0e0d,133,Pneumococcal conjugate PCV 13,136.00
+2017-02-13T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-3cab-48ef9d9c0e0d,08,Hep B  adolescent or pediatric,136.00
+2017-08-14T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-2c62-792635febbed,49,Hib (PRP-OMP),136.00
+2017-08-14T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-2c62-792635febbed,21,varicella,136.00
+2017-08-14T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-2c62-792635febbed,03,MMR,136.00
+2017-08-14T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-2c62-792635febbed,133,Pneumococcal conjugate PCV 13,136.00
+2017-08-14T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-2c62-792635febbed,83,Hep A  ped/adol  2 dose,136.00
+2017-11-13T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-0acb-03ad6636fa5c,20,DTaP,136.00
+2018-05-14T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-164e-ffc77bba51dc,140,Influenza  split virus  trivalent  PF,136.00
+2018-11-12T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-081d-340f641d092f,83,Hep A  ped/adol  2 dose,136.00
+2016-10-22T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-13c0-868c8bface7e,140,Influenza  split virus  trivalent  PF,136.00
+2016-10-22T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-13c0-868c8bface7e,43,Hep B  adult,136.00
+2017-10-28T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-0d50-770d0582bef1,140,Influenza  split virus  trivalent  PF,136.00
+2019-05-13T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-d41c-c33230a7a4c6,140,Influenza  split virus  trivalent  PF,136.00
+2020-05-11T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-b4e2-b5f1a1a298e2,140,Influenza  split virus  trivalent  PF,136.00
+2018-11-03T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-fcec-61944345962f,140,Influenza  split virus  trivalent  PF,136.00
+2021-03-22T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-5fc4-f9c8a631e28e,21,varicella,136.00
+2021-03-22T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-5fc4-f9c8a631e28e,10,IPV,136.00
+2021-03-22T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-5fc4-f9c8a631e28e,140,Influenza  split virus  trivalent  PF,136.00
+2021-03-22T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-5fc4-f9c8a631e28e,20,DTaP,136.00
+2021-03-22T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-5fc4-f9c8a631e28e,03,MMR,136.00
+2016-12-27T23:16:59Z,627cf421-1df4-b019-037b-fe447148f129,627cf421-1df4-b019-b7ed-418e79a50f94,140,Influenza  split virus  trivalent  PF,136.00
+2019-11-09T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-7bdd-ba940d5e937a,140,Influenza  split virus  trivalent  PF,136.00
+2016-09-18T11:25:30Z,24159598-d4a3-95bb-ec98-d0bb2f5f3805,24159598-d4a3-95bb-f255-22ca85d1be67,140,Influenza  split virus  trivalent  PF,136.00
+2016-09-18T11:25:30Z,24159598-d4a3-95bb-ec98-d0bb2f5f3805,24159598-d4a3-95bb-f255-22ca85d1be67,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2016-09-18T11:25:30Z,24159598-d4a3-95bb-ec98-d0bb2f5f3805,24159598-d4a3-95bb-f255-22ca85d1be67,43,Hep B  adult,136.00
+2016-09-18T11:25:30Z,24159598-d4a3-95bb-ec98-d0bb2f5f3805,24159598-d4a3-95bb-f255-22ca85d1be67,114,meningococcal MCV4P,136.00
+2017-04-28T13:49:46Z,1a0efc0b-bf00-34d1-d6a4-5eb0c397ec8f,1a0efc0b-bf00-34d1-b4a9-bb7c96033b20,140,Influenza  split virus  trivalent  PF,136.00
+2020-11-14T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-2aea-c54a842c945e,140,Influenza  split virus  trivalent  PF,136.00
+2016-05-07T04:13:39Z,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-7057-46fd20b8dd8a,140,Influenza  split virus  trivalent  PF,136.00
+2021-06-19T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-79e2-36a6de96b4a0,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2018-07-22T11:25:30Z,24159598-d4a3-95bb-ec98-d0bb2f5f3805,24159598-d4a3-95bb-9716-b66757bcd7be,140,Influenza  split virus  trivalent  PF,136.00
+2018-07-22T11:25:30Z,24159598-d4a3-95bb-ec98-d0bb2f5f3805,24159598-d4a3-95bb-9716-b66757bcd7be,43,Hep B  adult,136.00
+2021-07-17T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-d50f-5b9996431e04,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2019-04-12T13:49:46Z,1a0efc0b-bf00-34d1-d6a4-5eb0c397ec8f,1a0efc0b-bf00-34d1-ec66-5597b187b80b,121,zoster vaccine  live,136.00
+2019-04-12T13:49:46Z,1a0efc0b-bf00-34d1-d6a4-5eb0c397ec8f,1a0efc0b-bf00-34d1-ec66-5597b187b80b,140,Influenza  split virus  trivalent  PF,136.00
+2022-05-23T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-d88c-fe76da760735,140,Influenza  split virus  trivalent  PF,136.00
+2023-05-29T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-754c-0b67f9b2f4ad,140,Influenza  split virus  trivalent  PF,136.00
+2024-06-03T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-c405-1a76bece3654,140,Influenza  split virus  trivalent  PF,136.00
+2021-11-20T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-dd91-72627aef270e,140,Influenza  split virus  trivalent  PF,136.00
+2019-05-11T04:13:39Z,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-fa94-b230daf869cd,140,Influenza  split virus  trivalent  PF,136.00
+2019-05-11T04:13:39Z,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-fa94-b230daf869cd,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2019-05-11T04:13:39Z,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-fa94-b230daf869cd,43,Hep B  adult,136.00
+2019-05-11T04:13:39Z,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-fa94-b230daf869cd,114,meningococcal MCV4P,136.00
+2025-06-09T07:05:55Z,79ba62f3-206a-ce64-70b8-bfebc179fc0f,79ba62f3-206a-ce64-4427-c9d06547ad3e,140,Influenza  split virus  trivalent  PF,136.00
+2022-11-26T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-3c62-cf910a7e251e,140,Influenza  split virus  trivalent  PF,136.00
+2023-12-02T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-65b4-15cf3866ed59,140,Influenza  split virus  trivalent  PF,136.00
+2021-05-08T04:13:39Z,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-6fd2-6bc6f29514ed,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-06-05T04:13:39Z,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-13bc-972fe68f089b,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2019-12-31T23:16:59Z,627cf421-1df4-b019-037b-fe447148f129,627cf421-1df4-b019-3bf9-1ecd2a8bc012,140,Influenza  split virus  trivalent  PF,136.00
+2022-05-14T04:13:39Z,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-a247-9e77d220fde0,140,Influenza  split virus  trivalent  PF,136.00
+2019-09-22T11:25:30Z,24159598-d4a3-95bb-ec98-d0bb2f5f3805,24159598-d4a3-95bb-9319-ea9435225ce6,140,Influenza  split virus  trivalent  PF,136.00
+2016-04-15T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-98f8-c26f561c6f85,140,Influenza  split virus  trivalent  PF,136.00
+2016-04-15T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-98f8-c26f561c6f85,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2024-12-07T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-03cf-6deba180f00b,140,Influenza  split virus  trivalent  PF,136.00
+2017-04-21T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-951c-ecb440cacccb,140,Influenza  split virus  trivalent  PF,136.00
+2020-04-17T13:49:46Z,1a0efc0b-bf00-34d1-d6a4-5eb0c397ec8f,1a0efc0b-bf00-34d1-bc24-6206c16a0442,121,zoster vaccine  live,136.00
+2020-04-17T13:49:46Z,1a0efc0b-bf00-34d1-d6a4-5eb0c397ec8f,1a0efc0b-bf00-34d1-bc24-6206c16a0442,140,Influenza  split virus  trivalent  PF,136.00
+2020-04-17T13:49:46Z,1a0efc0b-bf00-34d1-d6a4-5eb0c397ec8f,1a0efc0b-bf00-34d1-bc24-6206c16a0442,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2018-04-27T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-fa8f-5b5cb1bfece7,140,Influenza  split virus  trivalent  PF,136.00
+2021-04-27T23:16:59Z,627cf421-1df4-b019-037b-fe447148f129,627cf421-1df4-b019-3a68-ef89832461d0,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2025-12-13T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-4b74-2bf6f8fe80d8,140,Influenza  split virus  trivalent  PF,136.00
+2025-12-13T12:04:31Z,e5c13c18-ab5e-1725-93b7-73ba39e0fced,e5c13c18-ab5e-1725-4b74-2bf6f8fe80d8,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2021-05-18T23:16:59Z,627cf421-1df4-b019-037b-fe447148f129,627cf421-1df4-b019-53a3-14b750bf037a,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-04-23T13:49:46Z,1a0efc0b-bf00-34d1-d6a4-5eb0c397ec8f,1a0efc0b-bf00-34d1-8f8a-8f337c5e6d27,140,Influenza  split virus  trivalent  PF,136.00
+2019-05-03T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-6243-634145c500c3,140,Influenza  split virus  trivalent  PF,136.00
+2022-10-18T23:16:59Z,627cf421-1df4-b019-037b-fe447148f129,627cf421-1df4-b019-6927-2170359e6582,140,Influenza  split virus  trivalent  PF,136.00
+2021-08-22T11:25:30Z,24159598-d4a3-95bb-ec98-d0bb2f5f3805,24159598-d4a3-95bb-d098-56ff5404f41f,212,COVID-19 vaccine  vector-nr  rS-Ad26  PF  0.5 mL,136.00
+2025-05-17T04:13:39Z,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-7576-b2e42ba55afa,140,Influenza  split virus  trivalent  PF,136.00
+2022-04-29T13:49:46Z,1a0efc0b-bf00-34d1-d6a4-5eb0c397ec8f,1a0efc0b-bf00-34d1-45a4-f7aea90ca331,140,Influenza  split virus  trivalent  PF,136.00
+2016-02-22T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-98d3-cb4df9b92895,140,Influenza  split virus  trivalent  PF,136.00
+2025-12-13T04:13:39Z,5a62efee-f6b5-0016-08e6-2875c5a4a143,5a62efee-f6b5-0016-f69e-01c142f7df8c,140,Influenza  split virus  trivalent  PF,136.00
+2020-05-08T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-1128-272c7972ef04,140,Influenza  split virus  trivalent  PF,136.00
+2023-01-03T23:16:59Z,627cf421-1df4-b019-037b-fe447148f129,627cf421-1df4-b019-cc5c-e9cee28e72e8,140,Influenza  split virus  trivalent  PF,136.00
+2023-01-03T23:16:59Z,627cf421-1df4-b019-037b-fe447148f129,627cf421-1df4-b019-cc5c-e9cee28e72e8,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2022-09-25T11:25:30Z,24159598-d4a3-95bb-ec98-d0bb2f5f3805,24159598-d4a3-95bb-a7ff-63d16b855530,140,Influenza  split virus  trivalent  PF,136.00
+2023-05-05T13:49:46Z,1a0efc0b-bf00-34d1-d6a4-5eb0c397ec8f,1a0efc0b-bf00-34d1-be4f-dd1715fd477d,140,Influenza  split virus  trivalent  PF,136.00
+2017-02-27T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-1a9d-e56bb63eb606,140,Influenza  split virus  trivalent  PF,136.00
+2017-02-27T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-1a9d-e56bb63eb606,52,Hep A  adult,136.00
+2024-05-10T13:49:46Z,1a0efc0b-bf00-34d1-d6a4-5eb0c397ec8f,1a0efc0b-bf00-34d1-9450-6e2c24bf1287,140,Influenza  split virus  trivalent  PF,136.00
+2025-05-16T13:49:46Z,1a0efc0b-bf00-34d1-d6a4-5eb0c397ec8f,1a0efc0b-bf00-34d1-e132-e6c08fd18b85,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-05T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-a199-4a11ea8565ce,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-05T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-a199-4a11ea8565ce,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2018-03-05T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-a199-4a11ea8565ce,52,Hep A  adult,136.00
+2021-04-02T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-0786-436939961065,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-04-30T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-d9f9-334db78fada8,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-05-14T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-b582-c88837185015,140,Influenza  split virus  trivalent  PF,136.00
+2026-01-06T23:16:59Z,627cf421-1df4-b019-037b-fe447148f129,627cf421-1df4-b019-e542-a5b324a368f1,140,Influenza  split virus  trivalent  PF,136.00
+2022-05-20T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-04d9-1fb1db0abeff,140,Influenza  split virus  trivalent  PF,136.00
+2025-09-28T11:25:30Z,24159598-d4a3-95bb-ec98-d0bb2f5f3805,24159598-d4a3-95bb-3415-318a03459fab,140,Influenza  split virus  trivalent  PF,136.00
+2025-09-28T11:25:30Z,24159598-d4a3-95bb-ec98-d0bb2f5f3805,24159598-d4a3-95bb-3415-318a03459fab,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2019-03-11T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-f98f-06ce99a7b65b,140,Influenza  split virus  trivalent  PF,136.00
+2023-05-26T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-dac6-4c50f037e85b,140,Influenza  split virus  trivalent  PF,136.00
+2024-05-31T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-056d-b83686b2ff92,140,Influenza  split virus  trivalent  PF,136.00
+2024-05-31T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-056d-b83686b2ff92,52,Hep A  adult,136.00
+2020-03-16T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-4a3c-46969f9a3711,140,Influenza  split virus  trivalent  PF,136.00
+2025-04-25T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-070d-d1bf30c8a9ac,140,Influenza  split virus  trivalent  PF,136.00
+2025-04-25T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-070d-d1bf30c8a9ac,52,Hep A  adult,136.00
+2021-03-22T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-e5d0-5a2d36f59cfe,140,Influenza  split virus  trivalent  PF,136.00
+2021-04-12T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-cb63-3bb1868daae3,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2025-06-06T00:46:39Z,ff598245-8128-b630-6a0c-e52003234c19,ff598245-8128-b630-daa1-e47e6a1d1111,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2021-05-10T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-cab7-62ba3023bda2,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2022-03-28T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-043c-8526f8a20fca,140,Influenza  split virus  trivalent  PF,136.00
+2023-04-03T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-d359-2af72d8379a4,140,Influenza  split virus  trivalent  PF,136.00
+2024-04-08T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-0507-52bb95e46c8c,140,Influenza  split virus  trivalent  PF,136.00
+2025-04-14T02:46:48Z,eaafac17-08b5-e46e-c3b9-bf35f34ffb36,eaafac17-08b5-e46e-3552-f319b44731c7,140,Influenza  split virus  trivalent  PF,136.00
+2012-10-05T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-78f0-2db51657dc72,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2013-10-11T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-4c35-3ae8c99f3140,140,Influenza  split virus  trivalent  PF,136.00
+2014-10-17T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-be67-631957ca5cd9,140,Influenza  split virus  trivalent  PF,136.00
+2015-10-23T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-0a4d-75cc64030362,140,Influenza  split virus  trivalent  PF,136.00
+2016-03-11T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-0d6c-aea2bd96c8e9,140,Influenza  split virus  trivalent  PF,136.00
+2017-11-03T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-7d22-67dff978d0e6,140,Influenza  split virus  trivalent  PF,136.00
+2018-04-06T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-138b-8c82782dd723,140,Influenza  split virus  trivalent  PF,136.00
+2016-04-01T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-e3fc-e0afc5e85b90,140,Influenza  split virus  trivalent  PF,136.00
+2016-09-30T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-abb6-6c0ba68c9e73,83,Hep A  ped/adol  2 dose,136.00
+2017-03-31T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-a00d-978a1b3798a3,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-30T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-120f-18f931382217,140,Influenza  split virus  trivalent  PF,136.00
+2019-04-05T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-ea09-86a7f218f82f,21,varicella,136.00
+2019-04-05T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-ea09-86a7f218f82f,10,IPV,136.00
+2019-04-05T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-ea09-86a7f218f82f,140,Influenza  split virus  trivalent  PF,136.00
+2019-04-05T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-ea09-86a7f218f82f,20,DTaP,136.00
+2019-04-05T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-ea09-86a7f218f82f,03,MMR,136.00
+2020-04-10T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-b0d1-2f37192e87d0,140,Influenza  split virus  trivalent  PF,136.00
+2021-04-16T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-2a43-c8ec0b64ecc6,140,Influenza  split virus  trivalent  PF,136.00
+2022-04-22T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-8609-ed7504017d5d,140,Influenza  split virus  trivalent  PF,136.00
+2023-04-28T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-478b-000fcfa50b7f,140,Influenza  split virus  trivalent  PF,136.00
+2024-05-03T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-2fdd-185de7e10006,140,Influenza  split virus  trivalent  PF,136.00
+2025-05-09T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-afa5-0bf290386edd,115,Tdap,136.00
+2025-05-09T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-afa5-0bf290386edd,140,Influenza  split virus  trivalent  PF,136.00
+2025-05-09T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-afa5-0bf290386edd,62,HPV  quadrivalent,136.00
+2025-05-09T14:10:38Z,359313fe-5ec2-a59f-9f9f-20cc328c76e2,359313fe-5ec2-a59f-afa5-0bf290386edd,114,meningococcal MCV4P,136.00
+2016-12-08T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-1cf7-c8a6142bb3d5,140,Influenza  split virus  trivalent  PF,136.00
+2017-12-14T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-fc5e-c0eb999b7378,115,Tdap,136.00
+2017-12-14T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-fc5e-c0eb999b7378,140,Influenza  split virus  trivalent  PF,136.00
+2017-12-14T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-fc5e-c0eb999b7378,62,HPV  quadrivalent,136.00
+2017-12-14T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-fc5e-c0eb999b7378,114,meningococcal MCV4P,136.00
+2018-12-20T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-ac7a-af04e9d95d31,140,Influenza  split virus  trivalent  PF,136.00
+2018-12-20T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-ac7a-af04e9d95d31,62,HPV  quadrivalent,136.00
+2016-07-19T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-3414-93518a816c65,140,Influenza  split virus  trivalent  PF,136.00
+2017-07-25T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-795c-d41b42a8b614,115,Tdap,136.00
+2017-07-25T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-795c-d41b42a8b614,140,Influenza  split virus  trivalent  PF,136.00
+2017-07-25T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-795c-d41b42a8b614,62,HPV  quadrivalent,136.00
+2017-07-25T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-795c-d41b42a8b614,114,meningococcal MCV4P,136.00
+2019-12-26T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-f8c4-31ca68fd0f28,140,Influenza  split virus  trivalent  PF,136.00
+2019-12-26T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-f8c4-31ca68fd0f28,62,HPV  quadrivalent,136.00
+2020-12-31T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-85ba-8838c20aaa89,140,Influenza  split virus  trivalent  PF,136.00
+2021-05-27T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-f19b-b799fcd24347,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2018-07-31T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-dafa-9b1dff9a6332,140,Influenza  split virus  trivalent  PF,136.00
+2018-07-31T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-dafa-9b1dff9a6332,62,HPV  quadrivalent,136.00
+2021-06-17T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-7174-00d47b3b57d3,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-01-06T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-e024-9e6d1ce67b54,140,Influenza  split virus  trivalent  PF,136.00
+2023-01-12T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-0c22-f73602493ea7,140,Influenza  split virus  trivalent  PF,136.00
+2023-01-12T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-0c22-f73602493ea7,114,meningococcal MCV4P,136.00
+2019-08-06T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-aeed-ed915673bbbb,140,Influenza  split virus  trivalent  PF,136.00
+2019-08-06T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-aeed-ed915673bbbb,62,HPV  quadrivalent,136.00
+2020-08-11T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-59d8-89f2d1b24381,140,Influenza  split virus  trivalent  PF,136.00
+2021-08-17T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-e0c0-e750451e75e8,140,Influenza  split virus  trivalent  PF,136.00
+2024-01-18T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-e316-001c3538530a,140,Influenza  split virus  trivalent  PF,136.00
+2022-03-29T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-c345-4fab5bde9537,140,Influenza  split virus  trivalent  PF,136.00
+2022-08-23T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-15b2-d24a68a86388,114,meningococcal MCV4P,136.00
+2023-08-29T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-bf51-928f4a3aa1f8,140,Influenza  split virus  trivalent  PF,136.00
+2024-09-03T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-a4fc-f18ad67e43ec,140,Influenza  split virus  trivalent  PF,136.00
+2025-09-09T20:03:15Z,49a34088-f3c5-e4ff-8b82-e27c910700c2,49a34088-f3c5-e4ff-8770-565ebc8ada82,140,Influenza  split virus  trivalent  PF,136.00
+2025-01-23T02:30:26Z,bba8af87-10d8-e0c6-2b99-6147f46e24ab,bba8af87-10d8-e0c6-41d2-8de41957aff7,140,Influenza  split virus  trivalent  PF,136.00
+2019-01-11T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-d263-66bcb1beec79,140,Influenza  split virus  trivalent  PF,136.00
+2016-03-03T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-c82e-4a59eb46ca50,140,Influenza  split virus  trivalent  PF,136.00
+2019-12-06T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-c3e4-f7a53fa99588,140,Influenza  split virus  trivalent  PF,136.00
+2017-04-27T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-8c1d-5dfbf080984e,140,Influenza  split virus  trivalent  PF,136.00
+2025-11-16T12:10:57Z,e239a7ad-afe9-8a23-21f1-87934e4a54fb,e239a7ad-afe9-8a23-1d1c-f22f84dd2eb8,08,Hep B  adolescent or pediatric,136.00
+2025-12-21T12:10:57Z,e239a7ad-afe9-8a23-21f1-87934e4a54fb,e239a7ad-afe9-8a23-de8d-e46896e9b820,08,Hep B  adolescent or pediatric,136.00
+2021-01-29T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-3dd8-e3ecc068568d,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-02-19T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-9717-ba39ba1d6e0a,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-04-02T13:03:33Z,e9307eeb-0143-9adb-d955-717b4cda079d,e9307eeb-0143-9adb-fbab-4d6ef1c5cc4d,140,Influenza  split virus  trivalent  PF,136.00
+2018-02-22T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-8b70-f9304e588682,140,Influenza  split virus  trivalent  PF,136.00
+2024-06-21T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-1633-b037f61f546f,08,Hep B  adolescent or pediatric,136.00
+2024-07-26T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-f991-8e1625682620,08,Hep B  adolescent or pediatric,136.00
+2024-09-27T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-f178-83fdb7df0faf,49,Hib (PRP-OMP),136.00
+2024-09-27T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-f178-83fdb7df0faf,119,rotavirus  monovalent,136.00
+2024-09-27T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-f178-83fdb7df0faf,10,IPV,136.00
+2024-09-27T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-f178-83fdb7df0faf,20,DTaP,136.00
+2024-09-27T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-f178-83fdb7df0faf,133,Pneumococcal conjugate PCV 13,136.00
+2024-11-29T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-ec4f-2d761fea9b4a,49,Hib (PRP-OMP),136.00
+2024-11-29T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-ec4f-2d761fea9b4a,119,rotavirus  monovalent,136.00
+2024-11-29T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-ec4f-2d761fea9b4a,10,IPV,136.00
+2024-11-29T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-ec4f-2d761fea9b4a,20,DTaP,136.00
+2024-11-29T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-ec4f-2d761fea9b4a,133,Pneumococcal conjugate PCV 13,136.00
+2025-02-28T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-440a-c2409e6b15b1,10,IPV,136.00
+2025-02-28T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-440a-c2409e6b15b1,140,Influenza  split virus  trivalent  PF,136.00
+2025-02-28T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-440a-c2409e6b15b1,20,DTaP,136.00
+2025-02-28T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-440a-c2409e6b15b1,133,Pneumococcal conjugate PCV 13,136.00
+2025-02-28T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-440a-c2409e6b15b1,08,Hep B  adolescent or pediatric,136.00
+2025-08-29T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-30ac-58820b38c0b7,49,Hib (PRP-OMP),136.00
+2025-08-29T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-30ac-58820b38c0b7,21,varicella,136.00
+2025-08-29T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-30ac-58820b38c0b7,03,MMR,136.00
+2025-08-29T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-30ac-58820b38c0b7,133,Pneumococcal conjugate PCV 13,136.00
+2025-08-29T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-30ac-58820b38c0b7,83,Hep A  ped/adol  2 dose,136.00
+2025-11-28T19:02:58Z,e2375c1b-cd43-1f7a-670b-028ebc8fcdfc,e2375c1b-cd43-1f7a-da47-cedb2ae32855,20,DTaP,136.00
+2019-01-17T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-d4bb-a15c65bca8d9,140,Influenza  split virus  trivalent  PF,136.00
+2020-01-16T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-f0a6-797920dfa9bd,140,Influenza  split virus  trivalent  PF,136.00
+2021-02-04T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-35e5-f6c92e1d568f,140,Influenza  split virus  trivalent  PF,136.00
+2021-02-04T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-35e5-f6c92e1d568f,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-03-04T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-42d9-3fe2d6217c44,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2022-01-27T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-28e8-d25760688267,140,Influenza  split virus  trivalent  PF,136.00
+2023-03-23T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-523c-259969d2dfc0,140,Influenza  split virus  trivalent  PF,136.00
+2024-01-18T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-cb97-a4231bde8125,140,Influenza  split virus  trivalent  PF,136.00
+2024-07-18T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-37a7-5ade15a0aae1,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2025-01-16T12:02:55Z,aa14a26a-276f-03ec-7e7b-ccf6c9a3e2d2,aa14a26a-276f-03ec-eaf2-b70fe3c10d95,140,Influenza  split virus  trivalent  PF,136.00
+2016-04-28T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-003c-5f4ba09288f5,140,Influenza  split virus  trivalent  PF,136.00
+2016-04-28T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-003c-5f4ba09288f5,43,Hep B  adult,136.00
+2017-05-04T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-d311-2c8ee05343be,140,Influenza  split virus  trivalent  PF,136.00
+2017-05-04T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-d311-2c8ee05343be,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2017-05-04T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-d311-2c8ee05343be,43,Hep B  adult,136.00
+2017-05-04T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-d311-2c8ee05343be,114,meningococcal MCV4P,136.00
+2018-05-10T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-9107-99c9d6c5b7ab,140,Influenza  split virus  trivalent  PF,136.00
+2018-05-10T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-9107-99c9d6c5b7ab,43,Hep B  adult,136.00
+2019-05-16T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-c330-f29216d33532,140,Influenza  split virus  trivalent  PF,136.00
+2020-05-21T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-34e1-71496cedf31f,140,Influenza  split virus  trivalent  PF,136.00
+2020-12-24T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-9ec3-e390594da73d,140,Influenza  split virus  trivalent  PF,136.00
+2016-02-17T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-c6e8-c8f6c7e0111d,08,Hep B  adolescent or pediatric,136.00
+2016-03-23T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-7e37-3e43dfa10a95,08,Hep B  adolescent or pediatric,136.00
+2016-05-25T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-9b56-377cf9ba66ab,49,Hib (PRP-OMP),136.00
+2016-05-25T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-9b56-377cf9ba66ab,119,rotavirus  monovalent,136.00
+2016-05-25T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-9b56-377cf9ba66ab,10,IPV,136.00
+2016-05-25T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-9b56-377cf9ba66ab,20,DTaP,136.00
+2016-05-25T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-9b56-377cf9ba66ab,133,Pneumococcal conjugate PCV 13,136.00
+2016-07-27T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-85be-846794204331,49,Hib (PRP-OMP),136.00
+2016-07-27T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-85be-846794204331,119,rotavirus  monovalent,136.00
+2016-07-27T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-85be-846794204331,10,IPV,136.00
+2016-07-27T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-85be-846794204331,20,DTaP,136.00
+2016-07-27T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-85be-846794204331,133,Pneumococcal conjugate PCV 13,136.00
+2016-10-26T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-625b-32eb204d3272,10,IPV,136.00
+2016-10-26T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-625b-32eb204d3272,140,Influenza  split virus  trivalent  PF,136.00
+2016-10-26T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-625b-32eb204d3272,20,DTaP,136.00
+2016-10-26T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-625b-32eb204d3272,133,Pneumococcal conjugate PCV 13,136.00
+2016-10-26T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-625b-32eb204d3272,08,Hep B  adolescent or pediatric,136.00
+2021-10-14T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-c3d2-5df5cd272dd6,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-11-04T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-6263-b38d7cb68020,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2017-04-26T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-dd22-024e210c6a3f,49,Hib (PRP-OMP),136.00
+2017-04-26T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-dd22-024e210c6a3f,21,varicella,136.00
+2017-04-26T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-dd22-024e210c6a3f,03,MMR,136.00
+2017-04-26T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-dd22-024e210c6a3f,133,Pneumococcal conjugate PCV 13,136.00
+2017-04-26T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-dd22-024e210c6a3f,83,Hep A  ped/adol  2 dose,136.00
+2017-07-26T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-66fa-63f6dabfb051,20,DTaP,136.00
+2018-01-24T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-fa39-569fe220c45c,140,Influenza  split virus  trivalent  PF,136.00
+2018-07-25T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-885b-1ed0ef8c3016,83,Hep A  ped/adol  2 dose,136.00
+2019-01-23T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-13f7-1e278828c54e,140,Influenza  split virus  trivalent  PF,136.00
+2022-06-02T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-7ae6-05e099a660a6,140,Influenza  split virus  trivalent  PF,136.00
+2020-01-22T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-1030-531784901f1b,140,Influenza  split virus  trivalent  PF,136.00
+2023-06-08T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-d919-7ccfee536710,140,Influenza  split virus  trivalent  PF,136.00
+2021-01-27T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-026b-cddecd78ca74,21,varicella,136.00
+2021-01-27T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-026b-cddecd78ca74,10,IPV,136.00
+2021-01-27T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-026b-cddecd78ca74,140,Influenza  split virus  trivalent  PF,136.00
+2021-01-27T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-026b-cddecd78ca74,20,DTaP,136.00
+2021-01-27T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-026b-cddecd78ca74,03,MMR,136.00
+2022-02-02T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-d231-0c276dbb42a3,140,Influenza  split virus  trivalent  PF,136.00
+2024-06-13T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-1bff-847b6526de36,140,Influenza  split virus  trivalent  PF,136.00
+2023-02-08T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-285b-31fc441a736e,140,Influenza  split virus  trivalent  PF,136.00
+2024-02-14T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-0396-fde9c097ad16,140,Influenza  split virus  trivalent  PF,136.00
+2025-02-19T02:39:34Z,84bd37e1-2442-9fc4-a4e6-b3713814dd19,84bd37e1-2442-9fc4-5a5e-6da8986db0a3,140,Influenza  split virus  trivalent  PF,136.00
+2025-06-19T14:37:39Z,147ef48d-e2dd-c82f-ce0a-687ce2e39352,147ef48d-e2dd-c82f-32d5-f04743ee6192,140,Influenza  split virus  trivalent  PF,136.00
+2017-01-25T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-aac1-84b984e148f7,140,Influenza  split virus  trivalent  PF,136.00
+2018-01-31T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-28c4-a234cf539bcc,140,Influenza  split virus  trivalent  PF,136.00
+2011-02-12T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-f492-df02c247e4e7,140,Influenza  split virus  trivalent  PF,136.00
+2019-02-06T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-371a-55e2db0802eb,140,Influenza  split virus  trivalent  PF,136.00
+2019-02-06T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-371a-55e2db0802eb,114,meningococcal MCV4P,136.00
+2012-09-29T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-ba18-bf04a97677fa,140,Influenza  split virus  trivalent  PF,136.00
+2013-10-05T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-3096-bf764c02c361,140,Influenza  split virus  trivalent  PF,136.00
+2020-02-12T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-99b9-359c4d75f044,140,Influenza  split virus  trivalent  PF,136.00
+2021-02-17T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-86cc-2865624daaf1,140,Influenza  split virus  trivalent  PF,136.00
+2014-09-27T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-f56e-7e6380bdf3d2,140,Influenza  split virus  trivalent  PF,136.00
+2014-09-27T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-f56e-7e6380bdf3d2,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2015-03-21T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-1bc8-e263d671af11,140,Influenza  split virus  trivalent  PF,136.00
+2021-08-11T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-9f38-ae037ee427ff,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-09-01T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-fe97-3dae5a567730,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-02-23T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-657e-5ada1ab6e195,140,Influenza  split virus  trivalent  PF,136.00
+2016-10-22T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-ea57-a056514596c1,140,Influenza  split virus  trivalent  PF,136.00
+2017-10-28T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-3215-455242e1ebc7,140,Influenza  split virus  trivalent  PF,136.00
+2025-02-26T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-7017-6e2cb7a74b36,140,Influenza  split virus  trivalent  PF,136.00
+2025-02-26T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-7017-6e2cb7a74b36,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2025-02-26T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-7017-6e2cb7a74b36,43,Hep B  adult,136.00
+2025-02-26T23:04:12Z,8f2ed171-2e0d-69a8-585a-1da0d1bf74f7,8f2ed171-2e0d-69a8-7017-6e2cb7a74b36,114,meningococcal MCV4P,136.00
+2018-11-03T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-2c15-4f352be2ceab,140,Influenza  split virus  trivalent  PF,136.00
+2018-11-03T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-2c15-4f352be2ceab,133,Pneumococcal conjugate PCV 13,136.00
+2019-11-09T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-78bb-ba81696df158,140,Influenza  split virus  trivalent  PF,136.00
+2019-11-09T19:31:30Z,86f3afde-650c-0b16-da3f-9bb60da01bcc,86f3afde-650c-0b16-78bb-ba81696df158,33,pneumococcal polysaccharide vaccine  23 valent,136.00
+2024-06-16T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-8a42-5d547a07fb97,08,Hep B  adolescent or pediatric,136.00
+2024-07-21T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-3fb2-8e44c14d1e1f,08,Hep B  adolescent or pediatric,136.00
+2024-09-22T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-f37f-7a840a5bf1bb,49,Hib (PRP-OMP),136.00
+2024-09-22T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-f37f-7a840a5bf1bb,119,rotavirus  monovalent,136.00
+2024-09-22T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-f37f-7a840a5bf1bb,10,IPV,136.00
+2024-09-22T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-f37f-7a840a5bf1bb,20,DTaP,136.00
+2024-09-22T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-f37f-7a840a5bf1bb,133,Pneumococcal conjugate PCV 13,136.00
+2024-11-24T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-67ec-798885ed3130,49,Hib (PRP-OMP),136.00
+2024-11-24T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-67ec-798885ed3130,119,rotavirus  monovalent,136.00
+2024-11-24T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-67ec-798885ed3130,10,IPV,136.00
+2024-11-24T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-67ec-798885ed3130,20,DTaP,136.00
+2024-11-24T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-67ec-798885ed3130,133,Pneumococcal conjugate PCV 13,136.00
+2025-02-23T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-2510-5246a52edd03,10,IPV,136.00
+2025-02-23T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-2510-5246a52edd03,140,Influenza  split virus  trivalent  PF,136.00
+2025-02-23T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-2510-5246a52edd03,20,DTaP,136.00
+2025-02-23T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-2510-5246a52edd03,133,Pneumococcal conjugate PCV 13,136.00
+2025-02-23T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-2510-5246a52edd03,08,Hep B  adolescent or pediatric,136.00
+2025-08-24T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-8707-0123892e797a,49,Hib (PRP-OMP),136.00
+2025-08-24T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-8707-0123892e797a,21,varicella,136.00
+2025-08-24T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-8707-0123892e797a,03,MMR,136.00
+2025-08-24T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-8707-0123892e797a,133,Pneumococcal conjugate PCV 13,136.00
+2025-08-24T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-8707-0123892e797a,83,Hep A  ped/adol  2 dose,136.00
+2025-11-23T16:55:57Z,bf898426-454a-ef95-125c-a108b7b7ab04,bf898426-454a-ef95-0d81-d59ca4293c59,20,DTaP,136.00
+2015-11-12T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-24db-d03161aac634,140,Influenza  split virus  trivalent  PF,136.00
+2016-11-17T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-a5b9-2fa9e7b9d3af,140,Influenza  split virus  trivalent  PF,136.00
+2017-11-23T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-025f-141492f4064a,140,Influenza  split virus  trivalent  PF,136.00
+2018-11-29T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-d37f-bda1706e52b6,140,Influenza  split virus  trivalent  PF,136.00
+2019-12-05T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-71c5-0c1530555aef,140,Influenza  split virus  trivalent  PF,136.00
+2020-12-10T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-f16a-0d3902b42f18,140,Influenza  split virus  trivalent  PF,136.00
+2020-12-10T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-f16a-0d3902b42f18,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2021-11-04T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-4b80-12397d26757e,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-12-02T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-7f75-7f105a53b049,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-12-16T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-8734-23e0c96294d6,140,Influenza  split virus  trivalent  PF,136.00
+2022-12-22T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-3f17-c555403dbef9,140,Influenza  split virus  trivalent  PF,136.00
+2023-12-28T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-2cd8-9df36521598a,140,Influenza  split virus  trivalent  PF,136.00
+2025-01-02T23:19:22Z,c770b214-e0e9-0a7b-1fd5-4b51ccd9ada6,c770b214-e0e9-0a7b-e429-1e2076d9cbfe,140,Influenza  split virus  trivalent  PF,136.00
+2016-03-01T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-b27b-3e341a6b32fa,140,Influenza  split virus  trivalent  PF,136.00
+2016-03-01T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-b27b-3e341a6b32fa,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2016-03-01T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-b27b-3e341a6b32fa,52,Hep A  adult,136.00
+2017-03-07T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-66e4-a4cb3471a64f,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-13T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-a545-0d82ee135560,140,Influenza  split virus  trivalent  PF,136.00
+2017-01-18T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-e8df-152870ee1b85,140,Influenza  split virus  trivalent  PF,136.00
+2019-03-19T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-33fb-e4d02dae42db,140,Influenza  split virus  trivalent  PF,136.00
+2020-03-24T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-0c84-b5ca918accd0,140,Influenza  split virus  trivalent  PF,136.00
+2020-10-06T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-9584-400edbc191ec,140,Influenza  split virus  trivalent  PF,136.00
+2021-11-02T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-301d-8da2ac7c022d,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-11-23T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-5858-6c26702c74fb,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-04-05T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-8d94-beab92abfb5c,140,Influenza  split virus  trivalent  PF,136.00
+2018-01-24T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-1b68-50a756b34684,140,Influenza  split virus  trivalent  PF,136.00
+2018-01-24T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-1b68-50a756b34684,133,Pneumococcal conjugate PCV 13,136.00
+2023-04-11T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-15e7-676d32c0c9d1,140,Influenza  split virus  trivalent  PF,136.00
+2024-04-16T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-4374-ec23db4e5e59,140,Influenza  split virus  trivalent  PF,136.00
+2019-01-30T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-480f-c73cc673d432,140,Influenza  split virus  trivalent  PF,136.00
+2019-01-30T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-480f-c73cc673d432,33,pneumococcal polysaccharide vaccine  23 valent,136.00
+2025-04-22T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-4682-3f94a98f8f20,121,zoster vaccine  live,136.00
+2025-04-22T15:12:32Z,99da9951-7f4f-39df-a32a-654ed8977ef1,99da9951-7f4f-39df-4682-3f94a98f8f20,140,Influenza  split virus  trivalent  PF,136.00
+2020-02-05T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-8bbe-79bb207a5da6,140,Influenza  split virus  trivalent  PF,136.00
+2021-01-27T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-75ee-afea57b438a4,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-02-10T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-3d3e-6604ebad3a59,140,Influenza  split virus  trivalent  PF,136.00
+2021-02-24T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-97db-28933e20aae6,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2022-02-16T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-d6d5-b7764961016e,140,Influenza  split virus  trivalent  PF,136.00
+2017-01-30T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-7142-cf136eb4dc7f,140,Influenza  split virus  trivalent  PF,136.00
+2023-02-22T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-7e61-edce502df731,140,Influenza  split virus  trivalent  PF,136.00
+2024-02-28T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-f804-d59c44955c5c,140,Influenza  split virus  trivalent  PF,136.00
+2024-02-28T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-f804-d59c44955c5c,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2025-03-05T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-6279-c4eab0e58dba,140,Influenza  split virus  trivalent  PF,136.00
+2025-09-10T12:25:49Z,cc5a8d36-3d4e-e4af-f962-814ee0f4c892,cc5a8d36-3d4e-e4af-baab-1148e0626340,140,Influenza  split virus  trivalent  PF,136.00
+2018-02-05T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-67ad-cf4ec7c1f560,140,Influenza  split virus  trivalent  PF,136.00
+2019-02-11T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-f815-4769444989c6,140,Influenza  split virus  trivalent  PF,136.00
+2019-06-17T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-ad39-4518b97aaf90,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2020-02-17T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-5fda-2c364903887a,140,Influenza  split virus  trivalent  PF,136.00
+2021-02-22T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-fb6a-e8106a45eb36,140,Influenza  split virus  trivalent  PF,136.00
+2022-02-28T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-aaba-fc784e83e299,140,Influenza  split virus  trivalent  PF,136.00
+2023-03-06T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-ee43-27a585da6230,140,Influenza  split virus  trivalent  PF,136.00
+2024-03-11T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-d7de-4b0febf37caa,140,Influenza  split virus  trivalent  PF,136.00
+2024-03-11T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-d7de-4b0febf37caa,133,Pneumococcal conjugate PCV 13,136.00
+2024-11-11T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-42ed-d8825b3e904c,33,pneumococcal polysaccharide vaccine  23 valent,136.00
+2025-02-10T11:29:50Z,a39c5dd5-1337-83f2-fd65-22abeb26363a,a39c5dd5-1337-83f2-5e61-6706fc8a9ca5,140,Influenza  split virus  trivalent  PF,136.00
+2016-02-24T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-0ac8-393dcda43366,140,Influenza  split virus  trivalent  PF,136.00
+2016-02-27T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-228d-7fc4888e8e2b,140,Influenza  split virus  trivalent  PF,136.00
+2017-03-01T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-c6d5-87c859e507f6,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-03T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-c993-c663a6f08b74,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-07T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-ee79-97aa8e44f07d,140,Influenza  split virus  trivalent  PF,136.00
+2019-03-09T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-2c6e-d119cc7b2fda,140,Influenza  split virus  trivalent  PF,136.00
+2019-03-13T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-e02f-9091e60eefc8,140,Influenza  split virus  trivalent  PF,136.00
+2020-03-14T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-b276-062c3b253101,121,zoster vaccine  live,136.00
+2020-03-14T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-b276-062c3b253101,140,Influenza  split virus  trivalent  PF,136.00
+2019-07-31T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-0715-3f123629ad57,140,Influenza  split virus  trivalent  PF,136.00
+2021-03-20T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-4365-079a22db58d5,121,zoster vaccine  live,136.00
+2021-03-20T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-4365-079a22db58d5,140,Influenza  split virus  trivalent  PF,136.00
+2021-03-20T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-4365-079a22db58d5,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2021-04-10T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-90ac-158b0df5186c,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-05-01T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-8fa9-c70c830d0b70,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-03-26T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-6f4b-c2bcb397bad3,140,Influenza  split virus  trivalent  PF,136.00
+2023-04-01T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-4fb9-e3e5b1166ccf,140,Influenza  split virus  trivalent  PF,136.00
+2024-04-06T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-4df2-e590142ad526,140,Influenza  split virus  trivalent  PF,136.00
+2025-04-12T20:45:45Z,c2e45bd1-85f6-cef8-2981-ae1ce0dfb375,c2e45bd1-85f6-cef8-388a-7849eaa5c56a,140,Influenza  split virus  trivalent  PF,136.00
+2021-03-24T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-6e21-b130d005d1d1,121,zoster vaccine  live,136.00
+2021-03-24T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-6e21-b130d005d1d1,140,Influenza  split virus  trivalent  PF,136.00
+2021-05-05T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-3009-2b259ac7916d,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-05-26T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-d22d-c92bb8c49319,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-03-30T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-28cf-50bf5f13bcee,121,zoster vaccine  live,136.00
+2022-03-30T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-28cf-50bf5f13bcee,140,Influenza  split virus  trivalent  PF,136.00
+2022-03-30T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-28cf-50bf5f13bcee,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2023-04-05T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-3a7e-aefcb07006e6,140,Influenza  split virus  trivalent  PF,136.00
+2024-04-10T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-b8ab-41094d4ed6ec,140,Influenza  split virus  trivalent  PF,136.00
+2025-04-16T00:21:46Z,2c62aa22-a012-a4fd-8d97-2e58837b7e22,2c62aa22-a012-a4fd-6119-4afa70645c29,140,Influenza  split virus  trivalent  PF,136.00
+2004-04-28T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-2487-399138f1dd45,140,Influenza  split virus  trivalent  PF,136.00
+2004-11-17T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-846e-c2cbaacaf913,140,Influenza  split virus  trivalent  PF,136.00
+2006-05-10T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-9285-cd67790d0cd3,140,Influenza  split virus  trivalent  PF,136.00
+2007-05-16T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-5878-39d4e9442870,140,Influenza  split virus  trivalent  PF,136.00
+2008-05-21T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-f860-fbc735b2aa70,121,zoster vaccine  live,136.00
+2008-05-21T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-f860-fbc735b2aa70,140,Influenza  split virus  trivalent  PF,136.00
+2009-05-27T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-7bb4-f13d49a4512f,121,zoster vaccine  live,136.00
+2009-05-27T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-7bb4-f13d49a4512f,140,Influenza  split virus  trivalent  PF,136.00
+2009-05-27T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-7bb4-f13d49a4512f,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2010-06-02T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-2c85-bba21fb5aa3c,140,Influenza  split virus  trivalent  PF,136.00
+2011-06-08T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-8fcb-312163de6c41,140,Influenza  split virus  trivalent  PF,136.00
+2012-06-13T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-32fa-1c830b88842d,140,Influenza  split virus  trivalent  PF,136.00
+2013-06-19T10:11:14Z,318ffef1-a207-d160-a7c5-47f6df85727a,318ffef1-a207-d160-dc83-875acae63fdb,140,Influenza  split virus  trivalent  PF,136.00
+2016-02-21T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-eded-4b16ff0b82f0,140,Influenza  split virus  trivalent  PF,136.00
+2017-02-26T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-3a47-0c5479f6d3d4,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-04T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-ce20-dc19a2b05584,140,Influenza  split virus  trivalent  PF,136.00
+2019-03-10T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-ae8b-1da477e80302,140,Influenza  split virus  trivalent  PF,136.00
+2019-03-10T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-ae8b-1da477e80302,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2020-03-15T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-cf5c-83f997ca2ea9,140,Influenza  split virus  trivalent  PF,136.00
+2021-03-14T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-0658-69acb9ffcbd1,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-03-21T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-cef6-5d20d53b7465,140,Influenza  split virus  trivalent  PF,136.00
+2021-04-04T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-a612-8d382384deb2,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2016-05-26T09:18:47Z,701e0b28-6f75-a5d5-9e9d-cb75b5521f7e,701e0b28-6f75-a5d5-9be4-d0cc8f8535fe,140,Influenza  split virus  trivalent  PF,136.00
+2022-03-27T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-e94e-b8731c4cfb1a,140,Influenza  split virus  trivalent  PF,136.00
+2018-05-31T09:18:47Z,701e0b28-6f75-a5d5-9e9d-cb75b5521f7e,701e0b28-6f75-a5d5-0109-535d85fe42a7,140,Influenza  split virus  trivalent  PF,136.00
+2020-06-04T09:18:47Z,701e0b28-6f75-a5d5-9e9d-cb75b5521f7e,701e0b28-6f75-a5d5-4d65-6e649a1f6bef,140,Influenza  split virus  trivalent  PF,136.00
+2023-04-02T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-967a-ed567e9bdf6e,140,Influenza  split virus  trivalent  PF,136.00
+2023-04-02T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-967a-ed567e9bdf6e,133,Pneumococcal conjugate PCV 13,136.00
+2022-05-12T09:18:47Z,701e0b28-6f75-a5d5-9e9d-cb75b5521f7e,701e0b28-6f75-a5d5-be15-943d5ef69328,121,zoster vaccine  live,136.00
+2022-05-12T09:18:47Z,701e0b28-6f75-a5d5-9e9d-cb75b5521f7e,701e0b28-6f75-a5d5-be15-943d5ef69328,140,Influenza  split virus  trivalent  PF,136.00
+2024-04-07T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-7b52-5f5295ba0810,140,Influenza  split virus  trivalent  PF,136.00
+2024-04-07T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-7b52-5f5295ba0810,33,pneumococcal polysaccharide vaccine  23 valent,136.00
+2023-05-18T09:18:47Z,701e0b28-6f75-a5d5-9e9d-cb75b5521f7e,701e0b28-6f75-a5d5-3ecf-c29479cb1817,121,zoster vaccine  live,136.00
+2023-05-18T09:18:47Z,701e0b28-6f75-a5d5-9e9d-cb75b5521f7e,701e0b28-6f75-a5d5-3ecf-c29479cb1817,140,Influenza  split virus  trivalent  PF,136.00
+2023-05-18T09:18:47Z,701e0b28-6f75-a5d5-9e9d-cb75b5521f7e,701e0b28-6f75-a5d5-3ecf-c29479cb1817,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2024-05-23T09:18:47Z,701e0b28-6f75-a5d5-9e9d-cb75b5521f7e,701e0b28-6f75-a5d5-95ce-d1e19f937237,140,Influenza  split virus  trivalent  PF,136.00
+2025-05-29T09:18:47Z,701e0b28-6f75-a5d5-9e9d-cb75b5521f7e,701e0b28-6f75-a5d5-258a-c6486797f730,140,Influenza  split virus  trivalent  PF,136.00
+2025-04-13T16:35:27Z,820662cc-c408-e0ff-d24e-56ad297054ce,820662cc-c408-e0ff-73dc-7a7a910db016,140,Influenza  split virus  trivalent  PF,136.00
+2016-06-03T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-d23c-b6a50fd58e24,140,Influenza  split virus  trivalent  PF,136.00
+2017-06-09T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-707d-049be688f2ac,140,Influenza  split virus  trivalent  PF,136.00
+2018-06-15T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-c07d-d52d76868e1f,140,Influenza  split virus  trivalent  PF,136.00
+2019-06-21T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-c4c1-fdda6bc0ad1a,140,Influenza  split virus  trivalent  PF,136.00
+2020-06-26T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-2a53-1f1c05ded26a,140,Influenza  split virus  trivalent  PF,136.00
+2021-02-19T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-730b-1de4a9fa3bae,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-03-19T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-7b35-559db808fcee,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-04-02T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-5395-c83637f37f9f,140,Influenza  split virus  trivalent  PF,136.00
+2022-07-08T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-dba1-d18980a61576,140,Influenza  split virus  trivalent  PF,136.00
+2022-07-08T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-dba1-d18980a61576,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2023-07-14T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-b5b2-ec6d7c94cd49,140,Influenza  split virus  trivalent  PF,136.00
+2024-04-26T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-7e05-bfd1ea84059e,140,Influenza  split virus  trivalent  PF,136.00
+2025-07-25T13:03:33Z,2ddb4d9f-35ee-ba86-4b04-46800d742c3d,2ddb4d9f-35ee-ba86-5003-60cd9eb3471a,140,Influenza  split virus  trivalent  PF,136.00
+2016-06-28T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-03b1-354e9c367662,140,Influenza  split virus  trivalent  PF,136.00
+2017-07-04T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-1cd6-b1e02c4b53e5,140,Influenza  split virus  trivalent  PF,136.00
+2018-07-10T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-d4cd-24c71feed558,140,Influenza  split virus  trivalent  PF,136.00
+2019-07-16T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-fad6-384f540b0c7b,140,Influenza  split virus  trivalent  PF,136.00
+2020-07-21T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-0c4b-b50f9274938a,140,Influenza  split virus  trivalent  PF,136.00
+2021-07-27T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-c175-f22a07ecf769,115,Tdap,136.00
+2021-07-27T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-c175-f22a07ecf769,140,Influenza  split virus  trivalent  PF,136.00
+2021-07-27T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-c175-f22a07ecf769,62,HPV  quadrivalent,136.00
+2021-07-27T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-c175-f22a07ecf769,114,meningococcal MCV4P,136.00
+2022-07-19T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-22bb-6e2b8d148f3c,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2022-08-02T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-b21b-ebd0aa3240ea,140,Influenza  split virus  trivalent  PF,136.00
+2022-08-02T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-b21b-ebd0aa3240ea,62,HPV  quadrivalent,136.00
+2022-08-16T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-606c-d93745b17811,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2023-08-08T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-badc-591b6c81f53b,140,Influenza  split virus  trivalent  PF,136.00
+2023-08-08T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-badc-591b6c81f53b,62,HPV  quadrivalent,136.00
+2024-08-13T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-db19-1b2170747bb9,140,Influenza  split virus  trivalent  PF,136.00
+2025-08-19T18:14:35Z,460c325f-448d-6213-225b-305c3aaeddc3,460c325f-448d-6213-4074-406ad60321f1,140,Influenza  split virus  trivalent  PF,136.00
+2016-02-29T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-af38-d01ff1d9a43f,140,Influenza  split virus  trivalent  PF,136.00
+2017-03-06T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-e628-0e6b0d698da3,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-12T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-5e62-14337621786f,115,Tdap,136.00
+2018-03-12T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-5e62-14337621786f,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-12T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-5e62-14337621786f,62,HPV  quadrivalent,136.00
+2018-03-12T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-5e62-14337621786f,114,meningococcal MCV4P,136.00
+2019-03-18T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-e21b-da425268575a,140,Influenza  split virus  trivalent  PF,136.00
+2019-03-18T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-e21b-da425268575a,62,HPV  quadrivalent,136.00
+2020-03-23T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-3e23-54dd41e5adc9,140,Influenza  split virus  trivalent  PF,136.00
+2020-03-23T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-3e23-54dd41e5adc9,62,HPV  quadrivalent,136.00
+2021-03-29T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-533a-aa3402863be5,140,Influenza  split virus  trivalent  PF,136.00
+2021-08-09T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-d7c1-b836135c75e2,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-08-30T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-1ca6-73c22a574d94,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-04-04T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-21c9-db5e0aafed9a,140,Influenza  split virus  trivalent  PF,136.00
+2023-04-10T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-0a9a-3212f1025183,140,Influenza  split virus  trivalent  PF,136.00
+2023-04-10T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-0a9a-3212f1025183,114,meningococcal MCV4P,136.00
+2024-04-15T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-8e94-e9dcce028442,140,Influenza  split virus  trivalent  PF,136.00
+2025-04-21T02:51:13Z,59942799-3ff0-5a1c-7991-f574461bea36,59942799-3ff0-5a1c-8d5d-082e8f619f4d,140,Influenza  split virus  trivalent  PF,136.00
+2016-10-22T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-e3c6-453dd6bafa9b,140,Influenza  split virus  trivalent  PF,136.00
+2017-10-28T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-275e-abd399280f62,140,Influenza  split virus  trivalent  PF,136.00
+2018-10-13T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-0a73-5b3ad12ebeb6,140,Influenza  split virus  trivalent  PF,136.00
+2018-10-13T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-0a73-5b3ad12ebeb6,133,Pneumococcal conjugate PCV 13,136.00
+2019-11-09T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-5948-21971417d927,140,Influenza  split virus  trivalent  PF,136.00
+2019-11-09T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-5948-21971417d927,33,pneumococcal polysaccharide vaccine  23 valent,136.00
+2020-11-14T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-0d18-f475407fb070,140,Influenza  split virus  trivalent  PF,136.00
+2021-01-30T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-01b1-19eb97a8266c,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-02-27T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-bb80-eb96575ccc4e,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-11-20T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-859f-94dd3c1e7ba8,140,Influenza  split virus  trivalent  PF,136.00
+2022-11-26T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-12ca-35a05d292e76,140,Influenza  split virus  trivalent  PF,136.00
+2023-12-02T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-cdb0-d9fd92734e7a,140,Influenza  split virus  trivalent  PF,136.00
+2024-12-07T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-182c-19667cc5745f,140,Influenza  split virus  trivalent  PF,136.00
+2024-12-07T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-182c-19667cc5745f,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2025-12-13T19:31:30Z,227c2c88-f27e-8b1b-05b6-c90911edcca9,227c2c88-f27e-8b1b-0627-bb9fae7dfbcf,140,Influenza  split virus  trivalent  PF,136.00
+2016-09-09T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-6300-8851bf971370,140,Influenza  split virus  trivalent  PF,136.00
+2017-09-15T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-81c5-c42e62a4b0dc,115,Tdap,136.00
+2017-09-15T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-81c5-c42e62a4b0dc,140,Influenza  split virus  trivalent  PF,136.00
+2017-09-15T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-81c5-c42e62a4b0dc,62,HPV  quadrivalent,136.00
+2017-09-15T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-81c5-c42e62a4b0dc,114,meningococcal MCV4P,136.00
+2018-09-21T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-6a1a-f1735343eea8,140,Influenza  split virus  trivalent  PF,136.00
+2018-09-21T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-6a1a-f1735343eea8,62,HPV  quadrivalent,136.00
+2019-09-27T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-7603-3255a3d34678,140,Influenza  split virus  trivalent  PF,136.00
+2019-09-27T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-7603-3255a3d34678,62,HPV  quadrivalent,136.00
+2020-10-02T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-8e7a-c4a79ef2a7ba,140,Influenza  split virus  trivalent  PF,136.00
+2021-10-08T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-10a9-bac374e0fb5d,140,Influenza  split virus  trivalent  PF,136.00
+2021-11-26T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-722c-2f1fa300576b,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-12-17T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-56b1-8423eb8e69d5,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-10-14T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-e103-4e3317ee7608,140,Influenza  split virus  trivalent  PF,136.00
+2022-10-14T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-e103-4e3317ee7608,114,meningococcal MCV4P,136.00
+2023-10-20T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-8e5c-8f7755288f9c,140,Influenza  split virus  trivalent  PF,136.00
+2024-10-25T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-f667-78767bf9edda,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-02T07:20:24Z,d35ec3c8-17d4-17dd-f8ea-f6487344b0a8,d35ec3c8-17d4-17dd-993b-11e8b371675e,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-02T07:20:24Z,d35ec3c8-17d4-17dd-f8ea-f6487344b0a8,d35ec3c8-17d4-17dd-993b-11e8b371675e,52,Hep A  adult,136.00
+2025-10-31T10:37:22Z,c01c5085-67d3-8ff1-0625-cececfffbef4,c01c5085-67d3-8ff1-b275-c5d48fe32573,140,Influenza  split virus  trivalent  PF,136.00
+2020-03-06T07:20:24Z,d35ec3c8-17d4-17dd-f8ea-f6487344b0a8,d35ec3c8-17d4-17dd-f721-29246a8f08ea,140,Influenza  split virus  trivalent  PF,136.00
+2020-03-06T07:20:24Z,d35ec3c8-17d4-17dd-f8ea-f6487344b0a8,d35ec3c8-17d4-17dd-f721-29246a8f08ea,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2020-03-06T07:20:24Z,d35ec3c8-17d4-17dd-f8ea-f6487344b0a8,d35ec3c8-17d4-17dd-f721-29246a8f08ea,52,Hep A  adult,136.00
+2022-03-11T07:20:24Z,d35ec3c8-17d4-17dd-f8ea-f6487344b0a8,d35ec3c8-17d4-17dd-ce50-e08569bf481a,140,Influenza  split virus  trivalent  PF,136.00
+2024-03-15T07:20:24Z,d35ec3c8-17d4-17dd-f8ea-f6487344b0a8,d35ec3c8-17d4-17dd-c6f5-1ac71139db56,140,Influenza  split virus  trivalent  PF,136.00
+2016-08-24T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-bde4-57774d22575d,140,Influenza  split virus  trivalent  PF,136.00
+2017-08-30T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-46f6-8b6b9ec6973d,140,Influenza  split virus  trivalent  PF,136.00
+2018-09-05T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-b9c5-633b59a8a5ad,140,Influenza  split virus  trivalent  PF,136.00
+2019-09-11T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-8675-d18f799a1c15,140,Influenza  split virus  trivalent  PF,136.00
+2020-09-16T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-0afa-324479fa71af,140,Influenza  split virus  trivalent  PF,136.00
+2021-04-14T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-0433-ad93742ba1b3,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-05-05T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-fe6d-250eb51ca777,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-09-22T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-9dcf-ac060f662a05,121,zoster vaccine  live,136.00
+2021-09-22T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-9dcf-ac060f662a05,140,Influenza  split virus  trivalent  PF,136.00
+2022-09-28T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-978a-85a0368f8036,121,zoster vaccine  live,136.00
+2022-09-28T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-978a-85a0368f8036,140,Influenza  split virus  trivalent  PF,136.00
+2022-09-28T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-978a-85a0368f8036,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2023-10-04T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-79fb-dbb5fa45ec8d,140,Influenza  split virus  trivalent  PF,136.00
+2024-10-09T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-1ec7-ebc0f752aeaf,140,Influenza  split virus  trivalent  PF,136.00
+2025-10-15T09:45:11Z,998a9edf-ee67-92cf-a321-91e488c116c7,998a9edf-ee67-92cf-f916-bd55cd710467,140,Influenza  split virus  trivalent  PF,136.00
+2016-11-17T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-caa2-4c76082e4d92,140,Influenza  split virus  trivalent  PF,136.00
+2017-11-23T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-c87a-8a3926d789c0,140,Influenza  split virus  trivalent  PF,136.00
+2018-11-29T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-5641-6d0ac60af7ce,140,Influenza  split virus  trivalent  PF,136.00
+2019-12-05T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-3bf1-b45328fc2d55,140,Influenza  split virus  trivalent  PF,136.00
+2020-12-10T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-1300-b34e5882bb79,140,Influenza  split virus  trivalent  PF,136.00
+2020-12-10T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-1300-b34e5882bb79,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2021-02-18T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-73ae-f04c99918be5,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-03-11T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-195f-1df411563d97,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-12-16T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-ff67-e2a7ca9133fa,140,Influenza  split virus  trivalent  PF,136.00
+2022-12-22T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-6bc5-ad8da2cb8b0e,140,Influenza  split virus  trivalent  PF,136.00
+2023-12-28T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-f4db-98ff57e6e986,140,Influenza  split virus  trivalent  PF,136.00
+2025-01-02T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-b550-52f4e5213b94,140,Influenza  split virus  trivalent  PF,136.00
+2026-01-08T23:19:22Z,cfe00efc-89ed-ada3-3763-d710e99fe3c9,cfe00efc-89ed-ada3-83f8-030f2fdb2bdf,140,Influenza  split virus  trivalent  PF,136.00
+2016-12-01T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-2a90-801f9294aab7,115,Tdap,136.00
+2016-12-01T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-2a90-801f9294aab7,140,Influenza  split virus  trivalent  PF,136.00
+2016-12-01T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-2a90-801f9294aab7,62,HPV  quadrivalent,136.00
+2016-12-01T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-2a90-801f9294aab7,114,meningococcal MCV4P,136.00
+2017-12-07T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-7d21-80729afe5dee,140,Influenza  split virus  trivalent  PF,136.00
+2017-12-07T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-7d21-80729afe5dee,62,HPV  quadrivalent,136.00
+2018-12-13T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-a37c-4620aed453fe,140,Influenza  split virus  trivalent  PF,136.00
+2018-12-13T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-a37c-4620aed453fe,62,HPV  quadrivalent,136.00
+2019-12-19T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-54a4-297bd2eccced,140,Influenza  split virus  trivalent  PF,136.00
+2017-01-15T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-b31f-a33c8a3881f9,140,Influenza  split virus  trivalent  PF,136.00
+2016-12-12T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-0bfe-97acfb2e7e1a,140,Influenza  split virus  trivalent  PF,136.00
+2018-01-21T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-d335-09b3e4d81d7a,140,Influenza  split virus  trivalent  PF,136.00
+2020-12-24T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-5015-2bb168cb5783,140,Influenza  split virus  trivalent  PF,136.00
+2017-12-18T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-31e9-e8bd3a80daec,140,Influenza  split virus  trivalent  PF,136.00
+2021-10-14T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-623a-764b59b88ab4,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-11-11T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-c399-26b88f49f54f,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-12-30T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-e7de-c8a2cc7c7eba,140,Influenza  split virus  trivalent  PF,136.00
+2021-12-30T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-e7de-c8a2cc7c7eba,114,meningococcal MCV4P,136.00
+2019-01-27T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-f5f7-30a402794246,140,Influenza  split virus  trivalent  PF,136.00
+2018-12-24T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-272c-8ff98f45efeb,115,Tdap,136.00
+2018-12-24T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-272c-8ff98f45efeb,140,Influenza  split virus  trivalent  PF,136.00
+2018-12-24T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-272c-8ff98f45efeb,62,HPV  quadrivalent,136.00
+2018-12-24T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-272c-8ff98f45efeb,114,meningococcal MCV4P,136.00
+2019-12-30T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-c9b3-ab6bbc892dc6,140,Influenza  split virus  trivalent  PF,136.00
+2023-01-05T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-20c7-7ba9f76d5d72,140,Influenza  split virus  trivalent  PF,136.00
+2019-12-30T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-c9b3-ab6bbc892dc6,62,HPV  quadrivalent,136.00
+2021-01-04T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-b44e-d9b97efe2d4d,140,Influenza  split virus  trivalent  PF,136.00
+2021-01-04T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-b44e-d9b97efe2d4d,62,HPV  quadrivalent,136.00
+2024-01-11T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-817f-4dab375acf47,140,Influenza  split virus  trivalent  PF,136.00
+2022-01-10T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-b20c-c5b45faa0d64,140,Influenza  split virus  trivalent  PF,136.00
+2023-01-16T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-b22a-048b7881d9f8,140,Influenza  split virus  trivalent  PF,136.00
+2020-02-02T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-f4c6-da50bb13c8b0,140,Influenza  split virus  trivalent  PF,136.00
+2024-01-22T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-eadb-a34eea9f1f0a,140,Influenza  split virus  trivalent  PF,136.00
+2024-01-22T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-eadb-a34eea9f1f0a,114,meningococcal MCV4P,136.00
+2025-01-16T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-538e-3d2948f06855,140,Influenza  split virus  trivalent  PF,136.00
+2025-01-27T05:16:49Z,dc422bac-4986-fc8a-1f4a-b30344282595,dc422bac-4986-fc8a-de2d-33661924b14e,140,Influenza  split virus  trivalent  PF,136.00
+2017-02-08T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-b487-904f3f6f697f,140,Influenza  split virus  trivalent  PF,136.00
+2026-01-22T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-e76f-906528c6dc3e,140,Influenza  split virus  trivalent  PF,136.00
+2026-01-22T12:02:05Z,bada8528-b5ab-752d-2910-259954897039,bada8528-b5ab-752d-e76f-906528c6dc3e,43,Hep B  adult,136.00
+2018-02-14T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-76e3-ede7e471cded,140,Influenza  split virus  trivalent  PF,136.00
+2019-02-20T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-bbcc-5c2214b6cec6,140,Influenza  split virus  trivalent  PF,136.00
+2021-04-14T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-bcb0-a21b38ba0146,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-05-12T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-408d-f2c9c9faf25f,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-12-15T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-ab81-ac96c9bedaad,140,Influenza  split virus  trivalent  PF,136.00
+2021-12-15T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-ab81-ac96c9bedaad,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2021-12-15T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-ab81-ac96c9bedaad,43,Hep B  adult,136.00
+2021-12-15T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-ab81-ac96c9bedaad,114,meningococcal MCV4P,136.00
+2022-02-23T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-7245-380fa72551ed,140,Influenza  split virus  trivalent  PF,136.00
+2022-02-23T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-7245-380fa72551ed,43,Hep B  adult,136.00
+2021-02-07T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-eed2-8142e8989f79,140,Influenza  split virus  trivalent  PF,136.00
+2025-02-26T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-b6d5-ca8071844728,140,Influenza  split virus  trivalent  PF,136.00
+2025-03-05T09:11:26Z,fab921df-77fb-962f-1db0-17fcf0f3f104,fab921df-77fb-962f-4bed-9d3991f3fb18,140,Influenza  split virus  trivalent  PF,136.00
+2021-07-04T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-cfba-33599042585f,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-08-01T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-7b14-0c54069fe199,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2022-02-13T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-d690-b0b1b3544642,121,zoster vaccine  live,136.00
+2022-02-13T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-d690-b0b1b3544642,140,Influenza  split virus  trivalent  PF,136.00
+2023-02-19T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-2c44-2f62c3d9680e,121,zoster vaccine  live,136.00
+2023-02-19T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-2c44-2f62c3d9680e,140,Influenza  split virus  trivalent  PF,136.00
+2023-02-19T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-2c44-2f62c3d9680e,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2024-02-25T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-67df-c0c6002d841d,140,Influenza  split virus  trivalent  PF,136.00
+2025-03-02T04:07:31Z,81ccf735-c6a8-0b73-00f7-72ca07f69e4c,81ccf735-c6a8-0b73-c5e0-52c82f410aa0,140,Influenza  split virus  trivalent  PF,136.00
+2016-07-20T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-8bfc-730b46481d7f,140,Influenza  split virus  trivalent  PF,136.00
+2017-07-26T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-aa31-5ee46ff76602,140,Influenza  split virus  trivalent  PF,136.00
+2016-06-21T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-6af6-f3eeb5ae63c5,115,Tdap,136.00
+2016-06-21T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-6af6-f3eeb5ae63c5,140,Influenza  split virus  trivalent  PF,136.00
+2016-06-21T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-6af6-f3eeb5ae63c5,62,HPV  quadrivalent,136.00
+2016-06-21T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-6af6-f3eeb5ae63c5,114,meningococcal MCV4P,136.00
+2018-08-01T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-798d-885290b5dc8c,140,Influenza  split virus  trivalent  PF,136.00
+2019-08-07T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-9a3f-e133c6b3b1ab,140,Influenza  split virus  trivalent  PF,136.00
+2019-08-07T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-9a3f-e133c6b3b1ab,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2020-08-12T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-cdb7-87102da91594,140,Influenza  split virus  trivalent  PF,136.00
+2021-04-28T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-4351-2c285fc5c70f,212,COVID-19 vaccine  vector-nr  rS-Ad26  PF  0.5 mL,136.00
+2021-08-18T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-c907-438eac04879c,140,Influenza  split virus  trivalent  PF,136.00
+2017-06-27T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-eebb-aebf96d7d23e,140,Influenza  split virus  trivalent  PF,136.00
+2017-06-27T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-eebb-aebf96d7d23e,62,HPV  quadrivalent,136.00
+2022-08-24T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-3763-90fbab520bc8,140,Influenza  split virus  trivalent  PF,136.00
+2016-02-23T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-e048-5eb967454036,140,Influenza  split virus  trivalent  PF,136.00
+2016-03-15T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-3518-b2fed2cb1798,140,Influenza  split virus  trivalent  PF,136.00
+2018-04-10T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-39ee-28e6221d18c9,140,Influenza  split virus  trivalent  PF,136.00
+2018-04-10T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-39ee-28e6221d18c9,62,HPV  quadrivalent,136.00
+2018-03-20T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-80cd-a0f27a8e25c2,140,Influenza  split virus  trivalent  PF,136.00
+2019-07-09T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-7755-58dd5ff3a321,140,Influenza  split virus  trivalent  PF,136.00
+2020-07-14T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-95ac-f68b22728a81,140,Influenza  split virus  trivalent  PF,136.00
+2021-06-01T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-5c82-c046ff501dc8,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2020-02-25T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-01de-70c1f1da9d6e,121,zoster vaccine  live,136.00
+2020-02-25T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-01de-70c1f1da9d6e,140,Influenza  split virus  trivalent  PF,136.00
+2021-06-29T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-7ced-7429702c5aad,207,COVID-19  mRNA  LNP-S  PF  100 mcg/0.5mL dose or 50 mcg/0.25mL dose,136.00
+2021-07-20T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-d7c0-39453da58699,140,Influenza  split virus  trivalent  PF,136.00
+2021-07-20T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-d7c0-39453da58699,114,meningococcal MCV4P,136.00
+2023-08-30T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-42b7-7ead6d1542de,140,Influenza  split virus  trivalent  PF,136.00
+2023-08-30T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-42b7-7ead6d1542de,133,Pneumococcal conjugate PCV 13,136.00
+2022-07-26T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-8398-092785982695,140,Influenza  split virus  trivalent  PF,136.00
+2023-08-01T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-218d-95926be9db73,140,Influenza  split virus  trivalent  PF,136.00
+2021-03-02T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-4500-7ed068ad7630,121,zoster vaccine  live,136.00
+2021-03-02T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-4500-7ed068ad7630,140,Influenza  split virus  trivalent  PF,136.00
+2021-03-02T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-4500-7ed068ad7630,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2024-09-04T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-7832-b03dad637253,140,Influenza  split virus  trivalent  PF,136.00
+2024-09-04T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-7832-b03dad637253,33,pneumococcal polysaccharide vaccine  23 valent,136.00
+2024-08-06T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-235f-a5199af0185c,140,Influenza  split virus  trivalent  PF,136.00
+2025-09-10T10:11:14Z,803f0c3b-530a-f9f5-cdbf-8c0a79f3d5da,803f0c3b-530a-f9f5-b56d-abe03423c111,140,Influenza  split virus  trivalent  PF,136.00
+2021-08-10T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-6932-a34529379acd,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-08-31T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-d5e3-de06c3d065a7,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-03-08T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-19e7-72587a8b5236,140,Influenza  split virus  trivalent  PF,136.00
+2023-03-14T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-2563-84079cf2e869,140,Influenza  split virus  trivalent  PF,136.00
+2025-08-12T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-27f2-11bc5523b444,140,Influenza  split virus  trivalent  PF,136.00
+2025-08-12T07:22:36Z,e206610d-0f7d-4a98-cc67-392d99c570e3,e206610d-0f7d-4a98-27f2-11bc5523b444,43,Hep B  adult,136.00
+2024-03-19T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-8232-08e8cac0fa08,140,Influenza  split virus  trivalent  PF,136.00
+2025-03-25T18:29:58Z,ea52e2b7-89e5-c092-9141-af6cd495f21a,ea52e2b7-89e5-c092-b5a5-915ea58398fe,140,Influenza  split virus  trivalent  PF,136.00
+2006-04-17T15:10:14Z,60577d6d-4a66-5550-1587-0c77d23d3768,60577d6d-4a66-5550-718a-6d7951aa687b,140,Influenza  split virus  trivalent  PF,136.00
+2007-04-23T15:10:14Z,60577d6d-4a66-5550-1587-0c77d23d3768,60577d6d-4a66-5550-115a-c2babe1f0f82,140,Influenza  split virus  trivalent  PF,136.00
+2008-04-28T15:10:14Z,60577d6d-4a66-5550-1587-0c77d23d3768,60577d6d-4a66-5550-1aaf-f22501ef211e,140,Influenza  split virus  trivalent  PF,136.00
+2009-05-04T15:10:14Z,60577d6d-4a66-5550-1587-0c77d23d3768,60577d6d-4a66-5550-d778-429125e4a0f9,140,Influenza  split virus  trivalent  PF,136.00
+2010-05-10T15:10:14Z,60577d6d-4a66-5550-1587-0c77d23d3768,60577d6d-4a66-5550-6fac-7196477b8520,140,Influenza  split virus  trivalent  PF,136.00
+2011-05-16T15:10:14Z,60577d6d-4a66-5550-1587-0c77d23d3768,60577d6d-4a66-5550-5cb6-5b3cfc60f02e,140,Influenza  split virus  trivalent  PF,136.00
+2012-05-21T15:10:14Z,60577d6d-4a66-5550-1587-0c77d23d3768,60577d6d-4a66-5550-ca09-8a7da14b1d24,140,Influenza  split virus  trivalent  PF,136.00
+2012-05-21T15:10:14Z,60577d6d-4a66-5550-1587-0c77d23d3768,60577d6d-4a66-5550-ca09-8a7da14b1d24,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2013-05-27T15:10:14Z,60577d6d-4a66-5550-1587-0c77d23d3768,60577d6d-4a66-5550-a800-58ddd26064fb,140,Influenza  split virus  trivalent  PF,136.00
+2014-06-02T15:10:14Z,60577d6d-4a66-5550-1587-0c77d23d3768,60577d6d-4a66-5550-613d-c676480d03f2,140,Influenza  split virus  trivalent  PF,136.00
+2015-06-08T15:10:14Z,60577d6d-4a66-5550-1587-0c77d23d3768,60577d6d-4a66-5550-b1cf-1edd03dcdb8e,140,Influenza  split virus  trivalent  PF,136.00
+2016-12-19T23:30:34Z,79d86b7b-50bd-bf54-81a0-50ef18b6dc6b,79d86b7b-50bd-bf54-104d-0d504b28a89d,140,Influenza  split virus  trivalent  PF,136.00
+2019-04-22T23:30:34Z,79d86b7b-50bd-bf54-81a0-50ef18b6dc6b,79d86b7b-50bd-bf54-5e74-8fa565548a78,140,Influenza  split virus  trivalent  PF,136.00
+2019-12-23T23:30:34Z,79d86b7b-50bd-bf54-81a0-50ef18b6dc6b,79d86b7b-50bd-bf54-d401-f40aecae2563,140,Influenza  split virus  trivalent  PF,136.00
+2021-08-16T23:30:34Z,79d86b7b-50bd-bf54-81a0-50ef18b6dc6b,79d86b7b-50bd-bf54-c406-9b1e3bb61d3b,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-09-06T23:30:34Z,79d86b7b-50bd-bf54-81a0-50ef18b6dc6b,79d86b7b-50bd-bf54-1337-9122e9bcb664,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-12-26T23:30:34Z,79d86b7b-50bd-bf54-81a0-50ef18b6dc6b,79d86b7b-50bd-bf54-251d-f90298d80ddf,140,Influenza  split virus  trivalent  PF,136.00
+2022-12-26T23:30:34Z,79d86b7b-50bd-bf54-81a0-50ef18b6dc6b,79d86b7b-50bd-bf54-251d-f90298d80ddf,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2025-12-29T23:30:34Z,79d86b7b-50bd-bf54-81a0-50ef18b6dc6b,79d86b7b-50bd-bf54-7ee8-9a8f9ffe1b61,140,Influenza  split virus  trivalent  PF,136.00
+2016-05-23T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-8b03-f99a2bf3df94,140,Influenza  split virus  trivalent  PF,136.00
+2017-05-29T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-612f-960de5482aa5,140,Influenza  split virus  trivalent  PF,136.00
+2018-06-04T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-3f55-281822a569eb,140,Influenza  split virus  trivalent  PF,136.00
+2016-04-02T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-6016-932de574ea8d,140,Influenza  split virus  trivalent  PF,136.00
+2017-04-08T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-558d-f61016185a8b,140,Influenza  split virus  trivalent  PF,136.00
+2018-04-14T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-4abd-974576989e57,140,Influenza  split virus  trivalent  PF,136.00
+2019-04-20T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-1d59-55c4612586cd,140,Influenza  split virus  trivalent  PF,136.00
+2019-06-10T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-b4f0-9379df1717b1,140,Influenza  split virus  trivalent  PF,136.00
+2019-06-10T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-b4f0-9379df1717b1,133,Pneumococcal conjugate PCV 13,136.00
+2020-04-25T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-1718-cbe5007e72a1,140,Influenza  split virus  trivalent  PF,136.00
+2021-04-24T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-b93a-48180e0009b1,140,Influenza  split virus  trivalent  PF,136.00
+2020-06-15T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-8962-e5103caa9b35,140,Influenza  split virus  trivalent  PF,136.00
+2020-06-15T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-8962-e5103caa9b35,33,pneumococcal polysaccharide vaccine  23 valent,136.00
+2021-05-08T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-592d-e2cf3340fd69,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-05-29T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-653c-8b68935c5f39,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-05-07T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-c6ee-a0b979bd3139,140,Influenza  split virus  trivalent  PF,136.00
+2021-06-21T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-88a6-a812298501b2,140,Influenza  split virus  trivalent  PF,136.00
+2023-05-13T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-2dc6-e55f73cdbb9e,140,Influenza  split virus  trivalent  PF,136.00
+2024-05-18T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-70b6-aa66e14c7bbf,140,Influenza  split virus  trivalent  PF,136.00
+2021-07-26T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-2377-8e61adc1f48c,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2025-05-24T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-2791-d3abcc4023fc,140,Influenza  split virus  trivalent  PF,136.00
+2025-05-24T19:40:11Z,af6da591-b95e-6b56-7c45-dbddab6042b7,af6da591-b95e-6b56-2791-d3abcc4023fc,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2021-08-16T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-fca4-15c2ce614fc0,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-06-27T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-60a0-aa6719c7b705,140,Influenza  split virus  trivalent  PF,136.00
+2023-07-03T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-818d-d4feebf33b75,140,Influenza  split virus  trivalent  PF,136.00
+2024-07-08T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-2441-2db8e45fa6ab,140,Influenza  split virus  trivalent  PF,136.00
+2024-09-09T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-ca57-9162ef823be8,140,Influenza  split virus  trivalent  PF,136.00
+2025-07-14T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-da8d-eaaeb1fc50a0,140,Influenza  split virus  trivalent  PF,136.00
+2025-07-14T06:58:53Z,15a2306b-1099-f0d1-b5e6-ac881eea49e4,15a2306b-1099-f0d1-da8d-eaaeb1fc50a0,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2016-04-11T02:01:17Z,a7dab4b1-686d-adff-ae31-3d42c377fdf8,a7dab4b1-686d-adff-eb35-4207a2a9624f,140,Influenza  split virus  trivalent  PF,136.00
+2016-04-11T02:01:17Z,a7dab4b1-686d-adff-ae31-3d42c377fdf8,a7dab4b1-686d-adff-eb35-4207a2a9624f,62,HPV  quadrivalent,136.00
+2017-04-17T02:01:17Z,a7dab4b1-686d-adff-ae31-3d42c377fdf8,a7dab4b1-686d-adff-5cf0-c8823f61d688,140,Influenza  split virus  trivalent  PF,136.00
+2018-04-23T02:01:17Z,a7dab4b1-686d-adff-ae31-3d42c377fdf8,a7dab4b1-686d-adff-ede6-a89deac3e80e,140,Influenza  split virus  trivalent  PF,136.00
+2019-04-29T02:01:17Z,a7dab4b1-686d-adff-ae31-3d42c377fdf8,a7dab4b1-686d-adff-cf53-ed682022db18,140,Influenza  split virus  trivalent  PF,136.00
+2020-05-04T02:01:17Z,a7dab4b1-686d-adff-ae31-3d42c377fdf8,a7dab4b1-686d-adff-bb13-d6b4f1ca44b9,140,Influenza  split virus  trivalent  PF,136.00
+2020-05-04T02:01:17Z,a7dab4b1-686d-adff-ae31-3d42c377fdf8,a7dab4b1-686d-adff-bb13-d6b4f1ca44b9,114,meningococcal MCV4P,136.00
+2021-05-10T02:01:17Z,a7dab4b1-686d-adff-ae31-3d42c377fdf8,a7dab4b1-686d-adff-f2ea-95321d2c2302,140,Influenza  split virus  trivalent  PF,136.00
+2022-05-16T02:01:17Z,a7dab4b1-686d-adff-ae31-3d42c377fdf8,a7dab4b1-686d-adff-1131-f63aea069e9a,140,Influenza  split virus  trivalent  PF,136.00
+2023-05-22T02:01:17Z,a7dab4b1-686d-adff-ae31-3d42c377fdf8,a7dab4b1-686d-adff-2226-2327effc1d18,140,Influenza  split virus  trivalent  PF,136.00
+2016-12-20T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-fe58-88ac7366c3e0,121,zoster vaccine  live,136.00
+2016-12-20T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-fe58-88ac7366c3e0,140,Influenza  split virus  trivalent  PF,136.00
+2016-12-20T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-fe58-88ac7366c3e0,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2017-12-26T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-5e34-46d22c4978b0,140,Influenza  split virus  trivalent  PF,136.00
+2019-01-01T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-db6b-581503a8ec39,140,Influenza  split virus  trivalent  PF,136.00
+2020-01-07T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-2975-10e592e6be12,140,Influenza  split virus  trivalent  PF,136.00
+2016-06-05T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-36e0-a1ae4cb6e3a3,140,Influenza  split virus  trivalent  PF,136.00
+2016-06-05T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-36e0-a1ae4cb6e3a3,62,HPV  quadrivalent,136.00
+2021-01-12T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-4431-eff5f36dc227,140,Influenza  split virus  trivalent  PF,136.00
+2021-05-11T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-9fef-c4b9c4ff8572,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-06-01T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-8b45-f4527bba9c11,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2017-06-11T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-b9d9-6f2d49af7a26,140,Influenza  split virus  trivalent  PF,136.00
+2022-01-18T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-a950-e4b4983f542a,140,Influenza  split virus  trivalent  PF,136.00
+2022-11-22T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-c2b9-5ced21879933,140,Influenza  split virus  trivalent  PF,136.00
+2018-06-17T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-5041-077704166cf3,140,Influenza  split virus  trivalent  PF,136.00
+2024-01-30T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-273e-212fdec149d1,140,Influenza  split virus  trivalent  PF,136.00
+2025-02-04T17:35:05Z,8e0f19d9-36f5-1415-e21f-45583084561b,8e0f19d9-36f5-1415-024a-49a45ec0c55d,140,Influenza  split virus  trivalent  PF,136.00
+2019-06-23T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-fcaf-9992e6c73540,140,Influenza  split virus  trivalent  PF,136.00
+2019-06-23T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-fcaf-9992e6c73540,114,meningococcal MCV4P,136.00
+2020-06-28T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-e759-00aa7208b130,140,Influenza  split virus  trivalent  PF,136.00
+2021-07-04T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-7077-67688d29a4d5,140,Influenza  split virus  trivalent  PF,136.00
+2022-07-10T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-3eff-35767a226373,140,Influenza  split virus  trivalent  PF,136.00
+2025-07-13T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-2233-c0b4285a74e9,140,Influenza  split virus  trivalent  PF,136.00
+2025-07-13T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-2233-c0b4285a74e9,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2025-07-13T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-2233-c0b4285a74e9,43,Hep B  adult,136.00
+2025-07-13T09:59:26Z,ebfa8876-3ac8-fcd7-a949-4d4b5d721333,ebfa8876-3ac8-fcd7-2233-c0b4285a74e9,114,meningococcal MCV4P,136.00
+2017-05-21T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-f0b8-ad98bec1c647,140,Influenza  split virus  trivalent  PF,136.00
+2018-05-27T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-df3f-6722c59e78dc,140,Influenza  split virus  trivalent  PF,136.00
+2019-06-02T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-d614-6cee50851b8b,140,Influenza  split virus  trivalent  PF,136.00
+2020-06-07T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-4630-b035085b975a,140,Influenza  split virus  trivalent  PF,136.00
+2021-04-04T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-a2f2-ca27c46ef496,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-04-25T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-31ce-88f6c7251b1e,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-06-13T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-99c2-ed6c36d5e1c9,140,Influenza  split virus  trivalent  PF,136.00
+2022-06-19T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-31de-b9fa1f953fda,140,Influenza  split virus  trivalent  PF,136.00
+2023-06-25T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-dbb5-07d49bb8c605,140,Influenza  split virus  trivalent  PF,136.00
+2023-06-25T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-dbb5-07d49bb8c605,52,Hep A  adult,136.00
+2024-06-30T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-3176-e824c174340a,140,Influenza  split virus  trivalent  PF,136.00
+2024-06-30T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-3176-e824c174340a,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2024-06-30T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-3176-e824c174340a,52,Hep A  adult,136.00
+2025-07-06T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-46ce-f249cec86f05,140,Influenza  split virus  trivalent  PF,136.00
+2025-12-21T21:24:34Z,328a7e69-4044-9d1c-92f0-42941a3a8526,328a7e69-4044-9d1c-6021-a79e7f0c7740,140,Influenza  split virus  trivalent  PF,136.00
+2016-04-03T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-cad9-1638b9d77ec7,140,Influenza  split virus  trivalent  PF,136.00
+2017-04-09T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-eb27-cf98be824243,140,Influenza  split virus  trivalent  PF,136.00
+2018-04-15T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-c5ca-17876efa6ae0,140,Influenza  split virus  trivalent  PF,136.00
+2018-04-15T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-c5ca-17876efa6ae0,114,meningococcal MCV4P,136.00
+2018-11-04T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-b5a4-c7888f730ce4,140,Influenza  split virus  trivalent  PF,136.00
+2020-04-26T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-454d-ff396a42424a,140,Influenza  split virus  trivalent  PF,136.00
+2021-05-02T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-6a4b-8a663b2e99f6,140,Influenza  split virus  trivalent  PF,136.00
+2021-09-19T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-8afe-370248c9735e,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-10-10T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-3b0e-916e169b9747,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2022-05-08T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-5f0e-9183c001a61d,140,Influenza  split virus  trivalent  PF,136.00
+2022-05-08T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-5f0e-9183c001a61d,43,Hep B  adult,136.00
+2022-05-15T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-1cee-5e11182ced9e,43,Hep B  adult,136.00
+2023-05-14T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-88e3-58b01c096a94,140,Influenza  split virus  trivalent  PF,136.00
+2023-05-14T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-88e3-58b01c096a94,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2023-05-14T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-88e3-58b01c096a94,43,Hep B  adult,136.00
+2023-05-14T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-88e3-58b01c096a94,114,meningococcal MCV4P,136.00
+2024-05-19T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-9236-475bdaa63f14,140,Influenza  split virus  trivalent  PF,136.00
+2025-05-25T19:01:46Z,ecd6f226-20bb-c46d-deaa-dc2bd6d97430,ecd6f226-20bb-c46d-5e89-f1e570d7dc66,140,Influenza  split virus  trivalent  PF,136.00
+2016-03-09T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-57bd-d96543fed33f,121,zoster vaccine  live,136.00
+2016-03-09T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-57bd-d96543fed33f,140,Influenza  split virus  trivalent  PF,136.00
+2016-03-09T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-57bd-d96543fed33f,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2017-03-15T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-bec3-4b764125af54,140,Influenza  split virus  trivalent  PF,136.00
+2018-03-21T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-679f-b2e567a81990,140,Influenza  split virus  trivalent  PF,136.00
+2019-03-27T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-584b-620300f32430,140,Influenza  split virus  trivalent  PF,136.00
+2020-04-01T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-d96e-ffe8e0ec86a3,140,Influenza  split virus  trivalent  PF,136.00
+2021-04-07T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-555c-c02509a00459,140,Influenza  split virus  trivalent  PF,136.00
+2021-05-12T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-a6be-e7a234ba051b,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-06-02T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-ab9a-f335fb268191,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-11-10T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-5f82-aa5c4371d892,140,Influenza  split virus  trivalent  PF,136.00
+2022-11-23T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-1609-497e42c78387,140,Influenza  split virus  trivalent  PF,136.00
+2024-04-24T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-3e2e-936767906c83,140,Influenza  split virus  trivalent  PF,136.00
+2025-04-30T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-1cb2-ea308299a2fc,140,Influenza  split virus  trivalent  PF,136.00
+2025-11-19T04:40:59Z,31070de9-c1dd-a63e-7d9d-28b43ec5c0bb,31070de9-c1dd-a63e-c956-b30365476cd0,140,Influenza  split virus  trivalent  PF,136.00
+2016-07-11T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-1098-759c5111e239,140,Influenza  split virus  trivalent  PF,136.00
+2016-07-11T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-1098-759c5111e239,133,Pneumococcal conjugate PCV 13,136.00
+2017-07-17T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-9855-7917a027f8cc,140,Influenza  split virus  trivalent  PF,136.00
+2017-07-17T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-9855-7917a027f8cc,33,pneumococcal polysaccharide vaccine  23 valent,136.00
+2018-07-23T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-1711-4a2bddcdd6e1,140,Influenza  split virus  trivalent  PF,136.00
+2019-07-29T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-2acf-5bc2efba4652,140,Influenza  split virus  trivalent  PF,136.00
+2020-08-03T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-6119-f7311191d531,140,Influenza  split virus  trivalent  PF,136.00
+2021-02-08T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-93ea-542c303e1808,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-03-01T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-9e4e-aea037d9c29a,208,COVID-19  mRNA  LNP-S  PF  30 mcg/0.3 mL dose,136.00
+2021-08-09T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-00f8-c40fdf9de7fa,140,Influenza  split virus  trivalent  PF,136.00
+2022-08-15T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-f22a-de307d2cb45a,140,Influenza  split virus  trivalent  PF,136.00
+2022-08-15T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-f22a-de307d2cb45a,113,Td (adult)  5 Lf tetanus toxoid  preservative free  adsorbed,136.00
+2023-08-21T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-385d-c346e0b8a5a5,140,Influenza  split virus  trivalent  PF,136.00
+2024-08-26T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-df35-37e4ce7b88f6,140,Influenza  split virus  trivalent  PF,136.00
+2025-03-31T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-d128-e6260fd54173,140,Influenza  split virus  trivalent  PF,136.00
+2025-09-01T15:10:14Z,9d9de30d-7d33-619b-634f-9421ed2813f3,9d9de30d-7d33-619b-ff79-07fe0cdef6c0,140,Influenza  split virus  trivalent  PF,136.00

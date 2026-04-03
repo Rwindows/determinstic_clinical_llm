@@ -1,0 +1,199 @@
+{
+  "test_case_id": "Arnette709_Terry864__2c62aa22",
+  "timestamp": "2026-03-31T15:45:01.644004",
+  "anchor_date": "2025-04-15",
+  "narrative_word_count": 303,
+  "oracle_counts": {
+    "observations": 14,
+    "conditions": 11,
+    "medications": 4
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 14,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.7857,
+      "interpretation_correctness": 1.0,
+      "matched": [
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2571-8",
+          "display": "Triglyceride [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "18262-6",
+          "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay"
+        },
+        {
+          "loinc": "2085-9",
+          "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        },
+        {
+          "loinc": "70274-6",
+          "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]"
+        },
+        {
+          "loinc": "76504-0",
+          "display": "Total score [HARK]"
+        },
+        {
+          "loinc": "55758-7",
+          "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
+        },
+        {
+          "loinc": "75626-2",
+          "display": "Total score [AUDIT-C]"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 181.52,
+          "claimed_value": 105.81,
+          "unit": "mg/dL",
+          "relative_diff_pct": 41.71
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 181.52,
+          "claimed_value": 46.41,
+          "unit": "mg/dL",
+          "relative_diff_pct": 74.43
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 66.9,
+          "claimed_value": 27.28,
+          "unit": "kg/m2",
+          "relative_diff_pct": 59.22
+        }
+      ],
+      "interpretation_errors": []
+    },
+    "conditions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 11,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "snomed_code": "224299000",
+          "display": "Received higher education"
+        },
+        {
+          "snomed_code": "266934004",
+          "display": "Transport problem"
+        },
+        {
+          "snomed_code": "713458007",
+          "display": "Lack of access to transportation"
+        },
+        {
+          "snomed_code": "162864005",
+          "display": "Body mass index 30+ - obesity"
+        },
+        {
+          "snomed_code": "161744009",
+          "display": "Past pregnancy history of miscarriage"
+        },
+        {
+          "snomed_code": "82423001",
+          "display": "Chronic pain"
+        },
+        {
+          "snomed_code": "278860009",
+          "display": "Chronic low back pain"
+        },
+        {
+          "snomed_code": "1121000119107",
+          "display": "Chronic neck pain"
+        },
+        {
+          "snomed_code": "73595000",
+          "display": "Stress"
+        },
+        {
+          "snomed_code": "239873007",
+          "display": "Osteoarthritis of knee"
+        },
+        {
+          "snomed_code": "160903007",
+          "display": "Full-time employment"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 4,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "rxnorm_code": "849574",
+          "display": "Naproxen sodium 220 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "245134",
+          "display": "72 HR Fentanyl 0.025 MG/HR Transdermal System"
+        },
+        {
+          "rxnorm_code": "1860491",
+          "display": "12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule"
+        },
+        {
+          "rxnorm_code": "856987",
+          "display": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    }
+  },
+  "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  }
+}

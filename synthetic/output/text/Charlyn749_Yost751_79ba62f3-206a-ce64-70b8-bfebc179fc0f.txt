@@ -1,0 +1,437 @@
+Charlyn749 Yost751
+==================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              F
+Age:                 9
+Birth Date:          2016-06-06
+Marital Status:      S
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-01-01[STOPPED] : Penicillin V Potassium 250 MG Oral Tablet for Streptococcal sore throat (disorder)
+  2022-01-12[STOPPED] : Ibuprofen 100 MG Oral Tablet
+  2022-01-12[STOPPED] : Cefuroxime 250 MG Oral Tablet
+  2021-04-05[STOPPED] : Acetaminophen 160 MG Chewable Tablet
+  2021-04-05[STOPPED] : Cefuroxime 250 MG Oral Tablet
+  2018-11-19[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2018-01-27[STOPPED] : Acetaminophen 160 MG Chewable Tablet
+  2018-01-27[STOPPED] : Cefuroxime 250 MG Oral Tablet
+  2017-04-09[STOPPED] : Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet for Viral sinusitis (disorder)
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-01-01 - 2025-01-09 : Streptococcal sore throat (disorder)
+  2024-06-03 - 2024-06-10 : Gingivitis (disorder)
+  2023-05-29 - 2025-06-09 : Medication review due (situation)
+  2022-01-12 - 2022-05-23 : Otitis media (disorder)
+  2021-04-05 - 2021-05-17 : Otitis media (disorder)
+  2021-03-13 - 2021-03-22 : Acute viral pharyngitis (disorder)
+  2019-08-01 - 2019-08-10 : Viral sinusitis (disorder)
+  2019-05-13 - 2022-05-23 : Medication review due (situation)
+  2018-01-27 - 2018-05-14 : Otitis media (disorder)
+  2017-04-09 - 2017-05-04 : Viral sinusitis (disorder)
+  2016-09-12 - 2018-11-12 : Medication review due (situation)
+  2016-06-06 - 2016-07-11 : Medication review due (situation)
+--------------------------------------------------------------------------------
+CARE PLANS:
+--------------------------------------------------------------------------------
+REPORTS:
+  2022-05-23 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 10.4 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.9 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.0 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 42.5 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 85.6 fL
+           - MCH [Entitic mass] by Automated count    32.4 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.1 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 41.7 fL
+           - Platelets [#/volume] in Blood by Automated count 393.6 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 264.3 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 12.1 fL
+  2016-06-06 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 7.3 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.6 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        14.5 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 39.7 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 81.3 fL
+           - MCH [Entitic mass] by Automated count    31.7 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.7 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 41.5 fL
+           - Platelets [#/volume] in Blood by Automated count 335.9 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 429.5 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 12.0 fL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-06-09 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-06-09 : Respiratory rate                         12.0 /min
+  2025-06-09 : Heart rate                               75.0 /min
+  2025-06-09 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 72.0 mm[Hg]
+           - Systolic Blood Pressure                  120.0 mm[Hg]
+  2025-06-09 : Body mass index (BMI) [Percentile] Per age and sex 86.7 %
+  2025-06-09 : Body mass index (BMI) [Ratio]            19.4 kg/m2
+  2025-06-09 : Body Weight                              36.3 kg
+  2025-06-09 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2025-06-09 : Body Height                              136.8 cm
+  2025-01-01 : Body temperature                         37.8 Cel
+  2024-06-03 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-06-03 : Respiratory rate                         13.0 /min
+  2024-06-03 : Heart rate                               82.0 /min
+  2024-06-03 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 78.0 mm[Hg]
+           - Systolic Blood Pressure                  127.0 mm[Hg]
+  2024-06-03 : Body mass index (BMI) [Percentile] Per age and sex 63.9 %
+  2024-06-03 : Body mass index (BMI) [Ratio]            16.5 kg/m2
+  2024-06-03 : Body Weight                              28.2 kg
+  2024-06-03 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2024-06-03 : Body Height                              130.8 cm
+  2023-05-29 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2023-05-29 : Respiratory rate                         14.0 /min
+  2023-05-29 : Heart rate                               93.0 /min
+  2023-05-29 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 71.0 mm[Hg]
+           - Systolic Blood Pressure                  129.0 mm[Hg]
+  2023-05-29 : Body mass index (BMI) [Percentile] Per age and sex 60.2 %
+  2023-05-29 : Body mass index (BMI) [Ratio]            15.9 kg/m2
+  2023-05-29 : Body Weight                              24.6 kg
+  2023-05-29 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2023-05-29 : Body Height                              124.5 cm
+  2022-05-23 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-05-23 : Platelet [Entitic mean volume] in Blood by Automated count 12.1 fL
+  2022-05-23 : Platelet distribution width [Entitic volume] in Blood by Automated count 264.3 fL
+  2022-05-23 : Platelets [#/volume] in Blood by Automated count 393.6 10*3/uL
+  2022-05-23 : Erythrocyte [DistWidth] in Blood by Automated count 41.7 fL
+  2022-05-23 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.1 g/dL
+  2022-05-23 : MCH [Entitic mass] by Automated count    32.4 pg
+  2022-05-23 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 85.6 fL
+  2022-05-23 : Hematocrit [Volume Fraction] of Blood by Automated count 42.5 %
+  2022-05-23 : Hemoglobin [Mass/volume] in Blood        13.0 g/dL
+  2022-05-23 : Erythrocytes [#/volume] in Blood by Automated count 4.9 10*6/uL
+  2022-05-23 : Leukocytes [#/volume] in Blood by Automated count 10.4 10*3/uL
+  2022-05-23 : Respiratory rate                         16.0 /min
+  2022-05-23 : Heart rate                               98.0 /min
+  2022-05-23 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 76.0 mm[Hg]
+           - Systolic Blood Pressure                  118.0 mm[Hg]
+  2022-05-23 : Body mass index (BMI) [Percentile] Per age and sex 64.7 %
+  2022-05-23 : Body mass index (BMI) [Ratio]            15.8 kg/m2
+  2022-05-23 : Body Weight                              21.8 kg
+  2022-05-23 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2022-05-23 : Body Height                              117.5 cm
+  2021-05-17 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2021-05-17 : Respiratory rate                         15.0 /min
+  2021-05-17 : Heart rate                               81.0 /min
+  2021-05-17 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 71.0 mm[Hg]
+           - Systolic Blood Pressure                  120.0 mm[Hg]
+  2021-05-17 : Body mass index (BMI) [Percentile] Per age and sex 72.7 %
+  2021-05-17 : Body mass index (BMI) [Ratio]            16.0 kg/m2
+  2021-05-17 : Body Weight                              19.4 kg
+  2021-05-17 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2021-05-17 : Body Height                              110.2 cm
+  2021-03-22 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2021-03-22 : Respiratory rate                         15.0 /min
+  2021-03-22 : Heart rate                               68.0 /min
+  2021-03-22 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 71.0 mm[Hg]
+           - Systolic Blood Pressure                  120.0 mm[Hg]
+  2021-03-22 : Body mass index (BMI) [Percentile] Per age and sex 74.0 %
+  2021-03-22 : Body mass index (BMI) [Ratio]            16.1 kg/m2
+  2021-03-22 : Body Weight                              19.1 kg
+  2021-03-22 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2021-03-22 : Body Height                              109.0 cm
+  2021-03-13 : Body temperature                         37.7 Cel
+  2020-05-11 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2020-05-11 : Respiratory rate                         15.0 /min
+  2020-05-11 : Heart rate                               92.0 /min
+  2020-05-11 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 75.0 mm[Hg]
+           - Systolic Blood Pressure                  117.0 mm[Hg]
+  2020-05-11 : Body mass index (BMI) [Percentile] Per age and sex 68.7 %
+  2020-05-11 : Body mass index (BMI) [Ratio]            16.0 kg/m2
+  2020-05-11 : Head Occipital-frontal circumference     49.6 cm
+  2020-05-11 : Head Occipital-frontal circumference Percentile 74.1 %
+  2020-05-11 : Weight-for-length Per age and sex        54.0 %
+  2020-05-11 : Body Weight                              16.9 kg
+  2020-05-11 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2020-05-11 : Body Height                              103.0 cm
+  2019-11-11 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-11-11 : Respiratory rate                         15.0 /min
+  2019-11-11 : Heart rate                               70.0 /min
+  2019-11-11 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 73.0 mm[Hg]
+           - Systolic Blood Pressure                  122.0 mm[Hg]
+  2019-11-11 : Body mass index (BMI) [Percentile] Per age and sex 60.5 %
+  2019-11-11 : Body mass index (BMI) [Ratio]            15.8 kg/m2
+  2019-11-11 : Head Occipital-frontal circumference     49.6 cm
+  2019-11-11 : Head Occipital-frontal circumference Percentile 74.1 %
+  2019-11-11 : Weight-for-length Per age and sex        54.0 %
+  2019-11-11 : Body Weight                              15.7 kg
+  2019-11-11 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2019-11-11 : Body Height                              99.5 cm
+  2019-05-13 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-05-13 : Respiratory rate                         15.0 /min
+  2019-05-13 : Heart rate                               89.0 /min
+  2019-05-13 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 70.0 mm[Hg]
+           - Systolic Blood Pressure                  120.0 mm[Hg]
+  2019-05-13 : Body mass index (BMI) [Percentile] Per age and sex 48.5 %
+  2019-05-13 : Body mass index (BMI) [Ratio]            15.7 kg/m2
+  2019-05-13 : Head Occipital-frontal circumference     49.6 cm
+  2019-05-13 : Head Occipital-frontal circumference Percentile 74.1 %
+  2019-05-13 : Weight-for-length Per age and sex        52.4 %
+  2019-05-13 : Body Weight                              14.4 kg
+  2019-05-13 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2019-05-13 : Body Height                              95.9 cm
+  2018-11-12 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-11-12 : Respiratory rate                         12.0 /min
+  2018-11-12 : Heart rate                               69.0 /min
+  2018-11-12 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 69.0 mm[Hg]
+           - Systolic Blood Pressure                  120.0 mm[Hg]
+  2018-11-12 : Body mass index (BMI) [Percentile] Per age and sex 42.1 %
+  2018-11-12 : Body mass index (BMI) [Ratio]            15.8 kg/m2
+  2018-11-12 : Head Occipital-frontal circumference     49.0 cm
+  2018-11-12 : Head Occipital-frontal circumference Percentile 74.1 %
+  2018-11-12 : Weight-for-length Per age and sex        47.2 %
+  2018-11-12 : Body Weight                              13.3 kg
+  2018-11-12 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2018-11-12 : Body Height                              91.8 cm
+  2018-05-14 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-05-14 : Respiratory rate                         13.0 /min
+  2018-05-14 : Heart rate                               71.0 /min
+  2018-05-14 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 78.0 mm[Hg]
+           - Systolic Blood Pressure                  119.0 mm[Hg]
+  2018-05-14 : Head Occipital-frontal circumference     48.3 cm
+  2018-05-14 : Head Occipital-frontal circumference Percentile 74.1 %
+  2018-05-14 : Weight-for-length Per age and sex        52.5 %
+  2018-05-14 : Body Weight                              12.3 kg
+  2018-05-14 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2018-05-14 : Body Height                              87.4 cm
+  2017-11-13 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-11-13 : Respiratory rate                         14.0 /min
+  2017-11-13 : Heart rate                               79.0 /min
+  2017-11-13 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 70.0 mm[Hg]
+           - Systolic Blood Pressure                  118.0 mm[Hg]
+  2017-11-13 : Head Occipital-frontal circumference     47.3 cm
+  2017-11-13 : Head Occipital-frontal circumference Percentile 74.1 %
+  2017-11-13 : Weight-for-length Per age and sex        53.1 %
+  2017-11-13 : Body Weight                              11.2 kg
+  2017-11-13 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2017-11-13 : Body Height                              81.7 cm
+  2017-08-14 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-08-14 : Respiratory rate                         14.0 /min
+  2017-08-14 : Heart rate                               72.0 /min
+  2017-08-14 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 74.0 mm[Hg]
+           - Systolic Blood Pressure                  119.0 mm[Hg]
+  2017-08-14 : Head Occipital-frontal circumference     46.6 cm
+  2017-08-14 : Head Occipital-frontal circumference Percentile 74.1 %
+  2017-08-14 : Weight-for-length Per age and sex        61.8 %
+  2017-08-14 : Body Weight                              10.5 kg
+  2017-08-14 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2017-08-14 : Body Height                              78.4 cm
+  2017-05-15 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-05-15 : Respiratory rate                         15.0 /min
+  2017-05-15 : Heart rate                               97.0 /min
+  2017-05-15 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 75.0 mm[Hg]
+           - Systolic Blood Pressure                  132.0 mm[Hg]
+  2017-05-15 : Head Occipital-frontal circumference     45.7 cm
+  2017-05-15 : Head Occipital-frontal circumference Percentile 74.1 %
+  2017-05-15 : Weight-for-length Per age and sex        56.6 %
+  2017-05-15 : Body Weight                              9.7 kg
+  2017-05-15 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2017-05-15 : Body Height                              74.9 cm
+  2017-02-13 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-02-13 : Respiratory rate                         12.0 /min
+  2017-02-13 : Heart rate                               68.0 /min
+  2017-02-13 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 71.0 mm[Hg]
+           - Systolic Blood Pressure                  126.0 mm[Hg]
+  2017-02-13 : Head Occipital-frontal circumference     44.6 cm
+  2017-02-13 : Head Occipital-frontal circumference Percentile 74.1 %
+  2017-02-13 : Weight-for-length Per age and sex        47.8 %
+  2017-02-13 : Body Weight                              8.6 kg
+  2017-02-13 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2017-02-13 : Body Height                              70.8 cm
+  2016-11-14 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-11-14 : Respiratory rate                         12.0 /min
+  2016-11-14 : Heart rate                               78.0 /min
+  2016-11-14 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 71.0 mm[Hg]
+           - Systolic Blood Pressure                  117.0 mm[Hg]
+  2016-11-14 : Head Occipital-frontal circumference     42.9 cm
+  2016-11-14 : Head Occipital-frontal circumference Percentile 74.1 %
+  2016-11-14 : Weight-for-length Per age and sex        35.1 %
+  2016-11-14 : Body Weight                              7.2 kg
+  2016-11-14 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2016-11-14 : Body Height                              65.9 cm
+  2016-09-12 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-09-12 : Respiratory rate                         15.0 /min
+  2016-09-12 : Heart rate                               85.0 /min
+  2016-09-12 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 78.0 mm[Hg]
+           - Systolic Blood Pressure                  124.0 mm[Hg]
+  2016-09-12 : Head Occipital-frontal circumference     41.4 cm
+  2016-09-12 : Head Occipital-frontal circumference Percentile 74.1 %
+  2016-09-12 : Weight-for-length Per age and sex        25.8 %
+  2016-09-12 : Body Weight                              6.1 kg
+  2016-09-12 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2016-09-12 : Body Height                              61.9 cm
+  2016-07-11 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-07-11 : Respiratory rate                         13.0 /min
+  2016-07-11 : Heart rate                               72.0 /min
+  2016-07-11 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 76.0 mm[Hg]
+           - Systolic Blood Pressure                  121.0 mm[Hg]
+  2016-07-11 : Head Occipital-frontal circumference     38.9 cm
+  2016-07-11 : Head Occipital-frontal circumference Percentile 74.1 %
+  2016-07-11 : Weight-for-length Per age and sex        12.2 %
+  2016-07-11 : Body Weight                              4.7 kg
+  2016-07-11 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2016-07-11 : Body Height                              56.7 cm
+  2016-06-06 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-06-06 : Platelet [Entitic mean volume] in Blood by Automated count 12.0 fL
+  2016-06-06 : Platelet distribution width [Entitic volume] in Blood by Automated count 429.5 fL
+  2016-06-06 : Platelets [#/volume] in Blood by Automated count 335.9 10*3/uL
+  2016-06-06 : Erythrocyte [DistWidth] in Blood by Automated count 41.5 fL
+  2016-06-06 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.7 g/dL
+  2016-06-06 : MCH [Entitic mass] by Automated count    31.7 pg
+  2016-06-06 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 81.3 fL
+  2016-06-06 : Hematocrit [Volume Fraction] of Blood by Automated count 39.7 %
+  2016-06-06 : Hemoglobin [Mass/volume] in Blood        14.5 g/dL
+  2016-06-06 : Erythrocytes [#/volume] in Blood by Automated count 4.6 10*6/uL
+  2016-06-06 : Leukocytes [#/volume] in Blood by Automated count 7.3 10*3/uL
+  2016-06-06 : Respiratory rate                         13.0 /min
+  2016-06-06 : Heart rate                               83.0 /min
+  2016-06-06 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 78.0 mm[Hg]
+           - Systolic Blood Pressure                  119.0 mm[Hg]
+  2016-06-06 : Head Occipital-frontal circumference     35.8 cm
+  2016-06-06 : Head Occipital-frontal circumference Percentile 74.1 %
+  2016-06-06 : Weight-for-length Per age and sex        21.2 %
+  2016-06-06 : Body Weight                              3.9 kg
+  2016-06-06 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2016-06-06 : Body Height                              53.1 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-06-09 : Medication reconciliation (procedure)
+  2025-01-01 : Throat culture (procedure) for Streptococcal sore throat (disorder)
+  2024-06-10 : Oral health education (procedure) for Gingivitis (disorder)
+  2024-06-10 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2024-06-10 : Dental plain X-ray bitewing (procedure)
+  2024-06-10 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2024-06-10 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2024-06-10 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2024-06-10 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2024-06-03 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2022-05-23 : Medication reconciliation (procedure)
+  2021-05-24 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2021-05-24 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2021-05-24 : Dental plain X-ray bitewing (procedure)
+  2021-05-24 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2021-05-24 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2021-05-24 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2021-05-24 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2021-05-17 : Patient referral for dental care (procedure)
+  2021-03-29 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2021-03-29 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2021-03-29 : Dental plain X-ray bitewing (procedure)
+  2021-03-29 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2021-03-29 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2021-03-29 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2021-03-29 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2021-03-22 : Patient referral for dental care (procedure)
+  2018-11-19 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2018-11-19 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2018-11-19 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2018-11-19 : Dental plain X-ray bitewing (procedure)
+  2018-11-19 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2018-11-19 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2018-11-19 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2018-11-19 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2018-11-12 : Patient referral for dental care (procedure)
+  2018-11-12 : Medication reconciliation (procedure)
+  2016-07-11 : Medication reconciliation (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-06-09 : Influenza, split virus, trivalent, PF
+  2024-06-03 : Influenza, split virus, trivalent, PF
+  2023-05-29 : Influenza, split virus, trivalent, PF
+  2022-05-23 : Influenza, split virus, trivalent, PF
+  2021-03-22 : MMR
+  2021-03-22 : DTaP
+  2021-03-22 : Influenza, split virus, trivalent, PF
+  2021-03-22 : IPV
+  2021-03-22 : varicella
+  2020-05-11 : Influenza, split virus, trivalent, PF
+  2019-05-13 : Influenza, split virus, trivalent, PF
+  2018-11-12 : Hep A, ped/adol, 2 dose
+  2018-05-14 : Influenza, split virus, trivalent, PF
+  2017-11-13 : DTaP
+  2017-08-14 : Hep A, ped/adol, 2 dose
+  2017-08-14 : Pneumococcal conjugate PCV 13
+  2017-08-14 : MMR
+  2017-08-14 : varicella
+  2017-08-14 : Hib (PRP-OMP)
+  2017-02-13 : Hep B, adolescent or pediatric
+  2017-02-13 : Pneumococcal conjugate PCV 13
+  2017-02-13 : DTaP
+  2017-02-13 : Influenza, split virus, trivalent, PF
+  2017-02-13 : IPV
+  2016-11-14 : Pneumococcal conjugate PCV 13
+  2016-11-14 : DTaP
+  2016-11-14 : IPV
+  2016-11-14 : rotavirus, monovalent
+  2016-11-14 : Hib (PRP-OMP)
+  2016-09-12 : Pneumococcal conjugate PCV 13
+  2016-09-12 : DTaP
+  2016-09-12 : IPV
+  2016-09-12 : rotavirus, monovalent
+  2016-09-12 : Hib (PRP-OMP)
+  2016-07-11 : Hep B, adolescent or pediatric
+  2016-06-06 : Hep B, adolescent or pediatric
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-06-09 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2025-01-01 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC : Encounter for Streptococcal sore throat (disorder)
+2024-06-10 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC : Encounter for Gingivitis (disorder)
+2024-06-03 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2023-05-29 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2022-05-23 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2022-01-12 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC : Encounter for Otitis media (disorder)
+2021-05-24 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC : Encounter for Patient referral for dental care (procedure)
+2021-05-17 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2021-04-05 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC : Encounter for Otitis media (disorder)
+2021-03-29 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC : Encounter for Patient referral for dental care (procedure)
+2021-03-22 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC
+2021-03-13 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC : Encounter for Acute viral pharyngitis (disorder)
+2020-05-11 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2019-11-11 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2019-08-01 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC : Encounter for Viral sinusitis (disorder)
+2019-05-13 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2018-11-19 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC : Encounter for Patient referral for dental care (procedure)
+2018-11-12 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2018-05-14 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2018-01-27 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC : Encounter for Otitis media (disorder)
+2017-11-13 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2017-08-14 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2017-05-15 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2017-04-09 (Dr. Ramiro608 Anderson154) : Encounter at NORTHEAST BEHAVIORAL HEALTH LLC : Encounter for Viral sinusitis (disorder)
+2017-02-13 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2016-11-14 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2016-09-12 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2016-07-11 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+2016-06-06 (Dr. Irina619 Stiedemann542) : Encounter at NEW BEDFORD INTERNAL MEDICINE & GERIATRICS, LLC
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2024-06-10 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2021-05-24 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2021-03-29 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2018-11-19 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+--------------------------------------------------------------------------------

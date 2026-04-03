@@ -1,0 +1,468 @@
+Fredricka415 Gusikowski974
+==========================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              F
+Age:                 19
+Birth Date:          2006-11-29
+Marital Status:      S
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2025-12-20[CURRENT] : {21 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Levora 0.15/30 28 Day]
+  2025-02-05[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2024-06-27[STOPPED] : Naproxen sodium 220 MG Oral Tablet
+  2024-06-27[STOPPED] : Amoxicillin 250 MG Oral Capsule
+  2019-03-05[STOPPED] : Naproxen sodium 220 MG Oral Tablet
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2025-01-22 -            : Part-time employment (finding)
+  2025-01-22 -            : Educated to high school level (finding)
+  2025-01-22 -            : Housing unsatisfactory (finding)
+  2024-06-27 - 2025-01-22 : Otitis media (disorder)
+  2024-04-10 - 2024-11-06 : Normal pregnancy (finding)
+  2023-03-22 - 2023-10-25 : Normal pregnancy (finding)
+  2019-03-05 - 2019-03-31 : Laceration of forearm (disorder)
+  2019-03-05 - 2019-03-31 : Laceration - injury (disorder)
+  2018-12-19 - 2019-12-25 : Severe anxiety (panic) (finding)
+  2018-05-06 - 2018-05-25 : Viral sinusitis (disorder)
+  2016-05-02 - 2016-05-10 : Viral sinusitis (disorder)
+  2015-12-02 -            : Medication review due (situation)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2024-04-10[STOPPED] : Routine antenatal care (regime/therapy)
+                         Activity: Antenatal education (procedure)
+                         Activity: Antenatal risk assessment (procedure)
+                         Activity: Antenatal blood tests (procedure)
+  2023-03-22[STOPPED] : Routine antenatal care (regime/therapy)
+                         Activity: Antenatal education (procedure)
+                         Activity: Antenatal risk assessment (procedure)
+                         Activity: Antenatal blood tests (procedure)
+  2019-03-05[STOPPED] : Wound care (regime/therapy)
+                         Reason: Laceration of forearm (disorder)
+                         Activity: Dressing change management (procedure)
+                         Activity: Behavior to prevent infection (observable entity)
+--------------------------------------------------------------------------------
+REPORTS:
+  2025-01-22 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2025-01-22 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2024-01-17 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2023-01-11 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2023-01-11 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 6.4 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.8 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        16.7 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 45.4 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 85.9 fL
+           - MCH [Entitic mass] by Automated count    28.7 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.4 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 40.1 fL
+           - Platelets [#/volume] in Blood by Automated count 449.1 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 282.3 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 11.7 fL
+  2022-01-05 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2022-01-05 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2020-12-30 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2019-12-25 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2019-12-25 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2018-12-19 : Patient Health Questionnaire-9: Modified for Teens [Reported.PHQ.Teen]
+           - Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2018-12-19 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 21.0 {score}
+  2017-12-13 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 5.7 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.1 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.9 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 40.5 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 88.0 fL
+           - MCH [Entitic mass] by Automated count    32.9 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.2 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 40.4 fL
+           - Platelets [#/volume] in Blood by Automated count 372.7 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 394.7 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 12.0 fL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2025-01-22 : Total score [AUDIT-C]                    1.0 {score}
+  2025-01-22 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2025-01-22 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] I choose not to answer this question 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Utilities 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 31227 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               High school diploma or GED 
+           - Address                                  714 Robel Green Unit 63 
+           - Are you worried about losing your housing [PRAPARE] Yes 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 1.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2025-01-22 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2025-01-22 : Respiratory rate                         13.0 /min
+  2025-01-22 : Heart rate                               92.0 /min
+  2025-01-22 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 86.0 mm[Hg]
+           - Systolic Blood Pressure                  131.0 mm[Hg]
+  2025-01-22 : Body mass index (BMI) [Percentile] Per age and sex 43.6 %
+  2025-01-22 : Body mass index (BMI) [Ratio]            20.8 kg/m2
+  2025-01-22 : Body Weight                              55.8 kg
+  2025-01-22 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2025-01-22 : Body Height                              163.8 cm
+  2024-02-14 : Pregnancy status                         Pregnant 
+  2024-01-17 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2024-01-17 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2024-01-17 : Respiratory rate                         16.0 /min
+  2024-01-17 : Heart rate                               76.0 /min
+  2024-01-17 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 83.0 mm[Hg]
+           - Systolic Blood Pressure                  148.0 mm[Hg]
+  2024-01-17 : Body mass index (BMI) [Percentile] Per age and sex 46.6 %
+  2024-01-17 : Body mass index (BMI) [Ratio]            20.7 kg/m2
+  2024-01-17 : Body Weight                              55.4 kg
+  2024-01-17 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2024-01-17 : Body Height                              163.6 cm
+  2023-01-25 : Pregnancy status                         Pregnant 
+  2023-01-11 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2023-01-11 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2023-01-11 : Platelet [Entitic mean volume] in Blood by Automated count 11.7 fL
+  2023-01-11 : Platelet distribution width [Entitic volume] in Blood by Automated count 282.3 fL
+  2023-01-11 : Platelets [#/volume] in Blood by Automated count 449.1 10*3/uL
+  2023-01-11 : Erythrocyte [DistWidth] in Blood by Automated count 40.1 fL
+  2023-01-11 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.4 g/dL
+  2023-01-11 : MCH [Entitic mass] by Automated count    28.7 pg
+  2023-01-11 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 85.9 fL
+  2023-01-11 : Hematocrit [Volume Fraction] of Blood by Automated count 45.4 %
+  2023-01-11 : Hemoglobin [Mass/volume] in Blood        16.7 g/dL
+  2023-01-11 : Erythrocytes [#/volume] in Blood by Automated count 4.8 10*6/uL
+  2023-01-11 : Leukocytes [#/volume] in Blood by Automated count 6.4 10*3/uL
+  2023-01-11 : Respiratory rate                         14.0 /min
+  2023-01-11 : Heart rate                               85.0 /min
+  2023-01-11 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 89.0 mm[Hg]
+           - Systolic Blood Pressure                  127.0 mm[Hg]
+  2023-01-11 : Body mass index (BMI) [Percentile] Per age and sex 46.4 %
+  2023-01-11 : Body mass index (BMI) [Ratio]            20.2 kg/m2
+  2023-01-11 : Body Weight                              53.9 kg
+  2023-01-11 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2023-01-11 : Body Height                              163.3 cm
+  2022-01-05 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2022-01-05 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2022-01-05 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-01-05 : Respiratory rate                         13.0 /min
+  2022-01-05 : Heart rate                               76.0 /min
+  2022-01-05 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 82.0 mm[Hg]
+           - Systolic Blood Pressure                  128.0 mm[Hg]
+  2022-01-05 : Body mass index (BMI) [Percentile] Per age and sex 41.0 %
+  2022-01-05 : Body mass index (BMI) [Ratio]            19.3 kg/m2
+  2022-01-05 : Body Weight                              51.1 kg
+  2022-01-05 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2022-01-05 : Body Height                              162.6 cm
+  2020-12-30 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2020-12-30 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2020-12-30 : Respiratory rate                         15.0 /min
+  2020-12-30 : Heart rate                               92.0 /min
+  2020-12-30 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 82.0 mm[Hg]
+           - Systolic Blood Pressure                  127.0 mm[Hg]
+  2020-12-30 : Body mass index (BMI) [Percentile] Per age and sex 30.1 %
+  2020-12-30 : Body mass index (BMI) [Ratio]            18.0 kg/m2
+  2020-12-30 : Body Weight                              46.9 kg
+  2020-12-30 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2020-12-30 : Body Height                              161.3 cm
+  2019-12-25 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 1.0 {score}
+  2019-12-25 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2019-12-25 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-12-25 : Respiratory rate                         12.0 /min
+  2019-12-25 : Heart rate                               75.0 /min
+  2019-12-25 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 86.0 mm[Hg]
+           - Systolic Blood Pressure                  124.0 mm[Hg]
+  2019-12-25 : Body mass index (BMI) [Percentile] Per age and sex 21.3 %
+  2019-12-25 : Body mass index (BMI) [Ratio]            16.8 kg/m2
+  2019-12-25 : Body Weight                              42.0 kg
+  2019-12-25 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2019-12-25 : Body Height                              158.0 cm
+  2018-12-19 : Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] 2.0 {score}
+  2018-12-19 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 21.0 {score}
+  2018-12-19 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2018-12-19 : Respiratory rate                         14.0 /min
+  2018-12-19 : Heart rate                               65.0 /min
+  2018-12-19 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 88.0 mm[Hg]
+           - Systolic Blood Pressure                  125.0 mm[Hg]
+  2018-12-19 : Body mass index (BMI) [Percentile] Per age and sex 23.0 %
+  2018-12-19 : Body mass index (BMI) [Ratio]            16.4 kg/m2
+  2018-12-19 : Body Weight                              38.0 kg
+  2018-12-19 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2018-12-19 : Body Height                              152.2 cm
+  2017-12-13 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2017-12-13 : Platelet [Entitic mean volume] in Blood by Automated count 12.0 fL
+  2017-12-13 : Platelet distribution width [Entitic volume] in Blood by Automated count 394.7 fL
+  2017-12-13 : Platelets [#/volume] in Blood by Automated count 372.7 10*3/uL
+  2017-12-13 : Erythrocyte [DistWidth] in Blood by Automated count 40.4 fL
+  2017-12-13 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.2 g/dL
+  2017-12-13 : MCH [Entitic mass] by Automated count    32.9 pg
+  2017-12-13 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 88.0 fL
+  2017-12-13 : Hematocrit [Volume Fraction] of Blood by Automated count 40.5 %
+  2017-12-13 : Hemoglobin [Mass/volume] in Blood        13.9 g/dL
+  2017-12-13 : Erythrocytes [#/volume] in Blood by Automated count 4.1 10*6/uL
+  2017-12-13 : Leukocytes [#/volume] in Blood by Automated count 5.7 10*3/uL
+  2017-12-13 : Respiratory rate                         16.0 /min
+  2017-12-13 : Heart rate                               80.0 /min
+  2017-12-13 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 85.0 mm[Hg]
+           - Systolic Blood Pressure                  128.0 mm[Hg]
+  2017-12-13 : Body mass index (BMI) [Percentile] Per age and sex 26.9 %
+  2017-12-13 : Body mass index (BMI) [Ratio]            16.1 kg/m2
+  2017-12-13 : Body Weight                              33.9 kg
+  2017-12-13 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2017-12-13 : Body Height                              145.0 cm
+  2016-12-07 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-12-07 : Respiratory rate                         14.0 /min
+  2016-12-07 : Heart rate                               79.0 /min
+  2016-12-07 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 86.0 mm[Hg]
+           - Systolic Blood Pressure                  125.0 mm[Hg]
+  2016-12-07 : Body mass index (BMI) [Percentile] Per age and sex 23.5 %
+  2016-12-07 : Body mass index (BMI) [Ratio]            15.4 kg/m2
+  2016-12-07 : Body Weight                              29.7 kg
+  2016-12-07 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2016-12-07 : Body Height                              138.9 cm
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2025-02-06 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2025-02-05 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2025-02-05 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2025-02-05 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2025-02-05 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2025-02-05 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2025-02-05 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2025-01-22 : Patient referral for dental care (procedure)
+  2025-01-22 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2025-01-22 : Assessment of substance use (procedure)
+  2025-01-22 : Depression screening (procedure)
+  2025-01-22 : Depression screening (procedure)
+  2025-01-22 : Assessment of health and social care needs (procedure)
+  2024-12-18 : Depression screening (procedure)
+  2024-12-18 : Physical examination procedure (procedure)
+  2024-12-18 : Passive immunization (procedure)
+  2024-11-06 : Cesarean section (procedure) for Normal pregnancy (finding)
+  2024-11-06 : Epidural anesthesia (procedure) for Normal pregnancy (finding)
+  2024-10-23 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-10-23 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-10-23 : Streptococcus pneumoniae group B antigen assay (procedure) for Normal pregnancy (finding)
+  2024-09-25 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-09-25 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-08-28 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-08-28 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-08-28 : Urine screening for glucose (procedure) for Normal pregnancy (finding)
+  2024-08-28 : Administration of vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens (procedure) for Normal pregnancy (finding)
+  2024-08-28 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2024-08-28 : Passive immunization (procedure) for Normal pregnancy (finding)
+  2024-08-28 : Antenatal RhD antibody screening (procedure) for Normal pregnancy (finding)
+  2024-07-31 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-07-31 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-07-03 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-07-03 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-06-05 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-06-05 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-06-05 : Alpha-fetoprotein test - antenatal (procedure) for Normal pregnancy (finding)
+  2024-06-05 : Fetal anatomy study (procedure) for Normal pregnancy (finding)
+  2024-05-08 : Detection of chromosomal aneuploidy in prenatal amniotic fluid specimen using fluorescence in situ hybridization screening technique (procedure) for Normal pregnancy (finding)
+  2024-05-08 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-05-08 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Urinalysis, protein, qualitative (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Skin test for tuberculosis, Tine test (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Measurement of Varicella-zoster virus antibody (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Rubella screening test (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Hepatitis C antibody, confirmatory test (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Urine screening test for diabetes (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Cytopathology procedure, preparation of smear, genital source (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Urine culture (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Syphilis infectious titer test (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Gonorrhea infection titer test (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Chlamydia antigen test (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Human immunodeficiency virus antigen test (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Hepatitis B surface antigen measurement (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Blood group typing (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2024-04-10 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2024-01-17 : Anticipatory guidance (procedure)
+  2024-01-17 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2024-01-17 : Assessment of substance use (procedure)
+  2024-01-17 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2024-01-17 : Depression screening (procedure)
+  2023-12-06 : Depression screening (procedure)
+  2023-12-06 : Physical examination procedure (procedure)
+  2023-12-06 : Passive immunization (procedure)
+  2023-10-25 : Human parturition, function (observable entity) for Normal pregnancy (finding)
+  2023-10-25 : Augmentation of labor (procedure) for Normal pregnancy (finding)
+  2023-10-18 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2023-10-18 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2023-10-04 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2023-10-04 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2023-10-04 : Streptococcus pneumoniae group B antigen assay (procedure) for Normal pregnancy (finding)
+  2023-09-06 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2023-09-06 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2023-08-09 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2023-08-09 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2023-08-09 : Urine screening for glucose (procedure) for Normal pregnancy (finding)
+  2023-08-09 : Administration of vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens (procedure) for Normal pregnancy (finding)
+  2023-08-09 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2023-08-09 : Passive immunization (procedure) for Normal pregnancy (finding)
+  2023-08-09 : Antenatal RhD antibody screening (procedure) for Normal pregnancy (finding)
+  2023-07-12 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2023-07-12 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2023-06-14 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2023-06-14 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2023-05-17 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2023-05-17 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2023-05-17 : Alpha-fetoprotein test - antenatal (procedure) for Normal pregnancy (finding)
+  2023-05-17 : Fetal anatomy study (procedure) for Normal pregnancy (finding)
+  2023-04-19 : Detection of chromosomal aneuploidy in prenatal amniotic fluid specimen using fluorescence in situ hybridization screening technique (procedure) for Normal pregnancy (finding)
+  2023-04-19 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2023-04-19 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Urinalysis, protein, qualitative (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Skin test for tuberculosis, Tine test (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Measurement of Varicella-zoster virus antibody (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Rubella screening test (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Hepatitis C antibody, confirmatory test (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Urine screening test for diabetes (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Cytopathology procedure, preparation of smear, genital source (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Urine culture (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Syphilis infectious titer test (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Gonorrhea infection titer test (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Chlamydia antigen test (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Human immunodeficiency virus antigen test (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Hepatitis B surface antigen measurement (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Blood group typing (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2023-03-22 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2023-01-11 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2023-01-11 : Depression screening (procedure)
+  2022-01-05 : Anticipatory guidance (procedure)
+  2022-01-05 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2022-01-05 : Assessment of substance use (procedure)
+  2022-01-05 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2022-01-05 : Depression screening (procedure)
+  2022-01-05 : Assessment of anxiety (procedure)
+  2020-12-30 : Anticipatory guidance (procedure)
+  2020-12-30 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2020-12-30 : Assessment of substance use (procedure)
+  2020-12-30 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2020-12-30 : Depression screening (procedure)
+  2019-12-25 : Anticipatory guidance (procedure)
+  2019-12-25 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2019-12-25 : Assessment of substance use (procedure)
+  2019-12-25 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2019-12-25 : Depression screening (procedure)
+  2019-12-25 : Assessment of anxiety (procedure)
+  2019-03-05 : Injection of tetanus antitoxin (procedure) for Laceration of forearm (disorder)
+  2019-03-05 : Suture open wound (procedure) for Laceration of forearm (disorder)
+  2019-01-03 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2019-01-02 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2019-01-02 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2019-01-02 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2019-01-02 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2019-01-02 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2018-12-19 : Patient referral for dental care (procedure)
+  2018-12-19 : Anticipatory guidance (procedure)
+  2018-12-19 : Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)
+  2018-12-19 : Assessment of substance use (procedure)
+  2018-12-19 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2018-12-19 : Depression screening (procedure)
+  2018-12-19 : Assessment of anxiety (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2025-01-22 : Influenza, split virus, trivalent, PF
+  2024-01-17 : Influenza, split virus, trivalent, PF
+  2023-01-11 : meningococcal MCV4P
+  2023-01-11 : Influenza, split virus, trivalent, PF
+  2022-01-05 : Influenza, split virus, trivalent, PF
+  2021-06-16 : COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose
+  2021-05-26 : COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose
+  2020-12-30 : Influenza, split virus, trivalent, PF
+  2019-12-25 : HPV, quadrivalent
+  2019-12-25 : Influenza, split virus, trivalent, PF
+  2018-12-19 : HPV, quadrivalent
+  2018-12-19 : Influenza, split virus, trivalent, PF
+  2017-12-13 : meningococcal MCV4P
+  2017-12-13 : HPV, quadrivalent
+  2017-12-13 : Influenza, split virus, trivalent, PF
+  2017-12-13 : Tdap
+  2016-12-07 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2025-12-20 (Dr. Jacques50 Quigley282) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Contraception care (regime/therapy)
+2025-02-05 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Patient referral for dental care (procedure)
+2025-01-22 (Dr. Ping698 Weissnat378) : Encounter at COMMUNITY HEALTH PROGRAMS INC
+2024-12-18 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC
+2024-11-06 (Dr. Salvador46 Dooley940) : Encounter at GENTIVA HEALTH SERVICES : Encounter for Normal pregnancy (finding)
+2024-10-23 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-09-25 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-08-28 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-07-31 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-07-03 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-06-27 (Dr. Jacques50 Quigley282) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Otitis media (disorder)
+2024-06-05 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-05-08 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-04-10 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2024-01-17 (Dr. Ping698 Weissnat378) : Encounter at COMMUNITY HEALTH PROGRAMS INC
+2023-12-06 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC
+2023-10-25 (Dr. Salvador46 Dooley940) : Encounter at GENTIVA HEALTH SERVICES : Encounter for Normal pregnancy (finding)
+2023-10-18 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2023-10-04 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2023-09-06 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2023-08-09 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2023-07-12 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2023-06-14 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2023-05-17 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2023-04-19 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2023-03-22 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Normal pregnancy (finding)
+2023-01-11 (Dr. Ping698 Weissnat378) : Encounter at COMMUNITY HEALTH PROGRAMS INC
+2022-01-05 (Dr. Ping698 Weissnat378) : Encounter at COMMUNITY HEALTH PROGRAMS INC
+2021-06-16 (Dr. Jacques50 Quigley282) : Encounter at BERKSHIRE MEDICAL CENTER INC
+2021-05-26 (Dr. Jacques50 Quigley282) : Encounter at BERKSHIRE MEDICAL CENTER INC
+2020-12-30 (Dr. Ping698 Weissnat378) : Encounter at COMMUNITY HEALTH PROGRAMS INC
+2019-12-25 (Dr. Ping698 Weissnat378) : Encounter at COMMUNITY HEALTH PROGRAMS INC
+2019-03-05 (Dr. Salvador46 Dooley940) : Encounter at GENTIVA HEALTH SERVICES : Encounter for Laceration - injury (disorder)
+2019-01-02 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Patient referral for dental care (procedure)
+2018-12-19 (Dr. Ping698 Weissnat378) : Encounter at COMMUNITY HEALTH PROGRAMS INC
+2018-05-06 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Viral sinusitis (disorder)
+2017-12-13 (Dr. Ping698 Weissnat378) : Encounter at COMMUNITY HEALTH PROGRAMS INC
+2016-12-07 (Dr. Ping698 Weissnat378) : Encounter at COMMUNITY HEALTH PROGRAMS INC
+2016-05-02 (Dr. Latoria810 Eichmann909) : Encounter at BERKSHIRE MEDICAL CENTER INC : Encounter for Viral sinusitis (disorder)
+2015-12-02 (Dr. Ping698 Weissnat378) : Encounter at COMMUNITY HEALTH PROGRAMS INC
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+--------------------------------------------------------------------------------

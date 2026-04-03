@@ -1,0 +1,439 @@
+{
+  "test_case_id": "Lacy523_Connelly992__998a9edf",
+  "patient_id": "Lacy523_Connelly992_998a9edf-ee67-92cf-a321-91e488c116c7",
+  "anchor_encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+  "anchor_date": "2025-10-15",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:43:34.210106",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "998a9edf-ee67-92cf-8084-b527452c8bb5",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "2093-3",
+        "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+        "value": 150.57,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 200.0
+        },
+        "status": "final",
+        "date": "2025-10-15T05:45:11-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-6e8a-0c41739e9947",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "2571-8",
+        "display": "Triglyceride [Mass/volume] in Serum or Plasma",
+        "value": 137.72,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 150.0
+        },
+        "status": "final",
+        "date": "2025-10-15T05:45:11-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-4220-630428916c47",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "18262-6",
+        "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+        "value": 64.33,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 0.0,
+          "high": 130.0
+        },
+        "status": "final",
+        "date": "2025-10-15T05:45:11-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-5191-b93f15dcf24e",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "2085-9",
+        "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+        "value": 58.7,
+        "unit": "mg/dL",
+        "reference_range": {
+          "low": 40.0,
+          "high": 999.0
+        },
+        "status": "final",
+        "date": "2025-10-15T05:45:11-04:00",
+        "category": "laboratory",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-79d4-48703af69181",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 183.6,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-15T05:45:11-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-9e82-cd67d5b45f0d",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-15T05:45:11-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-5343-5691a050f2f6",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 99.7,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-15T05:45:11-04:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-c781-15f6c8383ac7",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 29.58,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-10-15T05:45:11-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-77e3-fd4385cae316",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 92,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-10-15T05:45:11-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-16f1-f68ef52f4ab8",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 14,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-10-15T05:45:11-04:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-ff19-14392da81de2",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 3,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-15T07:02:12-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-d711-dbc5a110fa8d",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "44261-6",
+        "display": "Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]",
+        "value": 26,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-15T07:23:05-04:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-031b-677275fd4f99",
+        "patient_ref": "urn:uuid:998a9edf-ee67-92cf-a321-91e488c116c7",
+        "encounter_ref": "urn:uuid:998a9edf-ee67-92cf-f916-bd55cd710467",
+        "loinc_code": "82667-7",
+        "display": "Total score [DAST-10]",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-10-15T08:02:31-04:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "998a9edf-ee67-92cf-51b3-71af5c13938a",
+        "snomed_code": "428251008",
+        "display": "History of appendectomy (situation)",
+        "onset": "1976-12-22"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-edec-bc7414899054",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "1989-09-20"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-01d6-916b25ab0ca0",
+        "snomed_code": "162864005",
+        "display": "Body mass index 30+ - obesity (finding)",
+        "onset": "1996-10-02"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-cebf-7a383cb102ab",
+        "snomed_code": "82423001",
+        "display": "Chronic pain (finding)",
+        "onset": "2014-01-31"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-3465-ab7d85631b6a",
+        "snomed_code": "278860009",
+        "display": "Chronic low back pain (finding)",
+        "onset": "2014-01-31"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-6c8f-9f2e45f766b8",
+        "snomed_code": "1121000119107",
+        "display": "Chronic neck pain (finding)",
+        "onset": "2014-01-31"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-68d6-35c2b43f3c8b",
+        "snomed_code": "266948004",
+        "display": "Has a criminal record (finding)",
+        "onset": "2018-09-05"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-7631-a1ad085e6347",
+        "snomed_code": "314529007",
+        "display": "Medication review due (situation)",
+        "onset": "2023-10-04"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-5419-7b3fc68f820b",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2025-10-15"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "998a9edf-ee67-92cf-78e8-f408d0859d91",
+        "rxnorm_code": "856987",
+        "display": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+        "authored_on": "2014-10-01"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-6ce7-e74bf8e00d93",
+        "rxnorm_code": "209387",
+        "display": "Acetaminophen 325 MG Oral Tablet [Tylenol]",
+        "authored_on": "2025-10-15"
+      },
+      {
+        "resource_id": "998a9edf-ee67-92cf-028e-8bc61589b018",
+        "rxnorm_code": "206905",
+        "display": "Ibuprofen 400 MG Oral Tablet [Ibu]",
+        "authored_on": "2025-10-15"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 13,
+    "condition_count": 9,
+    "medication_count": 3,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nCholesterol [Mass/volume] in Serum or Plasma 2093-3           150.57 mg/dL        0.0-200.0            N\nTriglyceride [Mass/volume] in Serum or Plasma 2571-8           137.72 mg/dL        0.0-150.0            N\nCholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 18262-6           64.33 mg/dL        0.0-130.0            N\nCholesterol in HDL [Mass/volume] in Serum or Plasma 2085-9            58.70 mg/dL        40.0-999.0           N\nBody Height                              8302-2           183.60 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           99.70 kg                                \nBody mass index (BMI) [Ratio]            39156-5           29.58 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            92.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            3.00 {score}                           \nPatient Health Questionnaire 9 item (PHQ-9) total score [Reported] 44261-6           26.00 {score}                           \nTotal score [DAST-10]                    82667-7            0.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient is a 2025-10-15 encounter with multiple active diagnoses including history of appendectomy, body mass index 30+ indicating obesity, chronic pain, chronic low back pain, chronic neck pain, and a medication review due. The patient also has a criminal record and is engaged in full-time employment. \n\nDuring the encounter, the patient's laboratory and vital sign results were assessed. The cholesterol level was measured at 150.57 mg/dL, which is within the normal range (0.0-200.0 mg/dL). The triglyceride level was recorded at 137.72 mg/dL, also within the normal range (0.0-150.0 mg/dL). The LDL cholesterol was found to be 64.33 mg/dL, which is normal (0.0-130.0 mg/dL), while the HDL cholesterol was 58.70 mg/dL, considered normal (40.0-999.0 mg/dL). The patient's body height was documented at 183.60 cm, and the body weight was 99.70 kg, resulting in a body mass index (BMI) of 29.58 kg/m2, which is classified as elevated (18.5-24.9 kg/m2). \n\nVital signs included a heart rate of 92.00 beats per minute, which is normal (60.0-100.0 beats per minute), and a respiratory rate of 14.00 breaths per minute, also normal (12.0-20.0 breaths per minute). The patient reported a pain severity score of 2.00 on a scale of 0-10. The Patient Health Questionnaire 2 item (PHQ-2) total score was 3.00, while the Patient Health Questionnaire 9 item (PHQ-9) total score was 26.00, indicating significant depressive symptoms. The total score for the Drug Abuse Screening Test (DAST-10) was 0.00, suggesting no current drug abuse issues. \n\nThe patient was prescribed the following medications upon discharge: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet, Acetaminophen 325 MG Oral Tablet (Tylenol), and Ibuprofen 400 MG Oral Tablet (Ibu).",
+    "word_count": 272,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "value": 150.57,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Triglyceride [Mass/volume] in Serum or Plasma",
+          "value": 137.72,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+          "value": 64.33,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+          "value": 58.7,
+          "unit": "mg/dL",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Height",
+          "value": 183.6,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 99.7,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 29.58,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 92.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 14.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 3.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]",
+          "value": 26.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [DAST-10]",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "History of appendectomy"
+        },
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Body mass index 30+ - obesity"
+        },
+        {
+          "name": "Chronic pain"
+        },
+        {
+          "name": "Chronic low back pain"
+        },
+        {
+          "name": "Chronic neck pain"
+        },
+        {
+          "name": "Has a criminal record"
+        },
+        {
+          "name": "Medication review due"
+        },
+        {
+          "name": "Full-time employment"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet"
+        },
+        {
+          "name": "Acetaminophen 325 MG Oral Tablet [Tylenol]"
+        },
+        {
+          "name": "Ibuprofen 400 MG Oral Tablet [Ibu]"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- History of appendectomy (SNOMED: 428251008)\n- Received higher education (SNOMED: 224299000)\n- Body mass index 30+ - obesity (SNOMED: 162864005)\n- Chronic pain (SNOMED: 82423001)\n- Chronic low back pain (SNOMED: 278860009)\n- Chronic neck pain (SNOMED: 1121000119107)\n- Has a criminal record (SNOMED: 266948004)\n- Medication review due (SNOMED: 314529007)\n- Full-time employment (SNOMED: 160903007)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-10-15):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nCholesterol [Mass/volume] in Serum or Plasma 2093-3           150.57 mg/dL        0.0-200.0            N\nTriglyceride [Mass/volume] in Serum or Plasma 2571-8           137.72 mg/dL        0.0-150.0            N\nCholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 18262-6           64.33 mg/dL        0.0-130.0            N\nCholesterol in HDL [Mass/volume] in Serum or Plasma 2085-9            58.70 mg/dL        40.0-999.0           N\nBody Height                              8302-2           183.60 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           99.70 kg                                \nBody mass index (BMI) [Ratio]            39156-5           29.58 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            92.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            14.00 /min         12.0-20.0            N\nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            3.00 {score}                           \nPatient Health Questionnaire 9 item (PHQ-9) total score [Reported] 44261-6           26.00 {score}                           \nTotal score [DAST-10]                    82667-7            0.00 {score}                           \n\nCURRENT MEDICATIONS:\n- Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet (RxNorm: 856987)\n- Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm: 209387)\n- Ibuprofen 400 MG Oral Tablet [Ibu] (RxNorm: 206905)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "test_case_id": "Maryalice613_Carolin_5a62efee",
+  "patient_id": "Maryalice613_Carolina179_Greenholt190_5a62efee-f6b5-0016-08e6-2875c5a4a143",
+  "anchor_encounter_ref": "urn:uuid:5a62efee-f6b5-0016-f69e-01c142f7df8c",
+  "anchor_date": "2025-12-13",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:43:51.713667",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "5a62efee-f6b5-0016-50f9-5765772ae91a",
+        "patient_ref": "urn:uuid:5a62efee-f6b5-0016-08e6-2875c5a4a143",
+        "encounter_ref": "urn:uuid:5a62efee-f6b5-0016-f69e-01c142f7df8c",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 167.3,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-12T23:13:39-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-d265-289ad0f585e3",
+        "patient_ref": "urn:uuid:5a62efee-f6b5-0016-08e6-2875c5a4a143",
+        "encounter_ref": "urn:uuid:5a62efee-f6b5-0016-f69e-01c142f7df8c",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 0,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-12T23:13:39-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-cd60-d02423dcf59f",
+        "patient_ref": "urn:uuid:5a62efee-f6b5-0016-08e6-2875c5a4a143",
+        "encounter_ref": "urn:uuid:5a62efee-f6b5-0016-f69e-01c142f7df8c",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 82.5,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-12T23:13:39-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-6222-72607e4a4ad0",
+        "patient_ref": "urn:uuid:5a62efee-f6b5-0016-08e6-2875c5a4a143",
+        "encounter_ref": "urn:uuid:5a62efee-f6b5-0016-f69e-01c142f7df8c",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 29.47,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-12-12T23:13:39-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-b4d0-fb3afd62bb5f",
+        "patient_ref": "urn:uuid:5a62efee-f6b5-0016-08e6-2875c5a4a143",
+        "encounter_ref": "urn:uuid:5a62efee-f6b5-0016-f69e-01c142f7df8c",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 80,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-12-12T23:13:39-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-f756-e5026c2e5d74",
+        "patient_ref": "urn:uuid:5a62efee-f6b5-0016-08e6-2875c5a4a143",
+        "encounter_ref": "urn:uuid:5a62efee-f6b5-0016-f69e-01c142f7df8c",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 13,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-12-12T23:13:39-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-902d-b8278298931a",
+        "patient_ref": "urn:uuid:5a62efee-f6b5-0016-08e6-2875c5a4a143",
+        "encounter_ref": "urn:uuid:5a62efee-f6b5-0016-f69e-01c142f7df8c",
+        "loinc_code": "70274-6",
+        "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T00:18:39-05:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-add0-fbd8bc99dfa6",
+        "patient_ref": "urn:uuid:5a62efee-f6b5-0016-08e6-2875c5a4a143",
+        "encounter_ref": "urn:uuid:5a62efee-f6b5-0016-f69e-01c142f7df8c",
+        "loinc_code": "55758-7",
+        "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T00:53:56-05:00",
+        "category": "survey"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-162c-93f44272f9e9",
+        "patient_ref": "urn:uuid:5a62efee-f6b5-0016-08e6-2875c5a4a143",
+        "encounter_ref": "urn:uuid:5a62efee-f6b5-0016-f69e-01c142f7df8c",
+        "loinc_code": "75626-2",
+        "display": "Total score [AUDIT-C]",
+        "value": 1,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-13T01:35:29-05:00",
+        "category": "survey"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "5a62efee-f6b5-0016-4e1c-daba2872e011",
+        "snomed_code": "105531004",
+        "display": "Housing unsatisfactory (finding)",
+        "onset": "2015-05-02"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-70a8-b1133ee2f228",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "2015-05-02"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-eb3b-5999f30aa67f",
+        "snomed_code": "266948004",
+        "display": "Has a criminal record (finding)",
+        "onset": "2016-05-07"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-b48a-790231165cb8",
+        "snomed_code": "361055000",
+        "display": "Misuses drugs (finding)",
+        "onset": "2019-05-11"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-eafc-4540c44f77fb",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2025-05-17"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-f62b-bfb772311224",
+        "snomed_code": "73595000",
+        "display": "Stress (finding)",
+        "onset": "2025-05-17"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "5a62efee-f6b5-0016-51b8-b139794906ff",
+        "rxnorm_code": "665078",
+        "display": "Loratadine 5 MG Chewable Tablet",
+        "authored_on": "1998-04-20"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-ed11-df33721259c6",
+        "rxnorm_code": "1870230",
+        "display": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector",
+        "authored_on": "1998-04-20"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-1f97-1f761c6f7588",
+        "rxnorm_code": "1649987",
+        "display": "doxycycline hyclate 100 MG",
+        "authored_on": "1998-10-17"
+      },
+      {
+        "resource_id": "5a62efee-f6b5-0016-56a2-db06e355bfd2",
+        "rxnorm_code": "748856",
+        "display": "{24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day]",
+        "authored_on": "2025-05-03"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 9,
+    "condition_count": 6,
+    "medication_count": 4,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           167.30 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            0.00 {score}                           \nBody Weight                              29463-7           82.50 kg                                \nBody mass index (BMI) [Ratio]            39156-5           29.47 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            80.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            13.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            1.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            2.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            1.00 {score}                           "
+  },
+  "output": {
+    "narrative": "The patient was discharged following a comprehensive evaluation and management plan. The active diagnoses include housing unsatisfactory, received higher education, has a criminal record, misuses drugs, full-time employment, and stress. \n\nDuring the encounter on December 13, 2025, the patient's vital signs were assessed. The heart rate was recorded at 80.00 /min, which is within the normal range of 60.0-100.0. The respiratory rate was 13.00 /min, also within the normal range of 12.0-20.0. The patient's pain severity was reported as 0.00 on a 0-10 verbal numeric rating scale, indicating no pain. \n\nThe patient's body height was measured at 167.30 cm, and the body weight was recorded at 82.50 kg. The body mass index (BMI) was calculated at 29.47 kg/m2, which is classified as elevated, as it exceeds the normal range of 18.5-24.9. \n\nThe patient's mental health was evaluated using the Generalized Anxiety Disorder 7-item (GAD-7) scale, yielding a total score of 1.00, indicating minimal anxiety. The Patient Health Questionnaire 2-item (PHQ-2) total score was 2.00, suggesting mild depressive symptoms. Additionally, the total score for the Alcohol Use Disorders Identification Test - Consumption (AUDIT-C) was 1.00, indicating low risk for alcohol use disorders. \n\nThe patient was prescribed the following medications at discharge: Loratadine 5 MG Chewable Tablet, NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector, doxycycline hyclate 100 MG, and Yaz 28 Day pack containing drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet and inert ingredients. \n\nThe patient is advised to follow up with their primary care provider for ongoing management of their conditions and to address any further needs related to their housing situation and substance use. The patient was educated on the importance of adherence to the prescribed medication regimen and the need for regular monitoring of their health status.",
+    "word_count": 291,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 167.3,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 0.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 82.5,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 29.47,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 80.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 13.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Total score [AUDIT-C]",
+          "value": 1.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Housing unsatisfactory"
+        },
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Has a criminal record"
+        },
+        {
+          "name": "Misuses drugs"
+        },
+        {
+          "name": "Full-time employment"
+        },
+        {
+          "name": "Stress"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Loratadine 5 MG Chewable Tablet"
+        },
+        {
+          "name": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector"
+        },
+        {
+          "name": "doxycycline hyclate 100 MG"
+        },
+        {
+          "name": "Yaz 28 Day Pack (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet)"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Housing unsatisfactory (SNOMED: 105531004)\n- Received higher education (SNOMED: 224299000)\n- Has a criminal record (SNOMED: 266948004)\n- Misuses drugs (SNOMED: 361055000)\n- Full-time employment (SNOMED: 160903007)\n- Stress (SNOMED: 73595000)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-12-13):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           167.30 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            0.00 {score}                           \nBody Weight                              29463-7           82.50 kg                                \nBody mass index (BMI) [Ratio]            39156-5           29.47 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            80.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            13.00 /min         12.0-20.0            N\nGeneralized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 70274-6            1.00 {score}                           \nPatient Health Questionnaire 2 item (PHQ-2) total score [Reported] 55758-7            2.00 {score}                           \nTotal score [AUDIT-C]                    75626-2            1.00 {score}                           \n\nCURRENT MEDICATIONS:\n- Loratadine 5 MG Chewable Tablet (RxNorm: 665078)\n- NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector (RxNorm: 1870230)\n- doxycycline hyclate 100 MG (RxNorm: 1649987)\n- {24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day] (RxNorm: 748856)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

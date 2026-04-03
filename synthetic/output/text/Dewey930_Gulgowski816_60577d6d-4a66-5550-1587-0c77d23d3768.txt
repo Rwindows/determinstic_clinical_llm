@@ -1,0 +1,2043 @@
+Dewey930 Gulgowski816
+=====================
+Race:                Black
+Ethnicity:           Non-Hispanic
+Gender:              M
+Age:                 DECEASED
+Birth Date:          1951-02-26
+Marital Status:      M
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2015-06-22[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2015-06-08[CURRENT] : Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet
+  2015-06-08[CURRENT] : 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule
+  2015-06-08[CURRENT] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2014-09-23[STOPPED] : 10 ML Alfentanil 0.5 MG/ML Injection
+  2014-09-23[STOPPED] : isoflurane 999 MG/ML Inhalation Solution
+  2014-09-23[STOPPED] : Rocuronium bromide 10 MG/ML Injectable Solution
+  2014-09-23[STOPPED] : 100 ML Propofol 10 MG/ML Injection
+  2014-09-23[STOPPED] : Midazolam 1 MG/ML Injectable Solution
+  2014-09-23[STOPPED] : 2 ML Ondansetron 2 MG/ML Injection
+  2014-09-23[STOPPED] : 25 ML protamine sulfate (USP) 10 MG/ML Injection
+  2014-09-23[STOPPED] : 1 ML heparin sodium, porcine 5000 UNT/ML Injection
+  2014-09-23[STOPPED] : cefazolin 2000 MG Injection
+  2014-08-08[STOPPED] : Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  2014-07-21[CURRENT] : Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  2014-07-21[CURRENT] : 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  2014-07-21[CURRENT] : Simvastatin 20 MG Oral Tablet
+  2014-07-21[CURRENT] : Clopidogrel 75 MG Oral Tablet
+  2014-07-21[STOPPED] : Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet
+  2014-07-21[STOPPED] : 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule
+  2014-07-14[STOPPED] : Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet
+  2014-07-14[STOPPED] : 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule
+  2014-07-04[STOPPED] : Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution for Acute bronchitis (disorder)
+  2014-06-02[STOPPED] : Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet
+  2014-06-02[STOPPED] : 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule
+  2014-04-02[STOPPED] : 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule
+  2014-02-05[STOPPED] : Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet
+  2013-06-10[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2012-06-04[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Gingivitis (disorder)
+  2007-10-02[STOPPED] : Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet for Viral sinusitis (disorder)
+  2006-05-01[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2015-06-08 -            : Stress (finding)
+  2015-06-08 - 2015-06-08 : Medication review due (situation)
+  2014-09-23 -            : History of coronary artery bypass grafting (situation)
+  2014-08-04 -            : Abnormal findings diagnostic imaging heart+coronary circulat (finding)
+  2014-07-14 -            : Ischemic heart disease (disorder)
+  2014-07-04 - 2014-07-24 : Acute bronchitis (disorder)
+  2014-06-02 - 2014-06-16 : Gingivitis (disorder)
+  2014-06-02 - 2014-07-21 : Medication review due (situation)
+  2014-02-05 -            : Chronic neck pain (finding)
+  2014-02-05 -            : Chronic low back pain (finding)
+  2013-05-27 -            : Full-time employment (finding)
+  2013-05-27 -            : Metastatic malignant neoplasm to prostate (disorder)
+  2013-05-27 -            : Neoplasm of prostate (disorder)
+  2013-05-27 - 2013-05-27 : Suspected prostate cancer (situation)
+  2013-04-06 - 2013-04-19 : Acute viral pharyngitis (disorder)
+  2012-06-04 - 2012-06-04 : Primary dental caries (disorder)
+  2012-05-21 - 2012-06-04 : Gingivitis (disorder)
+  2012-05-21 - 2014-06-02 : Stress (finding)
+  2011-12-27 - 2012-01-09 : Acute viral pharyngitis (disorder)
+  2011-05-16 - 2015-06-08 : Social isolation (finding)
+  2011-05-16 - 2013-05-27 : Part-time employment (finding)
+  2011-05-16 - 2011-05-16 : Suspected prostate cancer (situation)
+  2010-05-10 - 2011-05-16 : Victim of intimate partner abuse (finding)
+  2010-05-10 - 2011-05-16 : Stress (finding)
+  2010-05-10 - 2011-05-16 : Not in labor force (finding)
+  2010-05-10 - 2013-05-27 : Medication review due (situation)
+  2009-05-04 - 2009-05-04 : Medication review due (situation)
+  2008-04-28 - 2009-05-04 : Stress (finding)
+  2008-04-28 - 2008-04-28 : Medication review due (situation)
+  2007-10-02 - 2007-10-18 : Viral sinusitis (disorder)
+  2007-04-23 - 2007-05-07 : Gingivitis (disorder)
+  2007-04-23 - 2007-04-23 : Medication review due (situation)
+  2007-03-06 - 2007-03-20 : Streptococcal sore throat (disorder)
+  2006-04-17 - 2006-04-17 : Medication review due (situation)
+  2005-04-11 - 2007-04-23 : Stress (finding)
+  2005-04-11 - 2010-05-10 : Full-time employment (finding)
+  2004-05-06 -            : Chronic pain (finding)
+  2004-04-05 - 2010-05-10 : Social isolation (finding)
+  1988-05-16 -            : Body mass index 30+ - obesity (finding)
+  1973-04-30 -            : Limited social contact (finding)
+  1973-04-30 -            : Anemia (disorder)
+  1973-04-30 -            : Prediabetes (finding)
+  1969-04-21 -            : Received higher education (finding)
+  1969-04-21 -            : Serving in military service (finding)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2014-07-04[STOPPED] : Respiratory therapy (procedure)
+                         Activity: Recommendation to avoid exercise (procedure)
+                         Activity: Deep breathing and coughing exercises (regime/therapy)
+  2014-04-02[CURRENT] : Therapy (regime/therapy)
+                         Activity: Physical therapy procedure (regime/therapy)
+                         Activity: Cognitive and behavioral therapy (regime/therapy)
+  2013-05-27[CURRENT] : Cancer care plan (record artifact)
+                         Reason: Neoplasm of prostate (disorder)
+  1973-04-30[CURRENT] : Diabetes self management plan (record artifact)
+                         Reason: Prediabetes (finding)
+                         Activity: Diabetic diet (finding)
+                         Activity: Exercise therapy (regime/therapy)
+--------------------------------------------------------------------------------
+REPORTS:
+  2016-02-01 : U.S. standard certificate of death - 2003 revision
+           - Cause of Death [US Standard Certificate of Death] Neoplasm of prostate (disorder) 
+  2015-06-08 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 12.0 {score}
+  2015-06-08 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           94.2 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     15.1 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.1 mg/dL
+           - Calcium [Mass/volume] in Blood           9.4 mg/dL
+           - Sodium [Moles/volume] in Blood           138.0 mmol/L
+           - Potassium [Moles/volume] in Blood        3.8 mmol/L
+           - Chloride [Moles/volume] in Blood         108.5 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 24.8 mmol/L
+  2014-09-28 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-28 : Gas panel - Arterial blood
+           - pH of Arterial blood                     7.2 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 41.2 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 97.7 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 22.8 mmol/L
+           - Oxygen saturation in Arterial blood      98.0 %
+  2014-09-28 : PT panel - Platelet poor plasma by Coagulation assay
+           - Prothrombin time (PT)                    9.2 s
+           - INR in Platelet poor plasma by Coagulation assay 1.1 {INR}
+  2014-09-28 : Comprehensive metabolic 2000 panel - Serum or Plasma
+           - Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+           - Creatinine [Mass/volume] in Serum or Plasma 2.5 mg/dL
+           - Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+           - Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+           - Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+           - Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+           - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 5.9 mL/min
+           - Protein [Mass/volume] in Serum or Plasma 7.7 g/dL
+           - Albumin [Mass/volume] in Serum or Plasma 4.3 g/dL
+           - Bilirubin.total [Mass/volume] in Serum or Plasma 12.9 mg/dL
+           - Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 88.2 U/L
+           - Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 5.7 U/L
+           - Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 33.2 U/L
+  2014-09-28 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 4.2 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.0 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        16.5 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 41.9 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.1 fL
+           - MCH [Entitic mass] by Automated count    27.1 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 32.2 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 12.4 %
+           - Platelets [#/volume] in Blood by Automated count 233.1 10*3/uL
+  2014-09-28 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-28 : Gas panel - Arterial blood
+           - pH of Arterial blood                     6.9 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 39.7 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 91.2 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 26.7 mmol/L
+           - Oxygen saturation in Arterial blood      98.0 %
+  2014-09-28 : PT panel - Platelet poor plasma by Coagulation assay
+           - Prothrombin time (PT)                    10.4 s
+           - INR in Platelet poor plasma by Coagulation assay 1.0 {INR}
+  2014-09-28 : Comprehensive metabolic 2000 panel - Serum or Plasma
+           - Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+           - Creatinine [Mass/volume] in Serum or Plasma 2.7 mg/dL
+           - Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+           - Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+           - Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+           - Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+           - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 11.6 mL/min
+           - Protein [Mass/volume] in Serum or Plasma 6.6 g/dL
+           - Albumin [Mass/volume] in Serum or Plasma 4.3 g/dL
+           - Bilirubin.total [Mass/volume] in Serum or Plasma 11.2 mg/dL
+           - Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 92.3 U/L
+           - Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 44.0 U/L
+           - Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 19.6 U/L
+  2014-09-28 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 9.0 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.8 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        11.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 49.6 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 91.6 fL
+           - MCH [Entitic mass] by Automated count    28.1 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.4 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 13.5 %
+           - Platelets [#/volume] in Blood by Automated count 253.5 10*3/uL
+  2014-09-27 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-27 : Gas panel - Arterial blood
+           - pH of Arterial blood                     6.8 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 39.0 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 86.6 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 22.8 mmol/L
+           - Oxygen saturation in Arterial blood      98.0 %
+  2014-09-27 : PT panel - Platelet poor plasma by Coagulation assay
+           - Prothrombin time (PT)                    9.3 s
+           - INR in Platelet poor plasma by Coagulation assay 1.1 {INR}
+  2014-09-27 : Comprehensive metabolic 2000 panel - Serum or Plasma
+           - Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+           - Creatinine [Mass/volume] in Serum or Plasma 2.6 mg/dL
+           - Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+           - Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+           - Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+           - Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+           - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 9.6 mL/min
+           - Protein [Mass/volume] in Serum or Plasma 8.0 g/dL
+           - Albumin [Mass/volume] in Serum or Plasma 4.7 g/dL
+           - Bilirubin.total [Mass/volume] in Serum or Plasma 7.0 mg/dL
+           - Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 46.3 U/L
+           - Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 30.8 U/L
+           - Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 38.0 U/L
+  2014-09-27 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 7.6 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.5 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        14.7 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 41.2 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 96.4 fL
+           - MCH [Entitic mass] by Automated count    28.4 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.5 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 14.4 %
+           - Platelets [#/volume] in Blood by Automated count 382.2 10*3/uL
+  2014-09-27 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-27 : Gas panel - Arterial blood
+           - pH of Arterial blood                     7.1 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 37.9 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 93.2 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 22.6 mmol/L
+           - Oxygen saturation in Arterial blood      98.0 %
+  2014-09-27 : PT panel - Platelet poor plasma by Coagulation assay
+           - Prothrombin time (PT)                    10.2 s
+           - INR in Platelet poor plasma by Coagulation assay 0.9 {INR}
+  2014-09-27 : Comprehensive metabolic 2000 panel - Serum or Plasma
+           - Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+           - Creatinine [Mass/volume] in Serum or Plasma 2.9 mg/dL
+           - Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+           - Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+           - Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+           - Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+           - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 8.9 mL/min
+           - Protein [Mass/volume] in Serum or Plasma 7.6 g/dL
+           - Albumin [Mass/volume] in Serum or Plasma 4.1 g/dL
+           - Bilirubin.total [Mass/volume] in Serum or Plasma 9.7 mg/dL
+           - Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 90.6 U/L
+           - Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 9.2 U/L
+           - Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 19.4 U/L
+  2014-09-27 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 5.0 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.5 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        11.3 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 50.2 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 91.6 fL
+           - MCH [Entitic mass] by Automated count    30.0 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 31.6 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 15.0 %
+           - Platelets [#/volume] in Blood by Automated count 382.6 10*3/uL
+  2014-09-26 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-26 : Gas panel - Arterial blood
+           - pH of Arterial blood                     7.1 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 38.6 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 99.9 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 25.7 mmol/L
+           - Oxygen saturation in Arterial blood      98.0 %
+  2014-09-26 : PT panel - Platelet poor plasma by Coagulation assay
+           - Prothrombin time (PT)                    10.7 s
+           - INR in Platelet poor plasma by Coagulation assay 1.0 {INR}
+  2014-09-26 : Comprehensive metabolic 2000 panel - Serum or Plasma
+           - Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+           - Creatinine [Mass/volume] in Serum or Plasma 2.7 mg/dL
+           - Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+           - Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+           - Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+           - Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+           - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 9.1 mL/min
+           - Protein [Mass/volume] in Serum or Plasma 7.5 g/dL
+           - Albumin [Mass/volume] in Serum or Plasma 4.1 g/dL
+           - Bilirubin.total [Mass/volume] in Serum or Plasma 6.3 mg/dL
+           - Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 53.5 U/L
+           - Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 35.2 U/L
+           - Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 17.2 U/L
+  2014-09-26 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 7.6 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.7 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 37.7 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 80.9 fL
+           - MCH [Entitic mass] by Automated count    29.3 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.1 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 12.5 %
+           - Platelets [#/volume] in Blood by Automated count 365.9 10*3/uL
+  2014-09-26 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-26 : Gas panel - Arterial blood
+           - pH of Arterial blood                     7.2 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 44.9 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 99.8 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 26.7 mmol/L
+           - Oxygen saturation in Arterial blood      98.0 %
+  2014-09-26 : PT panel - Platelet poor plasma by Coagulation assay
+           - Prothrombin time (PT)                    11.0 s
+           - INR in Platelet poor plasma by Coagulation assay 1.1 {INR}
+  2014-09-26 : Comprehensive metabolic 2000 panel - Serum or Plasma
+           - Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+           - Creatinine [Mass/volume] in Serum or Plasma 2.8 mg/dL
+           - Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+           - Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+           - Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+           - Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+           - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 12.9 mL/min
+           - Protein [Mass/volume] in Serum or Plasma 7.8 g/dL
+           - Albumin [Mass/volume] in Serum or Plasma 4.7 g/dL
+           - Bilirubin.total [Mass/volume] in Serum or Plasma 13.7 mg/dL
+           - Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 116.3 U/L
+           - Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 34.2 U/L
+           - Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 24.2 U/L
+  2014-09-26 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 4.9 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.4 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        11.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 42.2 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 95.9 fL
+           - MCH [Entitic mass] by Automated count    31.0 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.0 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 14.1 %
+           - Platelets [#/volume] in Blood by Automated count 183.9 10*3/uL
+  2014-09-25 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-25 : Gas panel - Arterial blood
+           - pH of Arterial blood                     7.1 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 41.3 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 99.5 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 24.5 mmol/L
+           - Oxygen saturation in Arterial blood      98.0 %
+  2014-09-25 : PT panel - Platelet poor plasma by Coagulation assay
+           - Prothrombin time (PT)                    10.1 s
+           - INR in Platelet poor plasma by Coagulation assay 1.0 {INR}
+  2014-09-25 : Comprehensive metabolic 2000 panel - Serum or Plasma
+           - Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+           - Creatinine [Mass/volume] in Serum or Plasma 2.7 mg/dL
+           - Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+           - Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+           - Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+           - Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+           - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 10.8 mL/min
+           - Protein [Mass/volume] in Serum or Plasma 6.1 g/dL
+           - Albumin [Mass/volume] in Serum or Plasma 4.1 g/dL
+           - Bilirubin.total [Mass/volume] in Serum or Plasma 9.6 mg/dL
+           - Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 58.7 U/L
+           - Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 16.2 U/L
+           - Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 4.1 U/L
+  2014-09-25 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 9.0 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.0 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        12.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 46.1 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 93.9 fL
+           - MCH [Entitic mass] by Automated count    29.8 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.2 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 12.4 %
+           - Platelets [#/volume] in Blood by Automated count 360.5 10*3/uL
+  2014-09-24 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-24 : Gas panel - Arterial blood
+           - pH of Arterial blood                     7.2 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 44.8 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 83.6 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 24.1 mmol/L
+           - Oxygen saturation in Arterial blood      98.0 %
+  2014-09-24 : PT panel - Platelet poor plasma by Coagulation assay
+           - Prothrombin time (PT)                    9.7 s
+           - INR in Platelet poor plasma by Coagulation assay 0.9 {INR}
+  2014-09-24 : Comprehensive metabolic 2000 panel - Serum or Plasma
+           - Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+           - Creatinine [Mass/volume] in Serum or Plasma 2.6 mg/dL
+           - Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+           - Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+           - Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+           - Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+           - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 5.1 mL/min
+           - Protein [Mass/volume] in Serum or Plasma 6.4 g/dL
+           - Albumin [Mass/volume] in Serum or Plasma 4.3 g/dL
+           - Bilirubin.total [Mass/volume] in Serum or Plasma 7.9 mg/dL
+           - Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 49.1 U/L
+           - Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 36.7 U/L
+           - Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 20.4 U/L
+  2014-09-24 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 8.5 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.4 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        12.8 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 39.6 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.1 fL
+           - MCH [Entitic mass] by Automated count    30.7 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.5 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 14.3 %
+           - Platelets [#/volume] in Blood by Automated count 366.3 10*3/uL
+  2014-09-24 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-24 : Gas panel - Arterial blood
+           - pH of Arterial blood                     6.9 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 40.6 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 85.3 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 24.4 mmol/L
+           - Oxygen saturation in Arterial blood      98.0 %
+  2014-09-24 : PT panel - Platelet poor plasma by Coagulation assay
+           - Prothrombin time (PT)                    10.3 s
+           - INR in Platelet poor plasma by Coagulation assay 1.0 {INR}
+  2014-09-24 : Comprehensive metabolic 2000 panel - Serum or Plasma
+           - Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+           - Creatinine [Mass/volume] in Serum or Plasma 2.7 mg/dL
+           - Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+           - Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+           - Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+           - Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+           - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 11.2 mL/min
+           - Protein [Mass/volume] in Serum or Plasma 8.0 g/dL
+           - Albumin [Mass/volume] in Serum or Plasma 4.9 g/dL
+           - Bilirubin.total [Mass/volume] in Serum or Plasma 6.3 mg/dL
+           - Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 82.3 U/L
+           - Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 35.1 U/L
+           - Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 18.2 U/L
+  2014-09-24 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 10.6 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.7 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        16.6 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 41.0 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 79.6 fL
+           - MCH [Entitic mass] by Automated count    29.7 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.0 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 14.7 %
+           - Platelets [#/volume] in Blood by Automated count 439.9 10*3/uL
+  2014-09-23 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-23 : Gas panel - Arterial blood
+           - pH of Arterial blood                     6.9 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 35.7 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 98.3 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 22.8 mmol/L
+           - Oxygen saturation in Arterial blood      98.0 %
+  2014-09-23 : PT panel - Platelet poor plasma by Coagulation assay
+           - Prothrombin time (PT)                    11.3 s
+           - INR in Platelet poor plasma by Coagulation assay 0.9 {INR}
+  2014-09-23 : Comprehensive metabolic 2000 panel - Serum or Plasma
+           - Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+           - Creatinine [Mass/volume] in Serum or Plasma 2.8 mg/dL
+           - Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+           - Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+           - Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+           - Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+           - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 6.7 mL/min
+           - Protein [Mass/volume] in Serum or Plasma 6.8 g/dL
+           - Albumin [Mass/volume] in Serum or Plasma 4.7 g/dL
+           - Bilirubin.total [Mass/volume] in Serum or Plasma 10.7 mg/dL
+           - Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 51.3 U/L
+           - Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 36.6 U/L
+           - Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 23.3 U/L
+  2014-09-23 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 3.5 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.6 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.5 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 38.6 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 92.7 fL
+           - MCH [Entitic mass] by Automated count    31.5 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 32.6 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 14.1 %
+           - Platelets [#/volume] in Blood by Automated count 435.7 10*3/uL
+  2014-09-23 : Gas panel - Venous blood
+           - pH of Venous blood                       7.3 [pH]
+           - Carbon dioxide [Partial pressure] in Venous blood 40.4 mm[Hg]
+           - Oxygen [Partial pressure] in Venous blood 39.9 mm[Hg]
+           - Bicarbonate [Moles/volume] in Venous blood 26.2 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Venous blood 0.8 mmol/L
+  2014-09-23 : Gas panel - Arterial blood
+           - pH of Arterial blood                     7.1 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 41.7 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 85.7 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 23.0 mmol/L
+           - Oxygen saturation in Arterial blood      98.0 %
+  2014-08-25 : Heart failure tracking panel
+           - Left ventricular Ejection fraction       30.2 %
+  2014-08-25 : Urinalysis complete panel - Urine
+           - Glucose [Presence] in Urine by Test strip 1.0 {presence}
+           - Bilirubin.total [Presence] in Urine by Test strip 1.0 {presence}
+           - Ketones [Presence] in Urine by Test strip 1.0 {presence}
+           - Specific gravity of Urine by Test strip  1.0 {SG}
+           - pH of Urine by Test strip                6.5 [pH]
+           - Protein [Presence] in Urine by Test strip 1.0 {presence}
+           - Nitrite [Presence] in Urine by Test strip 1.0 {presence}
+           - Hemoglobin [Presence] in Urine by Test strip 0.0 {presence}
+           - Leukocyte esterase [Presence] in Urine by Test strip 0.0 {presence}
+  2014-08-25 : Troponin I.cardiac panel - Serum or Plasma by High sensitivity method
+           - Troponin I.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method 0.0 pg/mL
+  2014-08-25 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 282.4 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 142.0 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 202.7 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 51.3 mg/dL
+  2014-08-25 : Gas panel - Arterial blood
+           - pH of Arterial blood                     7.0 [pH]
+           - Carbon dioxide [Partial pressure] in Arterial blood 38.9 mm[Hg]
+           - Oxygen [Partial pressure] in Arterial blood 96.0 mm[Hg]
+           - Bicarbonate [Moles/volume] in Arterial blood 25.2 mmol/L
+           - Oxygen saturation in Arterial blood      92.0 %
+  2014-08-25 : PT panel - Platelet poor plasma by Coagulation assay
+           - Prothrombin time (PT)                    10.5 s
+           - INR in Platelet poor plasma by Coagulation assay 2.3 {INR}
+  2014-08-25 : Comprehensive metabolic 2000 panel - Serum or Plasma
+           - Glucose [Mass/volume] in Serum or Plasma 96.5 mg/dL
+           - Urea nitrogen [Mass/volume] in Serum or Plasma 16.8 mg/dL
+           - Creatinine [Mass/volume] in Serum or Plasma 2.6 mg/dL
+           - Calcium [Mass/volume] in Serum or Plasma 10.0 mg/dL
+           - Sodium [Moles/volume] in Serum or Plasma 138.3 mmol/L
+           - Potassium [Moles/volume] in Serum or Plasma 3.9 mmol/L
+           - Chloride [Moles/volume] in Serum or Plasma 104.0 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.0 mmol/L
+           - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 9.9 mL/min
+           - Protein [Mass/volume] in Serum or Plasma 6.4 g/dL
+           - Albumin [Mass/volume] in Serum or Plasma 4.7 g/dL
+           - Bilirubin.total [Mass/volume] in Serum or Plasma 10.8 mg/dL
+           - Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 42.3 U/L
+           - Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 25.5 U/L
+           - Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 4.9 U/L
+  2014-08-25 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 10.4 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.2 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        11.2 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 46.9 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 79.1 fL
+           - MCH [Entitic mass] by Automated count    30.0 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 32.3 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 13.0 %
+           - Platelets [#/volume] in Blood by Automated count 218.7 10*3/uL
+  2014-07-14 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2014-07-14 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2014-07-14 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           66.2 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     13.2 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.0 mg/dL
+           - Calcium [Mass/volume] in Blood           10.0 mg/dL
+           - Sodium [Moles/volume] in Blood           143.8 mmol/L
+           - Potassium [Moles/volume] in Blood        4.0 mmol/L
+           - Chloride [Moles/volume] in Blood         105.7 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 27.5 mmol/L
+  2014-06-02 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2014-06-02 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2014-06-02 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           96.0 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     10.3 mg/dL
+           - Creatinine [Mass/volume] in Blood        0.9 mg/dL
+           - Calcium [Mass/volume] in Blood           9.4 mg/dL
+           - Sodium [Moles/volume] in Blood           142.7 mmol/L
+           - Potassium [Moles/volume] in Blood        4.4 mmol/L
+           - Chloride [Moles/volume] in Blood         101.8 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 20.5 mmol/L
+  2013-05-27 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2013-05-27 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2013-05-27 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 4.9 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.8 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        12.9 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 38.8 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 84.7 fL
+           - MCH [Entitic mass] by Automated count    29.0 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.5 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 41.5 fL
+           - Platelets [#/volume] in Blood by Automated count 156.1 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 496.9 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 9.4 fL
+  2013-05-27 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 256.5 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 138.5 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 174.8 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 53.9 mg/dL
+  2013-05-27 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           85.1 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     16.8 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.1 mg/dL
+           - Calcium [Mass/volume] in Blood           9.2 mg/dL
+           - Sodium [Moles/volume] in Blood           136.0 mmol/L
+           - Potassium [Moles/volume] in Blood        4.6 mmol/L
+           - Chloride [Moles/volume] in Blood         102.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 27.9 mmol/L
+  2012-05-21 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2012-05-21 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2012-05-21 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2012-05-21 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           99.7 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     8.0 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.1 mg/dL
+           - Calcium [Mass/volume] in Blood           9.3 mg/dL
+           - Sodium [Moles/volume] in Blood           141.6 mmol/L
+           - Potassium [Moles/volume] in Blood        5.0 mmol/L
+           - Chloride [Moles/volume] in Blood         103.3 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 28.0 mmol/L
+  2011-05-16 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    0.0 {score}
+  2011-05-16 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2011-05-16 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2011-05-16 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           83.1 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     11.6 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.1 mg/dL
+           - Calcium [Mass/volume] in Blood           9.6 mg/dL
+           - Sodium [Moles/volume] in Blood           141.8 mmol/L
+           - Potassium [Moles/volume] in Blood        4.1 mmol/L
+           - Chloride [Moles/volume] in Blood         102.8 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 24.5 mmol/L
+  2010-05-10 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 243.8 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 101.7 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 165.7 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 57.8 mg/dL
+  2010-05-10 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           70.6 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     18.9 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.2 mg/dL
+           - Calcium [Mass/volume] in Blood           9.9 mg/dL
+           - Sodium [Moles/volume] in Blood           138.0 mmol/L
+           - Potassium [Moles/volume] in Blood        4.3 mmol/L
+           - Chloride [Moles/volume] in Blood         108.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 25.0 mmol/L
+  2009-05-04 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    2.0 {score}
+  2009-05-04 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2009-05-04 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2009-05-04 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           76.9 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     18.6 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.1 mg/dL
+           - Calcium [Mass/volume] in Blood           10.2 mg/dL
+           - Sodium [Moles/volume] in Blood           138.2 mmol/L
+           - Potassium [Moles/volume] in Blood        5.1 mmol/L
+           - Chloride [Moles/volume] in Blood         104.3 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 24.6 mmol/L
+  2008-04-28 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2008-04-28 : PHQ-9 quick depression assessment panel [Reported.PHQ]
+           - Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 18.0 {score}
+  2008-04-28 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 5.0 {score}
+  2008-04-28 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2008-04-28 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2008-04-28 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 6.4 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 5.2 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        14.7 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 49.4 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 84.3 fL
+           - MCH [Entitic mass] by Automated count    30.1 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.2 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 41.9 fL
+           - Platelets [#/volume] in Blood by Automated count 441.7 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 340.4 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 11.5 fL
+  2008-04-28 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           66.9 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     15.8 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.1 mg/dL
+           - Calcium [Mass/volume] in Blood           9.2 mg/dL
+           - Sodium [Moles/volume] in Blood           140.5 mmol/L
+           - Potassium [Moles/volume] in Blood        4.6 mmol/L
+           - Chloride [Moles/volume] in Blood         107.5 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 27.0 mmol/L
+  2007-04-23 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    3.0 {score}
+  2007-04-23 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2007-04-23 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2007-04-23 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 282.8 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 135.5 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 203.3 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 52.4 mg/dL
+  2007-04-23 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           65.3 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     17.6 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.1 mg/dL
+           - Calcium [Mass/volume] in Blood           9.6 mg/dL
+           - Sodium [Moles/volume] in Blood           141.9 mmol/L
+           - Potassium [Moles/volume] in Blood        4.6 mmol/L
+           - Chloride [Moles/volume] in Blood         102.0 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 23.5 mmol/L
+  2006-04-17 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    0.0 {score}
+  2006-04-17 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2006-04-17 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2006-04-17 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 5.0 {score}
+  2006-04-17 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           80.9 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     14.4 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.2 mg/dL
+           - Calcium [Mass/volume] in Blood           9.7 mg/dL
+           - Sodium [Moles/volume] in Blood           138.9 mmol/L
+           - Potassium [Moles/volume] in Blood        4.3 mmol/L
+           - Chloride [Moles/volume] in Blood         104.7 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 26.2 mmol/L
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2016-02-01 : Cause of Death [US Standard Certificate of Death] Neoplasm of prostate (disorder) 
+  2015-06-08 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 12.0 {score}
+  2015-06-08 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 526042 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  974 Rath Dale Suite 43 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    Yes 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2015-06-08 : Tobacco smoking status                   Ex-smoker (finding) 
+  2015-06-08 : Carbon dioxide, total [Moles/volume] in Blood 24.8 mmol/L
+  2015-06-08 : Chloride [Moles/volume] in Blood         108.5 mmol/L
+  2015-06-08 : Potassium [Moles/volume] in Blood        3.8 mmol/L
+  2015-06-08 : Sodium [Moles/volume] in Blood           138.0 mmol/L
+  2015-06-08 : Calcium [Mass/volume] in Blood           9.4 mg/dL
+  2015-06-08 : Creatinine [Mass/volume] in Blood        1.1 mg/dL
+  2015-06-08 : Urea nitrogen [Mass/volume] in Blood     15.1 mg/dL
+  2015-06-08 : Glucose [Mass/volume] in Blood           94.2 mg/dL
+  2015-06-08 : Respiratory rate                         14.0 /min
+  2015-06-08 : Heart rate                               86.0 /min
+  2015-06-08 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 74.0 mm[Hg]
+           - Systolic Blood Pressure                  123.0 mm[Hg]
+  2015-06-08 : Body mass index (BMI) [Ratio]            28.2 kg/m2
+  2015-06-08 : Body Weight                              90.7 kg
+  2015-06-08 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2015-06-08 : Body Height                              179.4 cm
+  2015-06-08 : Hemoglobin A1c/Hemoglobin.total in Blood 6.3 %
+  2014-10-09 : Pain intensity, Enjoyment of life, General activity scale [PEG]
+           - What number best describes how pain has interfered with your general activity during the past week 6.3 {score}
+           - What number best describes how pain has interfered with your enjoyment of life during the past week 8.7 {score}
+           - Pain severity in the past week - 0-10 numeric rating [Reported] 8.7 {score}
+  2014-09-28 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-28 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+  2014-09-28 : Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+  2014-09-28 : Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+  2014-09-28 : Oxygen saturation in Arterial blood      98.0 %
+  2014-09-28 : Bicarbonate [Moles/volume] in Arterial blood 22.8 mmol/L
+  2014-09-28 : Oxygen [Partial pressure] in Arterial blood 97.7 mm[Hg]
+  2014-09-28 : Carbon dioxide [Partial pressure] in Arterial blood 41.2 mm[Hg]
+  2014-09-28 : pH of Arterial blood                     7.2 [pH]
+  2014-09-28 : aPTT in Blood by Coagulation assay       35.9 s
+  2014-09-28 : INR in Platelet poor plasma by Coagulation assay 1.1 {INR}
+  2014-09-28 : Prothrombin time (PT)                    9.2 s
+  2014-09-28 : Phosphate [Mass/volume] in Serum or Plasma 3.3 mg/dL
+  2014-09-28 : Magnesium [Mass/volume] in Serum or Plasma 2.3 mg/dL
+  2014-09-28 : Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 33.2 U/L
+  2014-09-28 : Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 5.7 U/L
+  2014-09-28 : Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 88.2 U/L
+  2014-09-28 : Bilirubin.total [Mass/volume] in Serum or Plasma 12.9 mg/dL
+  2014-09-28 : Albumin [Mass/volume] in Serum or Plasma 4.3 g/dL
+  2014-09-28 : Protein [Mass/volume] in Serum or Plasma 7.7 g/dL
+  2014-09-28 : Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 5.9 mL/min
+  2014-09-28 : Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+  2014-09-28 : Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+  2014-09-28 : Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+  2014-09-28 : Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+  2014-09-28 : Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+  2014-09-28 : Creatinine [Mass/volume] in Serum or Plasma 2.5 mg/dL
+  2014-09-28 : Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+  2014-09-28 : Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+  2014-09-28 : Platelets [#/volume] in Blood by Automated count 233.1 10*3/uL
+  2014-09-28 : Erythrocyte [DistWidth] in Blood by Automated count 12.4 %
+  2014-09-28 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 32.2 g/dL
+  2014-09-28 : MCH [Entitic mass] by Automated count    27.1 pg
+  2014-09-28 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.1 fL
+  2014-09-28 : Hematocrit [Volume Fraction] of Blood by Automated count 41.9 %
+  2014-09-28 : Hemoglobin [Mass/volume] in Blood        16.5 g/dL
+  2014-09-28 : Erythrocytes [#/volume] in Blood by Automated count 5.0 10*6/uL
+  2014-09-28 : Leukocytes [#/volume] in Blood by Automated count 4.2 10*3/uL
+  2014-09-28 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-28 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+  2014-09-28 : Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+  2014-09-28 : Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+  2014-09-28 : Oxygen saturation in Arterial blood      98.0 %
+  2014-09-28 : Bicarbonate [Moles/volume] in Arterial blood 26.7 mmol/L
+  2014-09-28 : Oxygen [Partial pressure] in Arterial blood 91.2 mm[Hg]
+  2014-09-28 : Carbon dioxide [Partial pressure] in Arterial blood 39.7 mm[Hg]
+  2014-09-28 : pH of Arterial blood                     6.9 [pH]
+  2014-09-28 : aPTT in Blood by Coagulation assay       25.1 s
+  2014-09-28 : INR in Platelet poor plasma by Coagulation assay 1.0 {INR}
+  2014-09-28 : Prothrombin time (PT)                    10.4 s
+  2014-09-28 : Phosphate [Mass/volume] in Serum or Plasma 2.7 mg/dL
+  2014-09-28 : Magnesium [Mass/volume] in Serum or Plasma 1.7 mg/dL
+  2014-09-28 : Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 19.6 U/L
+  2014-09-28 : Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 44.0 U/L
+  2014-09-28 : Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 92.3 U/L
+  2014-09-28 : Bilirubin.total [Mass/volume] in Serum or Plasma 11.2 mg/dL
+  2014-09-28 : Albumin [Mass/volume] in Serum or Plasma 4.3 g/dL
+  2014-09-28 : Protein [Mass/volume] in Serum or Plasma 6.6 g/dL
+  2014-09-28 : Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 11.6 mL/min
+  2014-09-28 : Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+  2014-09-28 : Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+  2014-09-28 : Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+  2014-09-28 : Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+  2014-09-28 : Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+  2014-09-28 : Creatinine [Mass/volume] in Serum or Plasma 2.7 mg/dL
+  2014-09-28 : Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+  2014-09-28 : Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+  2014-09-28 : Platelets [#/volume] in Blood by Automated count 253.5 10*3/uL
+  2014-09-28 : Erythrocyte [DistWidth] in Blood by Automated count 13.5 %
+  2014-09-28 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.4 g/dL
+  2014-09-28 : MCH [Entitic mass] by Automated count    28.1 pg
+  2014-09-28 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 91.6 fL
+  2014-09-28 : Hematocrit [Volume Fraction] of Blood by Automated count 49.6 %
+  2014-09-28 : Hemoglobin [Mass/volume] in Blood        11.6 g/dL
+  2014-09-28 : Erythrocytes [#/volume] in Blood by Automated count 4.8 10*6/uL
+  2014-09-28 : Leukocytes [#/volume] in Blood by Automated count 9.0 10*3/uL
+  2014-09-27 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-27 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+  2014-09-27 : Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+  2014-09-27 : Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+  2014-09-27 : Oxygen saturation in Arterial blood      98.0 %
+  2014-09-27 : Bicarbonate [Moles/volume] in Arterial blood 22.8 mmol/L
+  2014-09-27 : Oxygen [Partial pressure] in Arterial blood 86.6 mm[Hg]
+  2014-09-27 : Carbon dioxide [Partial pressure] in Arterial blood 39.0 mm[Hg]
+  2014-09-27 : pH of Arterial blood                     6.8 [pH]
+  2014-09-27 : aPTT in Blood by Coagulation assay       30.9 s
+  2014-09-27 : INR in Platelet poor plasma by Coagulation assay 1.1 {INR}
+  2014-09-27 : Prothrombin time (PT)                    9.3 s
+  2014-09-27 : Phosphate [Mass/volume] in Serum or Plasma 4.4 mg/dL
+  2014-09-27 : Magnesium [Mass/volume] in Serum or Plasma 1.9 mg/dL
+  2014-09-27 : Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 38.0 U/L
+  2014-09-27 : Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 30.8 U/L
+  2014-09-27 : Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 46.3 U/L
+  2014-09-27 : Bilirubin.total [Mass/volume] in Serum or Plasma 7.0 mg/dL
+  2014-09-27 : Albumin [Mass/volume] in Serum or Plasma 4.7 g/dL
+  2014-09-27 : Protein [Mass/volume] in Serum or Plasma 8.0 g/dL
+  2014-09-27 : Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 9.6 mL/min
+  2014-09-27 : Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+  2014-09-27 : Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+  2014-09-27 : Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+  2014-09-27 : Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+  2014-09-27 : Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+  2014-09-27 : Creatinine [Mass/volume] in Serum or Plasma 2.6 mg/dL
+  2014-09-27 : Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+  2014-09-27 : Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+  2014-09-27 : Platelets [#/volume] in Blood by Automated count 382.2 10*3/uL
+  2014-09-27 : Erythrocyte [DistWidth] in Blood by Automated count 14.4 %
+  2014-09-27 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.5 g/dL
+  2014-09-27 : MCH [Entitic mass] by Automated count    28.4 pg
+  2014-09-27 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 96.4 fL
+  2014-09-27 : Hematocrit [Volume Fraction] of Blood by Automated count 41.2 %
+  2014-09-27 : Hemoglobin [Mass/volume] in Blood        14.7 g/dL
+  2014-09-27 : Erythrocytes [#/volume] in Blood by Automated count 5.5 10*6/uL
+  2014-09-27 : Leukocytes [#/volume] in Blood by Automated count 7.6 10*3/uL
+  2014-09-27 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-27 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+  2014-09-27 : Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+  2014-09-27 : Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+  2014-09-27 : Oxygen saturation in Arterial blood      98.0 %
+  2014-09-27 : Bicarbonate [Moles/volume] in Arterial blood 22.6 mmol/L
+  2014-09-27 : Oxygen [Partial pressure] in Arterial blood 93.2 mm[Hg]
+  2014-09-27 : Carbon dioxide [Partial pressure] in Arterial blood 37.9 mm[Hg]
+  2014-09-27 : pH of Arterial blood                     7.1 [pH]
+  2014-09-27 : aPTT in Blood by Coagulation assay       31.8 s
+  2014-09-27 : INR in Platelet poor plasma by Coagulation assay 0.9 {INR}
+  2014-09-27 : Prothrombin time (PT)                    10.2 s
+  2014-09-27 : Phosphate [Mass/volume] in Serum or Plasma 3.1 mg/dL
+  2014-09-27 : Magnesium [Mass/volume] in Serum or Plasma 2.2 mg/dL
+  2014-09-27 : Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 19.4 U/L
+  2014-09-27 : Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 9.2 U/L
+  2014-09-27 : Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 90.6 U/L
+  2014-09-27 : Bilirubin.total [Mass/volume] in Serum or Plasma 9.7 mg/dL
+  2014-09-27 : Albumin [Mass/volume] in Serum or Plasma 4.1 g/dL
+  2014-09-27 : Protein [Mass/volume] in Serum or Plasma 7.6 g/dL
+  2014-09-27 : Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 8.9 mL/min
+  2014-09-27 : Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+  2014-09-27 : Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+  2014-09-27 : Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+  2014-09-27 : Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+  2014-09-27 : Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+  2014-09-27 : Creatinine [Mass/volume] in Serum or Plasma 2.9 mg/dL
+  2014-09-27 : Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+  2014-09-27 : Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+  2014-09-27 : Platelets [#/volume] in Blood by Automated count 382.6 10*3/uL
+  2014-09-27 : Erythrocyte [DistWidth] in Blood by Automated count 15.0 %
+  2014-09-27 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 31.6 g/dL
+  2014-09-27 : MCH [Entitic mass] by Automated count    30.0 pg
+  2014-09-27 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 91.6 fL
+  2014-09-27 : Hematocrit [Volume Fraction] of Blood by Automated count 50.2 %
+  2014-09-27 : Hemoglobin [Mass/volume] in Blood        11.3 g/dL
+  2014-09-27 : Erythrocytes [#/volume] in Blood by Automated count 4.5 10*6/uL
+  2014-09-27 : Leukocytes [#/volume] in Blood by Automated count 5.0 10*3/uL
+  2014-09-26 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-26 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+  2014-09-26 : Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+  2014-09-26 : Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+  2014-09-26 : Oxygen saturation in Arterial blood      98.0 %
+  2014-09-26 : Bicarbonate [Moles/volume] in Arterial blood 25.7 mmol/L
+  2014-09-26 : Oxygen [Partial pressure] in Arterial blood 99.9 mm[Hg]
+  2014-09-26 : Carbon dioxide [Partial pressure] in Arterial blood 38.6 mm[Hg]
+  2014-09-26 : pH of Arterial blood                     7.1 [pH]
+  2014-09-26 : aPTT in Blood by Coagulation assay       27.5 s
+  2014-09-26 : INR in Platelet poor plasma by Coagulation assay 1.0 {INR}
+  2014-09-26 : Prothrombin time (PT)                    10.7 s
+  2014-09-26 : Phosphate [Mass/volume] in Serum or Plasma 3.0 mg/dL
+  2014-09-26 : Magnesium [Mass/volume] in Serum or Plasma 1.6 mg/dL
+  2014-09-26 : Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 17.2 U/L
+  2014-09-26 : Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 35.2 U/L
+  2014-09-26 : Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 53.5 U/L
+  2014-09-26 : Bilirubin.total [Mass/volume] in Serum or Plasma 6.3 mg/dL
+  2014-09-26 : Albumin [Mass/volume] in Serum or Plasma 4.1 g/dL
+  2014-09-26 : Protein [Mass/volume] in Serum or Plasma 7.5 g/dL
+  2014-09-26 : Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 9.1 mL/min
+  2014-09-26 : Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+  2014-09-26 : Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+  2014-09-26 : Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+  2014-09-26 : Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+  2014-09-26 : Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+  2014-09-26 : Creatinine [Mass/volume] in Serum or Plasma 2.7 mg/dL
+  2014-09-26 : Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+  2014-09-26 : Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+  2014-09-26 : Platelets [#/volume] in Blood by Automated count 365.9 10*3/uL
+  2014-09-26 : Erythrocyte [DistWidth] in Blood by Automated count 12.5 %
+  2014-09-26 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.1 g/dL
+  2014-09-26 : MCH [Entitic mass] by Automated count    29.3 pg
+  2014-09-26 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 80.9 fL
+  2014-09-26 : Hematocrit [Volume Fraction] of Blood by Automated count 37.7 %
+  2014-09-26 : Hemoglobin [Mass/volume] in Blood        13.6 g/dL
+  2014-09-26 : Erythrocytes [#/volume] in Blood by Automated count 4.7 10*6/uL
+  2014-09-26 : Leukocytes [#/volume] in Blood by Automated count 7.6 10*3/uL
+  2014-09-26 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-26 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+  2014-09-26 : Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+  2014-09-26 : Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+  2014-09-26 : Oxygen saturation in Arterial blood      98.0 %
+  2014-09-26 : Bicarbonate [Moles/volume] in Arterial blood 26.7 mmol/L
+  2014-09-26 : Oxygen [Partial pressure] in Arterial blood 99.8 mm[Hg]
+  2014-09-26 : Carbon dioxide [Partial pressure] in Arterial blood 44.9 mm[Hg]
+  2014-09-26 : pH of Arterial blood                     7.2 [pH]
+  2014-09-26 : aPTT in Blood by Coagulation assay       32.5 s
+  2014-09-26 : INR in Platelet poor plasma by Coagulation assay 1.1 {INR}
+  2014-09-26 : Prothrombin time (PT)                    11.0 s
+  2014-09-26 : Phosphate [Mass/volume] in Serum or Plasma 4.5 mg/dL
+  2014-09-26 : Magnesium [Mass/volume] in Serum or Plasma 1.7 mg/dL
+  2014-09-26 : Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 24.2 U/L
+  2014-09-26 : Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 34.2 U/L
+  2014-09-26 : Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 116.3 U/L
+  2014-09-26 : Bilirubin.total [Mass/volume] in Serum or Plasma 13.7 mg/dL
+  2014-09-26 : Albumin [Mass/volume] in Serum or Plasma 4.7 g/dL
+  2014-09-26 : Protein [Mass/volume] in Serum or Plasma 7.8 g/dL
+  2014-09-26 : Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 12.9 mL/min
+  2014-09-26 : Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+  2014-09-26 : Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+  2014-09-26 : Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+  2014-09-26 : Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+  2014-09-26 : Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+  2014-09-26 : Creatinine [Mass/volume] in Serum or Plasma 2.8 mg/dL
+  2014-09-26 : Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+  2014-09-26 : Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+  2014-09-26 : Platelets [#/volume] in Blood by Automated count 183.9 10*3/uL
+  2014-09-26 : Erythrocyte [DistWidth] in Blood by Automated count 14.1 %
+  2014-09-26 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.0 g/dL
+  2014-09-26 : MCH [Entitic mass] by Automated count    31.0 pg
+  2014-09-26 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 95.9 fL
+  2014-09-26 : Hematocrit [Volume Fraction] of Blood by Automated count 42.2 %
+  2014-09-26 : Hemoglobin [Mass/volume] in Blood        11.6 g/dL
+  2014-09-26 : Erythrocytes [#/volume] in Blood by Automated count 5.4 10*6/uL
+  2014-09-26 : Leukocytes [#/volume] in Blood by Automated count 4.9 10*3/uL
+  2014-09-25 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-25 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+  2014-09-25 : Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+  2014-09-25 : Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+  2014-09-25 : Oxygen saturation in Arterial blood      98.0 %
+  2014-09-25 : Bicarbonate [Moles/volume] in Arterial blood 24.5 mmol/L
+  2014-09-25 : Oxygen [Partial pressure] in Arterial blood 99.5 mm[Hg]
+  2014-09-25 : Carbon dioxide [Partial pressure] in Arterial blood 41.3 mm[Hg]
+  2014-09-25 : pH of Arterial blood                     7.1 [pH]
+  2014-09-25 : aPTT in Blood by Coagulation assay       26.4 s
+  2014-09-25 : INR in Platelet poor plasma by Coagulation assay 1.0 {INR}
+  2014-09-25 : Prothrombin time (PT)                    10.1 s
+  2014-09-25 : Phosphate [Mass/volume] in Serum or Plasma 3.4 mg/dL
+  2014-09-25 : Magnesium [Mass/volume] in Serum or Plasma 1.6 mg/dL
+  2014-09-25 : Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 4.1 U/L
+  2014-09-25 : Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 16.2 U/L
+  2014-09-25 : Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 58.7 U/L
+  2014-09-25 : Bilirubin.total [Mass/volume] in Serum or Plasma 9.6 mg/dL
+  2014-09-25 : Albumin [Mass/volume] in Serum or Plasma 4.1 g/dL
+  2014-09-25 : Protein [Mass/volume] in Serum or Plasma 6.1 g/dL
+  2014-09-25 : Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 10.8 mL/min
+  2014-09-25 : Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+  2014-09-25 : Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+  2014-09-25 : Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+  2014-09-25 : Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+  2014-09-25 : Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+  2014-09-25 : Creatinine [Mass/volume] in Serum or Plasma 2.7 mg/dL
+  2014-09-25 : Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+  2014-09-25 : Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+  2014-09-25 : Platelets [#/volume] in Blood by Automated count 360.5 10*3/uL
+  2014-09-25 : Erythrocyte [DistWidth] in Blood by Automated count 12.4 %
+  2014-09-25 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.2 g/dL
+  2014-09-25 : MCH [Entitic mass] by Automated count    29.8 pg
+  2014-09-25 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 93.9 fL
+  2014-09-25 : Hematocrit [Volume Fraction] of Blood by Automated count 46.1 %
+  2014-09-25 : Hemoglobin [Mass/volume] in Blood        12.6 g/dL
+  2014-09-25 : Erythrocytes [#/volume] in Blood by Automated count 4.0 10*6/uL
+  2014-09-25 : Leukocytes [#/volume] in Blood by Automated count 9.0 10*3/uL
+  2014-09-24 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-24 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+  2014-09-24 : Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+  2014-09-24 : Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+  2014-09-24 : Oxygen saturation in Arterial blood      98.0 %
+  2014-09-24 : Bicarbonate [Moles/volume] in Arterial blood 24.1 mmol/L
+  2014-09-24 : Oxygen [Partial pressure] in Arterial blood 83.6 mm[Hg]
+  2014-09-24 : Carbon dioxide [Partial pressure] in Arterial blood 44.8 mm[Hg]
+  2014-09-24 : pH of Arterial blood                     7.2 [pH]
+  2014-09-24 : aPTT in Blood by Coagulation assay       30.5 s
+  2014-09-24 : INR in Platelet poor plasma by Coagulation assay 0.9 {INR}
+  2014-09-24 : Prothrombin time (PT)                    9.7 s
+  2014-09-24 : Phosphate [Mass/volume] in Serum or Plasma 2.9 mg/dL
+  2014-09-24 : Magnesium [Mass/volume] in Serum or Plasma 2.1 mg/dL
+  2014-09-24 : Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 20.4 U/L
+  2014-09-24 : Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 36.7 U/L
+  2014-09-24 : Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 49.1 U/L
+  2014-09-24 : Bilirubin.total [Mass/volume] in Serum or Plasma 7.9 mg/dL
+  2014-09-24 : Albumin [Mass/volume] in Serum or Plasma 4.3 g/dL
+  2014-09-24 : Protein [Mass/volume] in Serum or Plasma 6.4 g/dL
+  2014-09-24 : Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 5.1 mL/min
+  2014-09-24 : Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+  2014-09-24 : Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+  2014-09-24 : Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+  2014-09-24 : Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+  2014-09-24 : Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+  2014-09-24 : Creatinine [Mass/volume] in Serum or Plasma 2.6 mg/dL
+  2014-09-24 : Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+  2014-09-24 : Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+  2014-09-24 : Platelets [#/volume] in Blood by Automated count 366.3 10*3/uL
+  2014-09-24 : Erythrocyte [DistWidth] in Blood by Automated count 14.3 %
+  2014-09-24 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.5 g/dL
+  2014-09-24 : MCH [Entitic mass] by Automated count    30.7 pg
+  2014-09-24 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 87.1 fL
+  2014-09-24 : Hematocrit [Volume Fraction] of Blood by Automated count 39.6 %
+  2014-09-24 : Hemoglobin [Mass/volume] in Blood        12.8 g/dL
+  2014-09-24 : Erythrocytes [#/volume] in Blood by Automated count 5.4 10*6/uL
+  2014-09-24 : Leukocytes [#/volume] in Blood by Automated count 8.5 10*3/uL
+  2014-09-24 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-24 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+  2014-09-24 : Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+  2014-09-24 : Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+  2014-09-24 : Oxygen saturation in Arterial blood      98.0 %
+  2014-09-24 : Bicarbonate [Moles/volume] in Arterial blood 24.4 mmol/L
+  2014-09-24 : Oxygen [Partial pressure] in Arterial blood 85.3 mm[Hg]
+  2014-09-24 : Carbon dioxide [Partial pressure] in Arterial blood 40.6 mm[Hg]
+  2014-09-24 : pH of Arterial blood                     6.9 [pH]
+  2014-09-24 : aPTT in Blood by Coagulation assay       35.0 s
+  2014-09-24 : INR in Platelet poor plasma by Coagulation assay 1.0 {INR}
+  2014-09-24 : Prothrombin time (PT)                    10.3 s
+  2014-09-24 : Phosphate [Mass/volume] in Serum or Plasma 4.0 mg/dL
+  2014-09-24 : Magnesium [Mass/volume] in Serum or Plasma 1.7 mg/dL
+  2014-09-24 : Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 18.2 U/L
+  2014-09-24 : Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 35.1 U/L
+  2014-09-24 : Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 82.3 U/L
+  2014-09-24 : Bilirubin.total [Mass/volume] in Serum or Plasma 6.3 mg/dL
+  2014-09-24 : Albumin [Mass/volume] in Serum or Plasma 4.9 g/dL
+  2014-09-24 : Protein [Mass/volume] in Serum or Plasma 8.0 g/dL
+  2014-09-24 : Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 11.2 mL/min
+  2014-09-24 : Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+  2014-09-24 : Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+  2014-09-24 : Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+  2014-09-24 : Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+  2014-09-24 : Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+  2014-09-24 : Creatinine [Mass/volume] in Serum or Plasma 2.7 mg/dL
+  2014-09-24 : Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+  2014-09-24 : Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+  2014-09-24 : Platelets [#/volume] in Blood by Automated count 439.9 10*3/uL
+  2014-09-24 : Erythrocyte [DistWidth] in Blood by Automated count 14.7 %
+  2014-09-24 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.0 g/dL
+  2014-09-24 : MCH [Entitic mass] by Automated count    29.7 pg
+  2014-09-24 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 79.6 fL
+  2014-09-24 : Hematocrit [Volume Fraction] of Blood by Automated count 41.0 %
+  2014-09-24 : Hemoglobin [Mass/volume] in Blood        16.6 g/dL
+  2014-09-24 : Erythrocytes [#/volume] in Blood by Automated count 4.7 10*6/uL
+  2014-09-24 : Leukocytes [#/volume] in Blood by Automated count 10.6 10*3/uL
+  2014-09-23 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 55.1 mg/dL
+  2014-09-23 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 175.2 mg/dL
+  2014-09-23 : Triglyceride [Mass/volume] in Serum or Plasma 109.4 mg/dL
+  2014-09-23 : Cholesterol [Mass/volume] in Serum or Plasma 252.1 mg/dL
+  2014-09-23 : Oxygen saturation in Arterial blood      98.0 %
+  2014-09-23 : Bicarbonate [Moles/volume] in Arterial blood 22.8 mmol/L
+  2014-09-23 : Oxygen [Partial pressure] in Arterial blood 98.3 mm[Hg]
+  2014-09-23 : Carbon dioxide [Partial pressure] in Arterial blood 35.7 mm[Hg]
+  2014-09-23 : pH of Arterial blood                     6.9 [pH]
+  2014-09-23 : aPTT in Blood by Coagulation assay       33.5 s
+  2014-09-23 : INR in Platelet poor plasma by Coagulation assay 0.9 {INR}
+  2014-09-23 : Prothrombin time (PT)                    11.3 s
+  2014-09-23 : Phosphate [Mass/volume] in Serum or Plasma 4.0 mg/dL
+  2014-09-23 : Magnesium [Mass/volume] in Serum or Plasma 2.2 mg/dL
+  2014-09-23 : Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 23.3 U/L
+  2014-09-23 : Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 36.6 U/L
+  2014-09-23 : Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 51.3 U/L
+  2014-09-23 : Bilirubin.total [Mass/volume] in Serum or Plasma 10.7 mg/dL
+  2014-09-23 : Albumin [Mass/volume] in Serum or Plasma 4.7 g/dL
+  2014-09-23 : Protein [Mass/volume] in Serum or Plasma 6.8 g/dL
+  2014-09-23 : Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 6.7 mL/min
+  2014-09-23 : Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.2 mmol/L
+  2014-09-23 : Chloride [Moles/volume] in Serum or Plasma 101.6 mmol/L
+  2014-09-23 : Potassium [Moles/volume] in Serum or Plasma 4.2 mmol/L
+  2014-09-23 : Sodium [Moles/volume] in Serum or Plasma 140.8 mmol/L
+  2014-09-23 : Calcium [Mass/volume] in Serum or Plasma 9.6 mg/dL
+  2014-09-23 : Creatinine [Mass/volume] in Serum or Plasma 2.8 mg/dL
+  2014-09-23 : Urea nitrogen [Mass/volume] in Serum or Plasma 9.3 mg/dL
+  2014-09-23 : Glucose [Mass/volume] in Serum or Plasma 77.5 mg/dL
+  2014-09-23 : Platelets [#/volume] in Blood by Automated count 435.7 10*3/uL
+  2014-09-23 : Erythrocyte [DistWidth] in Blood by Automated count 14.1 %
+  2014-09-23 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 32.6 g/dL
+  2014-09-23 : MCH [Entitic mass] by Automated count    31.5 pg
+  2014-09-23 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 92.7 fL
+  2014-09-23 : Hematocrit [Volume Fraction] of Blood by Automated count 38.6 %
+  2014-09-23 : Hemoglobin [Mass/volume] in Blood        13.5 g/dL
+  2014-09-23 : Erythrocytes [#/volume] in Blood by Automated count 4.6 10*6/uL
+  2014-09-23 : Leukocytes [#/volume] in Blood by Automated count 3.5 10*3/uL
+  2014-09-23 : Procedure Narrative                      CABG Arterial Conduits: 1 {#}
+  2014-09-23 : Procedure Narrative                      CABG Grafts: 2 {#}
+  2014-09-23 : Magnesium [Mass/volume] in Serum or Plasma 2.3 mg/dL
+  2014-09-23 : Carbon dioxide, total [Moles/volume] in Venous blood 0.8 mmol/L
+  2014-09-23 : Bicarbonate [Moles/volume] in Venous blood 26.2 mmol/L
+  2014-09-23 : Oxygen [Partial pressure] in Venous blood 39.9 mm[Hg]
+  2014-09-23 : Carbon dioxide [Partial pressure] in Venous blood 40.4 mm[Hg]
+  2014-09-23 : pH of Venous blood                       7.3 [pH]
+  2014-09-23 : Oxygen saturation in Arterial blood      98.0 %
+  2014-09-23 : Bicarbonate [Moles/volume] in Arterial blood 23.0 mmol/L
+  2014-09-23 : Oxygen [Partial pressure] in Arterial blood 85.7 mm[Hg]
+  2014-09-23 : Carbon dioxide [Partial pressure] in Arterial blood 41.7 mm[Hg]
+  2014-09-23 : pH of Arterial blood                     7.1 [pH]
+  2014-09-23 : Activated clotting time (ACT) of Blood by Coagulation assay 113.5 s
+  2014-08-25 : Left ventricular Ejection fraction       30.2 %
+  2014-08-25 : Leukocyte esterase [Presence] in Urine by Test strip 0.0 {presence}
+  2014-08-25 : Hemoglobin [Presence] in Urine by Test strip 0.0 {presence}
+  2014-08-25 : Nitrite [Presence] in Urine by Test strip 1.0 {presence}
+  2014-08-25 : Protein [Presence] in Urine by Test strip 1.0 {presence}
+  2014-08-25 : pH of Urine by Test strip                6.5 [pH]
+  2014-08-25 : Specific gravity of Urine by Test strip  1.0 {SG}
+  2014-08-25 : Ketones [Presence] in Urine by Test strip 1.0 {presence}
+  2014-08-25 : Bilirubin.total [Presence] in Urine by Test strip 1.0 {presence}
+  2014-08-25 : Glucose [Presence] in Urine by Test strip 1.0 {presence}
+  2014-08-25 : Hemoglobin A1c/Hemoglobin.total in Blood 6.1 %
+  2014-08-25 : Thyrotropin [Units/volume] in Serum or Plasma 4.4 m[IU]/L
+  2014-08-25 : Troponin I.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method 0.0 pg/mL
+  2014-08-25 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 51.3 mg/dL
+  2014-08-25 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 202.7 mg/dL
+  2014-08-25 : Triglyceride [Mass/volume] in Serum or Plasma 142.0 mg/dL
+  2014-08-25 : Cholesterol [Mass/volume] in Serum or Plasma 282.4 mg/dL
+  2014-08-25 : Oxygen saturation in Arterial blood      92.0 %
+  2014-08-25 : Bicarbonate [Moles/volume] in Arterial blood 25.2 mmol/L
+  2014-08-25 : Oxygen [Partial pressure] in Arterial blood 96.0 mm[Hg]
+  2014-08-25 : Carbon dioxide [Partial pressure] in Arterial blood 38.9 mm[Hg]
+  2014-08-25 : pH of Arterial blood                     7.0 [pH]
+  2014-08-25 : aPTT in Blood by Coagulation assay       25.8 s
+  2014-08-25 : INR in Platelet poor plasma by Coagulation assay 2.3 {INR}
+  2014-08-25 : Prothrombin time (PT)                    10.5 s
+  2014-08-25 : Phosphate [Mass/volume] in Serum or Plasma 3.4 mg/dL
+  2014-08-25 : Magnesium [Mass/volume] in Serum or Plasma 1.8 mg/dL
+  2014-08-25 : Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma 4.9 U/L
+  2014-08-25 : Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma 25.5 U/L
+  2014-08-25 : Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma 42.3 U/L
+  2014-08-25 : Bilirubin.total [Mass/volume] in Serum or Plasma 10.8 mg/dL
+  2014-08-25 : Albumin [Mass/volume] in Serum or Plasma 4.7 g/dL
+  2014-08-25 : Protein [Mass/volume] in Serum or Plasma 6.4 g/dL
+  2014-08-25 : Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M 9.9 mL/min
+  2014-08-25 : Carbon dioxide, total [Moles/volume] in Serum or Plasma 27.0 mmol/L
+  2014-08-25 : Chloride [Moles/volume] in Serum or Plasma 104.0 mmol/L
+  2014-08-25 : Potassium [Moles/volume] in Serum or Plasma 3.9 mmol/L
+  2014-08-25 : Sodium [Moles/volume] in Serum or Plasma 138.3 mmol/L
+  2014-08-25 : Calcium [Mass/volume] in Serum or Plasma 10.0 mg/dL
+  2014-08-25 : Creatinine [Mass/volume] in Serum or Plasma 2.6 mg/dL
+  2014-08-25 : Urea nitrogen [Mass/volume] in Serum or Plasma 16.8 mg/dL
+  2014-08-25 : Glucose [Mass/volume] in Serum or Plasma 96.5 mg/dL
+  2014-08-25 : Platelets [#/volume] in Blood by Automated count 218.7 10*3/uL
+  2014-08-25 : Erythrocyte [DistWidth] in Blood by Automated count 13.0 %
+  2014-08-25 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 32.3 g/dL
+  2014-08-25 : MCH [Entitic mass] by Automated count    30.0 pg
+  2014-08-25 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 79.1 fL
+  2014-08-25 : Hematocrit [Volume Fraction] of Blood by Automated count 46.9 %
+  2014-08-25 : Hemoglobin [Mass/volume] in Blood        11.2 g/dL
+  2014-08-25 : Erythrocytes [#/volume] in Blood by Automated count 5.2 10*6/uL
+  2014-08-25 : Leukocytes [#/volume] in Blood by Automated count 10.4 10*3/uL
+  2014-08-08 : Pain intensity, Enjoyment of life, General activity scale [PEG]
+           - What number best describes how pain has interfered with your general activity during the past week 4.3 {score}
+           - What number best describes how pain has interfered with your enjoyment of life during the past week 3.3 {score}
+           - Pain severity in the past week - 0-10 numeric rating [Reported] 5.4 {score}
+  2014-07-28 : Operative Status
+           - Priority Level                           4 {score}
+           - Operative Status Value                   elective {score}
+  2014-07-21 : Hemoglobin A1c/Hemoglobin.total in Blood 6.4 %
+  2014-07-14 : Total score [HARK]                       0.0 {score}
+  2014-07-14 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2014-07-14 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 526042 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  974 Rath Dale Suite 43 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    Yes 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2014-07-14 : Tobacco smoking status                   Ex-smoker (finding) 
+  2014-07-14 : Carbon dioxide, total [Moles/volume] in Blood 27.5 mmol/L
+  2014-07-14 : Chloride [Moles/volume] in Blood         105.7 mmol/L
+  2014-07-14 : Potassium [Moles/volume] in Blood        4.0 mmol/L
+  2014-07-14 : Sodium [Moles/volume] in Blood           143.8 mmol/L
+  2014-07-14 : Calcium [Mass/volume] in Blood           10.0 mg/dL
+  2014-07-14 : Creatinine [Mass/volume] in Blood        1.0 mg/dL
+  2014-07-14 : Urea nitrogen [Mass/volume] in Blood     13.2 mg/dL
+  2014-07-14 : Glucose [Mass/volume] in Blood           66.2 mg/dL
+  2014-07-14 : Respiratory rate                         12.0 /min
+  2014-07-14 : Heart rate                               62.0 /min
+  2014-07-14 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 81.0 mm[Hg]
+           - Systolic Blood Pressure                  133.0 mm[Hg]
+  2014-07-14 : Body mass index (BMI) [Ratio]            27.5 kg/m2
+  2014-07-14 : Body Weight                              88.6 kg
+  2014-07-14 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2014-07-14 : Body Height                              179.4 cm
+  2014-07-14 : Hemoglobin A1c/Hemoglobin.total in Blood 6.3 %
+  2014-06-09 : Pain intensity, Enjoyment of life, General activity scale [PEG]
+           - What number best describes how pain has interfered with your general activity during the past week 6.7 {score}
+           - What number best describes how pain has interfered with your enjoyment of life during the past week 2.3 {score}
+           - Pain severity in the past week - 0-10 numeric rating [Reported] 2.9 {score}
+  2014-06-09 : Drugs of abuse 5 panel - Urine by Screen method Negative (qualifier value) n/a
+  2014-06-02 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2014-06-02 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2014-06-02 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 526042 /a
+           - Primary insurance                        Medicare 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  974 Rath Dale Suite 43 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    Yes 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2014-06-02 : Tobacco smoking status                   Ex-smoker (finding) 
+  2014-06-02 : Carbon dioxide, total [Moles/volume] in Blood 20.5 mmol/L
+  2014-06-02 : Chloride [Moles/volume] in Blood         101.8 mmol/L
+  2014-06-02 : Potassium [Moles/volume] in Blood        4.4 mmol/L
+  2014-06-02 : Sodium [Moles/volume] in Blood           142.7 mmol/L
+  2014-06-02 : Calcium [Mass/volume] in Blood           9.4 mg/dL
+  2014-06-02 : Creatinine [Mass/volume] in Blood        0.9 mg/dL
+  2014-06-02 : Urea nitrogen [Mass/volume] in Blood     10.3 mg/dL
+  2014-06-02 : Glucose [Mass/volume] in Blood           96.0 mg/dL
+  2014-06-02 : Respiratory rate                         15.0 /min
+  2014-06-02 : Heart rate                               95.0 /min
+  2014-06-02 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 82.0 mm[Hg]
+           - Systolic Blood Pressure                  134.0 mm[Hg]
+  2014-06-02 : Body mass index (BMI) [Ratio]            27.5 kg/m2
+  2014-06-02 : Body Weight                              88.4 kg
+  2014-06-02 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2014-06-02 : Body Height                              179.4 cm
+  2014-06-02 : Hemoglobin A1c/Hemoglobin.total in Blood 6.2 %
+  2014-04-02 : Pain intensity, Enjoyment of life, General activity scale [PEG]
+           - What number best describes how pain has interfered with your general activity during the past week 8.6 {score}
+           - What number best describes how pain has interfered with your enjoyment of life during the past week 9.1 {score}
+           - Pain severity in the past week - 0-10 numeric rating [Reported] 9.6 {score}
+  2014-04-02 : Drugs of abuse 5 panel - Urine by Screen method Negative (qualifier value) n/a
+  2014-02-05 : Drugs of abuse 5 panel - Urine by Screen method Negative (qualifier value) n/a
+  2014-02-05 : Pain intensity, Enjoyment of life, General activity scale [PEG]
+           - What number best describes how pain has interfered with your general activity during the past week 2.0 {score}
+           - What number best describes how pain has interfered with your enjoyment of life during the past week 2.0 {score}
+           - Pain severity in the past week - 0-10 numeric rating [Reported] 1.4 {score}
+  2013-05-27 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2013-05-27 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2013-05-27 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Quite a bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 526042 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  974 Rath Dale Suite 43 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    Yes 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2013-05-27 : US Guidance for biopsy of Prostate       Surgical biopsy result abnormal (finding) {nominal}
+  2013-05-27 : Prostate specific Ag [Mass/volume] in Serum or Plasma 5.8 ng/mL
+  2013-05-27 : Physical findings of Prostate            Prostate enlarged on PR (finding) {nominal}
+  2013-05-27 : Tobacco smoking status                   Ex-smoker (finding) 
+  2013-05-27 : Platelet [Entitic mean volume] in Blood by Automated count 9.4 fL
+  2013-05-27 : Platelet distribution width [Entitic volume] in Blood by Automated count 496.9 fL
+  2013-05-27 : Platelets [#/volume] in Blood by Automated count 156.1 10*3/uL
+  2013-05-27 : Erythrocyte [DistWidth] in Blood by Automated count 41.5 fL
+  2013-05-27 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.5 g/dL
+  2013-05-27 : MCH [Entitic mass] by Automated count    29.0 pg
+  2013-05-27 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 84.7 fL
+  2013-05-27 : Hematocrit [Volume Fraction] of Blood by Automated count 38.8 %
+  2013-05-27 : Hemoglobin [Mass/volume] in Blood        12.9 g/dL
+  2013-05-27 : Erythrocytes [#/volume] in Blood by Automated count 4.8 10*6/uL
+  2013-05-27 : Leukocytes [#/volume] in Blood by Automated count 4.9 10*3/uL
+  2013-05-27 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 53.9 mg/dL
+  2013-05-27 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 174.8 mg/dL
+  2013-05-27 : Triglyceride [Mass/volume] in Serum or Plasma 138.5 mg/dL
+  2013-05-27 : Cholesterol [Mass/volume] in Serum or Plasma 256.5 mg/dL
+  2013-05-27 : Carbon dioxide, total [Moles/volume] in Blood 27.9 mmol/L
+  2013-05-27 : Chloride [Moles/volume] in Blood         102.6 mmol/L
+  2013-05-27 : Potassium [Moles/volume] in Blood        4.6 mmol/L
+  2013-05-27 : Sodium [Moles/volume] in Blood           136.0 mmol/L
+  2013-05-27 : Calcium [Mass/volume] in Blood           9.2 mg/dL
+  2013-05-27 : Creatinine [Mass/volume] in Blood        1.1 mg/dL
+  2013-05-27 : Urea nitrogen [Mass/volume] in Blood     16.8 mg/dL
+  2013-05-27 : Glucose [Mass/volume] in Blood           85.1 mg/dL
+  2013-05-27 : Respiratory rate                         15.0 /min
+  2013-05-27 : Heart rate                               86.0 /min
+  2013-05-27 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 79.0 mm[Hg]
+           - Systolic Blood Pressure                  124.0 mm[Hg]
+  2013-05-27 : Body mass index (BMI) [Ratio]            30.3 kg/m2
+  2013-05-27 : Body Weight                              97.4 kg
+  2013-05-27 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2013-05-27 : Body Height                              179.4 cm
+  2013-05-27 : Hemoglobin A1c/Hemoglobin.total in Blood 6.0 %
+  2013-04-06 : Body temperature                         37.5 Cel
+  2012-05-21 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2012-05-21 : Total score [HARK]                       0.0 {score}
+  2012-05-21 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 2.0 {score}
+  2012-05-21 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Quite a bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 526042 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  974 Rath Dale Suite 43 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    Yes 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2012-05-21 : Tobacco smoking status                   Ex-smoker (finding) 
+  2012-05-21 : Carbon dioxide, total [Moles/volume] in Blood 28.0 mmol/L
+  2012-05-21 : Chloride [Moles/volume] in Blood         103.3 mmol/L
+  2012-05-21 : Potassium [Moles/volume] in Blood        5.0 mmol/L
+  2012-05-21 : Sodium [Moles/volume] in Blood           141.6 mmol/L
+  2012-05-21 : Calcium [Mass/volume] in Blood           9.3 mg/dL
+  2012-05-21 : Creatinine [Mass/volume] in Blood        1.1 mg/dL
+  2012-05-21 : Urea nitrogen [Mass/volume] in Blood     8.0 mg/dL
+  2012-05-21 : Glucose [Mass/volume] in Blood           99.7 mg/dL
+  2012-05-21 : Respiratory rate                         15.0 /min
+  2012-05-21 : Heart rate                               64.0 /min
+  2012-05-21 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 80.0 mm[Hg]
+           - Systolic Blood Pressure                  132.0 mm[Hg]
+  2012-05-21 : Body mass index (BMI) [Ratio]            30.3 kg/m2
+  2012-05-21 : Body Weight                              97.6 kg
+  2012-05-21 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2012-05-21 : Body Height                              179.4 cm
+  2012-05-21 : Hemoglobin A1c/Hemoglobin.total in Blood 6.3 %
+  2012-05-15 : Prostate specific Ag [Mass/volume] in Serum or Plasma 3.7 ng/mL
+  2012-05-15 : Physical findings of Prostate            Prostate enlarged on PR (finding) {nominal}
+  2011-12-27 : Body temperature                         37.4 Cel
+  2011-05-16 : Total score [AUDIT-C]                    0.0 {score}
+  2011-05-16 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2011-05-16 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 1.0 {score}
+  2011-05-16 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] Less than once a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 526042 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Part-time or temporary work 
+           - Highest level of education               More than high school 
+           - Address                                  974 Rath Dale Suite 43 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    Yes 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2011-05-16 : US Guidance for biopsy of Prostate       Surgical biopsy result normal (finding) {nominal}
+  2011-05-16 : Prostate specific Ag [Mass/volume] in Serum or Plasma 7.4 ng/mL
+  2011-05-16 : Physical findings of Prostate            Prostate enlarged on PR (finding) {nominal}
+  2011-05-16 : Tobacco smoking status                   Ex-smoker (finding) 
+  2011-05-16 : Carbon dioxide, total [Moles/volume] in Blood 24.5 mmol/L
+  2011-05-16 : Chloride [Moles/volume] in Blood         102.8 mmol/L
+  2011-05-16 : Potassium [Moles/volume] in Blood        4.1 mmol/L
+  2011-05-16 : Sodium [Moles/volume] in Blood           141.8 mmol/L
+  2011-05-16 : Calcium [Mass/volume] in Blood           9.6 mg/dL
+  2011-05-16 : Creatinine [Mass/volume] in Blood        1.1 mg/dL
+  2011-05-16 : Urea nitrogen [Mass/volume] in Blood     11.6 mg/dL
+  2011-05-16 : Glucose [Mass/volume] in Blood           83.1 mg/dL
+  2011-05-16 : Respiratory rate                         13.0 /min
+  2011-05-16 : Heart rate                               83.0 /min
+  2011-05-16 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 82.0 mm[Hg]
+           - Systolic Blood Pressure                  132.0 mm[Hg]
+  2011-05-16 : Body mass index (BMI) [Ratio]            30.3 kg/m2
+  2011-05-16 : Body Weight                              97.6 kg
+  2011-05-16 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2011-05-16 : Body Height                              179.4 cm
+  2011-05-16 : Hemoglobin A1c/Hemoglobin.total in Blood 6.1 %
+  2010-05-10 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner Yes 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 526042 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Otherwise unemployed but not seeking work (ex: student, retired, disabled, unpaid primary care giver) 
+           - Highest level of education               More than high school 
+           - Address                                  974 Rath Dale Suite 43 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    Yes 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2010-05-10 : Tobacco smoking status                   Ex-smoker (finding) 
+  2010-05-10 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 57.8 mg/dL
+  2010-05-10 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 165.7 mg/dL
+  2010-05-10 : Triglyceride [Mass/volume] in Serum or Plasma 101.7 mg/dL
+  2010-05-10 : Cholesterol [Mass/volume] in Serum or Plasma 243.8 mg/dL
+  2010-05-10 : Carbon dioxide, total [Moles/volume] in Blood 25.0 mmol/L
+  2010-05-10 : Chloride [Moles/volume] in Blood         108.6 mmol/L
+  2010-05-10 : Potassium [Moles/volume] in Blood        4.3 mmol/L
+  2010-05-10 : Sodium [Moles/volume] in Blood           138.0 mmol/L
+  2010-05-10 : Calcium [Mass/volume] in Blood           9.9 mg/dL
+  2010-05-10 : Creatinine [Mass/volume] in Blood        1.2 mg/dL
+  2010-05-10 : Urea nitrogen [Mass/volume] in Blood     18.9 mg/dL
+  2010-05-10 : Glucose [Mass/volume] in Blood           70.6 mg/dL
+  2010-05-10 : Respiratory rate                         13.0 /min
+  2010-05-10 : Heart rate                               72.0 /min
+  2010-05-10 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 78.0 mm[Hg]
+           - Systolic Blood Pressure                  131.0 mm[Hg]
+  2010-05-10 : Body mass index (BMI) [Ratio]            30.3 kg/m2
+  2010-05-10 : Body Weight                              97.6 kg
+  2010-05-10 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2010-05-10 : Body Height                              179.4 cm
+  2010-05-10 : Hemoglobin A1c/Hemoglobin.total in Blood 6.0 %
+  2009-05-04 : Total score [AUDIT-C]                    2.0 {score}
+  2009-05-04 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2009-05-04 : Total score [HARK]                       0.0 {score}
+  2009-05-04 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 526042 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  974 Rath Dale Suite 43 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    Yes 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2009-05-04 : Tobacco smoking status                   Ex-smoker (finding) 
+  2009-05-04 : Carbon dioxide, total [Moles/volume] in Blood 24.6 mmol/L
+  2009-05-04 : Chloride [Moles/volume] in Blood         104.3 mmol/L
+  2009-05-04 : Potassium [Moles/volume] in Blood        5.1 mmol/L
+  2009-05-04 : Sodium [Moles/volume] in Blood           138.2 mmol/L
+  2009-05-04 : Calcium [Mass/volume] in Blood           10.2 mg/dL
+  2009-05-04 : Creatinine [Mass/volume] in Blood        1.1 mg/dL
+  2009-05-04 : Urea nitrogen [Mass/volume] in Blood     18.6 mg/dL
+  2009-05-04 : Glucose [Mass/volume] in Blood           76.9 mg/dL
+  2009-05-04 : Respiratory rate                         13.0 /min
+  2009-05-04 : Heart rate                               91.0 /min
+  2009-05-04 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 84.0 mm[Hg]
+           - Systolic Blood Pressure                  135.0 mm[Hg]
+  2009-05-04 : Body mass index (BMI) [Ratio]            30.3 kg/m2
+  2009-05-04 : Body Weight                              97.6 kg
+  2009-05-04 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 0.0 {score}
+  2009-05-04 : Body Height                              179.4 cm
+  2009-05-04 : Hemoglobin A1c/Hemoglobin.total in Blood 6.1 %
+  2008-04-28 : Total score [DAST-10]                    1.0 {score}
+  2008-04-28 : Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] 18.0 {score}
+  2008-04-28 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 5.0 {score}
+  2008-04-28 : Total score [HARK]                       0.0 {score}
+  2008-04-28 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 4.0 {score}
+  2008-04-28 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 526042 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  974 Rath Dale Suite 43 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    Yes 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2008-04-28 : Tobacco smoking status                   Ex-smoker (finding) 
+  2008-04-28 : Platelet [Entitic mean volume] in Blood by Automated count 11.5 fL
+  2008-04-28 : Platelet distribution width [Entitic volume] in Blood by Automated count 340.4 fL
+  2008-04-28 : Platelets [#/volume] in Blood by Automated count 441.7 10*3/uL
+  2008-04-28 : Erythrocyte [DistWidth] in Blood by Automated count 41.9 fL
+  2008-04-28 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 33.2 g/dL
+  2008-04-28 : MCH [Entitic mass] by Automated count    30.1 pg
+  2008-04-28 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 84.3 fL
+  2008-04-28 : Hematocrit [Volume Fraction] of Blood by Automated count 49.4 %
+  2008-04-28 : Hemoglobin [Mass/volume] in Blood        14.7 g/dL
+  2008-04-28 : Erythrocytes [#/volume] in Blood by Automated count 5.2 10*6/uL
+  2008-04-28 : Leukocytes [#/volume] in Blood by Automated count 6.4 10*3/uL
+  2008-04-28 : Carbon dioxide, total [Moles/volume] in Blood 27.0 mmol/L
+  2008-04-28 : Chloride [Moles/volume] in Blood         107.5 mmol/L
+  2008-04-28 : Potassium [Moles/volume] in Blood        4.6 mmol/L
+  2008-04-28 : Sodium [Moles/volume] in Blood           140.5 mmol/L
+  2008-04-28 : Calcium [Mass/volume] in Blood           9.2 mg/dL
+  2008-04-28 : Creatinine [Mass/volume] in Blood        1.1 mg/dL
+  2008-04-28 : Urea nitrogen [Mass/volume] in Blood     15.8 mg/dL
+  2008-04-28 : Glucose [Mass/volume] in Blood           66.9 mg/dL
+  2008-04-28 : Respiratory rate                         12.0 /min
+  2008-04-28 : Heart rate                               93.0 /min
+  2008-04-28 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 74.0 mm[Hg]
+           - Systolic Blood Pressure                  136.0 mm[Hg]
+  2008-04-28 : Body mass index (BMI) [Ratio]            30.3 kg/m2
+  2008-04-28 : Body Weight                              97.6 kg
+  2008-04-28 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2008-04-28 : Body Height                              179.4 cm
+  2008-04-28 : Hemoglobin A1c/Hemoglobin.total in Blood 5.9 %
+  2007-04-23 : Total score [AUDIT-C]                    3.0 {score}
+  2007-04-23 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2007-04-23 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2007-04-23 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Not at all 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 526042 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  974 Rath Dale Suite 43 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    Yes 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2007-04-23 : Tobacco smoking status                   Ex-smoker (finding) 
+  2007-04-23 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 52.4 mg/dL
+  2007-04-23 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 203.3 mg/dL
+  2007-04-23 : Triglyceride [Mass/volume] in Serum or Plasma 135.5 mg/dL
+  2007-04-23 : Cholesterol [Mass/volume] in Serum or Plasma 282.8 mg/dL
+  2007-04-23 : Carbon dioxide, total [Moles/volume] in Blood 23.5 mmol/L
+  2007-04-23 : Chloride [Moles/volume] in Blood         102.0 mmol/L
+  2007-04-23 : Potassium [Moles/volume] in Blood        4.6 mmol/L
+  2007-04-23 : Sodium [Moles/volume] in Blood           141.9 mmol/L
+  2007-04-23 : Calcium [Mass/volume] in Blood           9.6 mg/dL
+  2007-04-23 : Creatinine [Mass/volume] in Blood        1.1 mg/dL
+  2007-04-23 : Urea nitrogen [Mass/volume] in Blood     17.6 mg/dL
+  2007-04-23 : Glucose [Mass/volume] in Blood           65.3 mg/dL
+  2007-04-23 : Respiratory rate                         13.0 /min
+  2007-04-23 : Heart rate                               71.0 /min
+  2007-04-23 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 77.0 mm[Hg]
+           - Systolic Blood Pressure                  125.0 mm[Hg]
+  2007-04-23 : Body mass index (BMI) [Ratio]            30.3 kg/m2
+  2007-04-23 : Body Weight                              97.6 kg
+  2007-04-23 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2007-04-23 : Body Height                              179.4 cm
+  2007-04-23 : Hemoglobin A1c/Hemoglobin.total in Blood 6.2 %
+  2007-03-06 : Body temperature                         38.2 Cel
+  2006-04-17 : Total score [DAST-10]                    0.0 {score}
+  2006-04-17 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 2.0 {score}
+  2006-04-17 : Total score [HARK]                       0.0 {score}
+  2006-04-17 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 5.0 {score}
+  2006-04-17 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 526042 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  974 Rath Dale Suite 43 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 7.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    Yes 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     Black/African American 
+           - Hispanic or Latino                       No 
+  2006-04-17 : Tobacco smoking status                   Ex-smoker (finding) 
+  2006-04-17 : Carbon dioxide, total [Moles/volume] in Blood 26.2 mmol/L
+  2006-04-17 : Chloride [Moles/volume] in Blood         104.7 mmol/L
+  2006-04-17 : Potassium [Moles/volume] in Blood        4.3 mmol/L
+  2006-04-17 : Sodium [Moles/volume] in Blood           138.9 mmol/L
+  2006-04-17 : Calcium [Mass/volume] in Blood           9.7 mg/dL
+  2006-04-17 : Creatinine [Mass/volume] in Blood        1.2 mg/dL
+  2006-04-17 : Urea nitrogen [Mass/volume] in Blood     14.4 mg/dL
+  2006-04-17 : Glucose [Mass/volume] in Blood           80.9 mg/dL
+  2006-04-17 : Respiratory rate                         12.0 /min
+  2006-04-17 : Heart rate                               69.0 /min
+  2006-04-17 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 77.0 mm[Hg]
+           - Systolic Blood Pressure                  128.0 mm[Hg]
+  2006-04-17 : Body mass index (BMI) [Ratio]            30.3 kg/m2
+  2006-04-17 : Body Weight                              97.6 kg
+  2006-04-17 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2006-04-17 : Body Height                              179.4 cm
+  2006-04-17 : Hemoglobin A1c/Hemoglobin.total in Blood 6.4 %
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2016-01-25 : Hospice care (regime/therapy)
+  2016-01-24 : Hospice care (regime/therapy)
+  2016-01-23 : Hospice care (regime/therapy)
+  2016-01-22 : Hospice care (regime/therapy)
+  2016-01-21 : Hospice care (regime/therapy)
+  2016-01-20 : Hospice care (regime/therapy)
+  2016-01-19 : Hospice care (regime/therapy)
+  2016-01-18 : Hospice care (regime/therapy)
+  2016-01-17 : Hospice care (regime/therapy)
+  2016-01-16 : Hospice care (regime/therapy)
+  2016-01-15 : Hospice care (regime/therapy)
+  2016-01-14 : Hospice care (regime/therapy)
+  2016-01-13 : Hospice care (regime/therapy)
+  2016-01-12 : Hospice care (regime/therapy)
+  2016-01-11 : Hospice care (regime/therapy)
+  2016-01-10 : Hospice care (regime/therapy)
+  2016-01-09 : Hospice care (regime/therapy)
+  2016-01-08 : Hospice care (regime/therapy)
+  2016-01-07 : Hospice care (regime/therapy)
+  2016-01-06 : Hospice care (regime/therapy)
+  2016-01-05 : Hospice care (regime/therapy)
+  2016-01-04 : Hospice care (regime/therapy)
+  2016-01-04 : Development of individualized plan of care (procedure)
+  2016-01-04 : Initial patient assessment (procedure)
+  2016-01-04 : Notifications (procedure)
+  2016-01-04 : Certification procedure (procedure)
+  2015-06-22 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2015-06-22 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2015-06-22 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2015-06-22 : Dental plain X-ray bitewing (procedure)
+  2015-06-22 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2015-06-22 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2015-06-22 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2015-06-22 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2015-06-08 : Patient referral for dental care (procedure)
+  2015-06-08 : Assessment of anxiety (procedure)
+  2015-06-08 : Assessment of health and social care needs (procedure)
+  2015-06-08 : Medication reconciliation (procedure)
+  2014-09-29 : Discharge from hospital (procedure) for History of coronary artery bypass grafting (situation)
+  2014-09-29 : Stair-climbing test (procedure) for History of coronary artery bypass grafting (situation)
+  2014-09-29 : Walking exercise test (procedure) for History of coronary artery bypass grafting (situation)
+  2014-09-29 : Postoperative procedure education (procedure) for History of coronary artery bypass grafting (situation)
+  2014-09-29 : Discharge to ward (procedure)
+  2014-09-28 : Transfusion of packed red blood cells (procedure)
+  2014-09-28 : Plain X-ray of chest (procedure)
+  2014-09-28 : Electrocardiographic procedure (procedure)
+  2014-09-27 : Transfusion of packed red blood cells (procedure)
+  2014-09-27 : Plain X-ray of chest (procedure)
+  2014-09-27 : Electrocardiographic procedure (procedure)
+  2014-09-26 : Transfusion of packed red blood cells (procedure)
+  2014-09-26 : Plain X-ray of chest (procedure)
+  2014-09-26 : Electrocardiographic procedure (procedure)
+  2014-09-25 : Transfusion of packed red blood cells (procedure)
+  2014-09-25 : Plain X-ray of chest (procedure)
+  2014-09-24 : Electrocardiographic procedure (procedure)
+  2014-09-23 : Transfusion of packed red blood cells (procedure)
+  2014-09-23 : Plain X-ray of chest (procedure)
+  2014-09-23 : Electrocardiographic procedure (procedure)
+  2014-09-23 : Removal of endotracheal tube (procedure)
+  2014-09-23 : Documentation procedure (procedure)
+  2014-09-23 : Vascular cannula removal (procedure)
+  2014-09-23 : Removal of aortic cross clamp (procedure)
+  2014-09-23 : Coronary artery bypass grafting (procedure) for Ischemic heart disease (disorder)
+  2014-09-23 : Median sternotomy (procedure)
+  2014-09-23 : Induced cardioplegia (procedure)
+  2014-09-23 : Placement of aortic cross clamp (procedure)
+  2014-09-23 : Cardiopulmonary bypass operation (procedure)
+  2014-09-23 : Cannulation (procedure)
+  2014-09-23 : Preparation of patient for procedure (regime/therapy)
+  2014-09-23 : Pulmonary catheterization with Swan-Ganz catheter (procedure)
+  2014-09-23 : Intubation (procedure)
+  2014-09-23 : Administration of anesthesia for procedure (procedure)
+  2014-09-23 : Insertion of catheter into artery (procedure)
+  2014-08-25 : Scheduling (procedure) for Abnormal findings diagnostic imaging heart+coronary circulat (finding)
+  2014-08-25 : Notification of treatment plan (procedure)
+  2014-08-25 : Echocardiography (procedure)
+  2014-08-25 : Plain X-ray of chest (procedure)
+  2014-08-25 : Electrocardiographic procedure (procedure)
+  2014-08-25 : Blood group typing (procedure)
+  2014-08-25 : Pre-surgery testing (procedure)
+  2014-08-04 : Referral to cardiac surgery service (procedure) for Abnormal findings diagnostic imaging heart+coronary circulat (finding)
+  2014-08-04 : Post anesthesia care management (procedure) for Abnormal findings diagnostic imaging heart+coronary circulat (finding)
+  2014-08-04 : Angiography of coronary artery (procedure) for Ischemic heart disease (disorder)
+  2014-08-04 : Consultation for treatment (procedure) for Ischemic heart disease (disorder)
+  2014-07-28 : Referral to cardiology service (procedure) for Ischemic heart disease (disorder)
+  2014-07-21 : Medication reconciliation (procedure)
+  2014-07-14 : Screening for domestic abuse (procedure)
+  2014-07-14 : Assessment of anxiety (procedure)
+  2014-07-14 : Assessment of health and social care needs (procedure)
+  2014-06-16 : Oral health education (procedure) for Gingivitis (disorder)
+  2014-06-16 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2014-06-16 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2014-06-16 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2014-06-16 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2014-06-16 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2014-06-02 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2014-06-02 : Depression screening (procedure)
+  2014-06-02 : Depression screening (procedure)
+  2014-06-02 : Assessment of anxiety (procedure)
+  2014-06-02 : Assessment of health and social care needs (procedure)
+  2013-06-10 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2013-06-10 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2013-06-10 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2013-06-10 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2013-06-10 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2013-06-10 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2013-06-10 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2013-05-27 : Patient referral for dental care (procedure)
+  2013-05-27 : Depression screening (procedure)
+  2013-05-27 : Depression screening (procedure)
+  2013-05-27 : Assessment of anxiety (procedure)
+  2013-05-27 : Biopsy of prostate (procedure)
+  2013-05-27 : Assessment of health and social care needs (procedure)
+  2013-05-27 : Digital examination of rectum (procedure)
+  2013-05-27 : Medication reconciliation (procedure)
+  2012-06-04 : Oral health education (procedure) for Gingivitis (disorder)
+  2012-06-04 : Dental fluoride treatment (procedure) for Gingivitis (disorder)
+  2012-06-04 : Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) for Primary dental caries (disorder)
+  2012-06-04 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2012-06-04 : Dental plain X-ray bitewing (procedure)
+  2012-06-04 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2012-06-04 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2012-06-04 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2012-06-04 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2012-05-21 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2012-05-21 : Depression screening (procedure)
+  2012-05-21 : Depression screening (procedure)
+  2012-05-21 : Screening for domestic abuse (procedure)
+  2012-05-21 : Assessment of anxiety (procedure)
+  2012-05-21 : Assessment of health and social care needs (procedure)
+  2012-05-15 : Digital examination of rectum (procedure)
+  2011-05-30 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2011-05-30 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2011-05-30 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2011-05-30 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2011-05-30 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2011-05-30 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2011-05-16 : Patient referral for dental care (procedure)
+  2011-05-16 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2011-05-16 : Assessment of substance use (procedure)
+  2011-05-16 : Depression screening (procedure)
+  2011-05-16 : Depression screening (procedure)
+  2011-05-16 : Assessment of anxiety (procedure)
+  2011-05-16 : Biopsy of prostate (procedure)
+  2011-05-16 : Assessment of health and social care needs (procedure)
+  2011-05-16 : Digital examination of rectum (procedure)
+  2011-03-05 : Colonoscopy (procedure)
+  2010-05-10 : Assessment of health and social care needs (procedure)
+  2009-05-04 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2009-05-04 : Assessment of substance use (procedure)
+  2009-05-04 : Depression screening (procedure)
+  2009-05-04 : Depression screening (procedure)
+  2009-05-04 : Screening for domestic abuse (procedure)
+  2009-05-04 : Assessment of health and social care needs (procedure)
+  2009-05-04 : Medication reconciliation (procedure)
+  2008-04-28 : Screening for drug abuse (procedure)
+  2008-04-28 : Assessment of substance use (procedure)
+  2008-04-28 : Depression screening using Patient Health Questionnaire Nine Item score (procedure)
+  2008-04-28 : Depression screening (procedure)
+  2008-04-28 : Depression screening (procedure)
+  2008-04-28 : Screening for domestic abuse (procedure)
+  2008-04-28 : Assessment of anxiety (procedure)
+  2008-04-28 : Assessment of health and social care needs (procedure)
+  2008-04-28 : Medication reconciliation (procedure)
+  2007-05-07 : Oral health education (procedure) for Gingivitis (disorder)
+  2007-05-07 : Examination of gingivae (procedure) for Gingivitis (disorder)
+  2007-05-07 : Dental plain X-ray bitewing (procedure)
+  2007-05-07 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2007-05-07 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Gingivitis (disorder)
+  2007-05-07 : Dental care (regime/therapy) for Gingivitis (disorder)
+  2007-05-07 : Dental consultation and report (procedure) for Gingivitis (disorder)
+  2007-04-23 : Patient referral for dental care (procedure) for Gingivitis (disorder)
+  2007-04-23 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2007-04-23 : Assessment of substance use (procedure)
+  2007-04-23 : Depression screening (procedure)
+  2007-04-23 : Depression screening (procedure)
+  2007-04-23 : Assessment of anxiety (procedure)
+  2007-04-23 : Assessment of health and social care needs (procedure)
+  2007-04-23 : Medication reconciliation (procedure)
+  2006-05-01 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2006-05-01 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2006-05-01 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2006-05-01 : Dental plain X-ray bitewing (procedure)
+  2006-05-01 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2006-05-01 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2006-05-01 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2006-05-01 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2006-04-17 : Patient referral for dental care (procedure)
+  2006-04-17 : Screening for drug abuse (procedure)
+  2006-04-17 : Assessment of substance use (procedure)
+  2006-04-17 : Depression screening (procedure)
+  2006-04-17 : Depression screening (procedure)
+  2006-04-17 : Screening for domestic abuse (procedure)
+  2006-04-17 : Assessment of anxiety (procedure)
+  2006-04-17 : Assessment of health and social care needs (procedure)
+  2006-04-17 : Medication reconciliation (procedure)
+  2006-03-05 : Colonoscopy (procedure)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2015-06-08 : Influenza, split virus, trivalent, PF
+  2014-06-02 : Influenza, split virus, trivalent, PF
+  2013-05-27 : Influenza, split virus, trivalent, PF
+  2012-05-21 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2012-05-21 : Influenza, split virus, trivalent, PF
+  2011-05-16 : Influenza, split virus, trivalent, PF
+  2010-05-10 : Influenza, split virus, trivalent, PF
+  2009-05-04 : Influenza, split virus, trivalent, PF
+  2008-04-28 : Influenza, split virus, trivalent, PF
+  2007-04-23 : Influenza, split virus, trivalent, PF
+  2006-04-17 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2016-02-01 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Neoplasm of prostate (disorder)
+2016-01-04 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2015-06-22 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Patient referral for dental care (procedure)
+2015-06-08 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2014-10-09 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Chronic pain (finding)
+2014-09-29 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for History of coronary artery bypass grafting (situation)
+2014-09-23 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for History of coronary artery bypass grafting (situation)
+2014-09-23 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Abnormal findings diagnostic imaging heart+coronary circulat (finding)
+2014-08-25 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Abnormal findings diagnostic imaging heart+coronary circulat (finding)
+2014-08-08 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Chronic pain (finding)
+2014-08-04 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Ischemic heart disease (disorder)
+2014-07-28 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Ischemic heart disease (disorder)
+2014-07-21 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2014-07-14 (Dr. Jolie499 Parisian75) : Encounter at CAREWELL URGENT CARE CENTERS OF MA, PC
+2014-07-04 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Acute bronchitis (disorder)
+2014-06-16 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Gingivitis (disorder)
+2014-06-09 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Chronic pain (finding)
+2014-06-02 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2014-04-02 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Chronic pain (finding)
+2014-02-05 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Chronic pain (finding)
+2013-06-10 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Patient referral for dental care (procedure)
+2013-05-27 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Neoplasm of prostate (disorder)
+2013-05-27 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Suspected prostate cancer (situation)
+2013-05-27 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2013-04-06 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Acute viral pharyngitis (disorder)
+2012-06-04 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Gingivitis (disorder)
+2012-05-21 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2011-12-27 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Acute viral pharyngitis (disorder)
+2011-05-30 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Patient referral for dental care (procedure)
+2011-05-16 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Suspected prostate cancer (situation)
+2011-05-16 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2011-03-05 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Screening for malignant neoplasm of colon (procedure)
+2010-05-10 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2009-05-04 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2008-04-28 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2007-10-02 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Viral sinusitis (disorder)
+2007-05-07 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Gingivitis (disorder)
+2007-04-23 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2007-03-06 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Streptococcal sore throat (disorder)
+2006-05-01 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Patient referral for dental care (procedure)
+2006-04-17 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2006-03-05 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic : Encounter for Screening for malignant neoplasm of colon (procedure)
+2005-04-11 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+2004-05-06 (Dr. Darrick836 Hoppe518) : Encounter at HIGHLANDS, THE : Encounter for Chronic pain (finding)
+2004-04-05 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+1988-05-16 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+1973-04-30 (Dr. Gabriel934 Reilly981) : Encounter at Fitchburg Outpatient Clinic
+1969-04-21 (Dr. Mateo562 Barajas558) : Encounter at COMMUNITY HEALTH CONNECTIONS, INC
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2015-06-22 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2014-09-28 : Computed Radiography, Thoracic structure (body structure)
+  2014-09-27 : Computed Radiography, Thoracic structure (body structure)
+  2014-09-26 : Computed Radiography, Thoracic structure (body structure)
+  2014-09-25 : Computed Radiography, Thoracic structure (body structure)
+  2014-09-23 : Computed Radiography, Thoracic structure (body structure)
+  2014-08-25 : Ultrasound, Heart structure (body structure)
+  2014-08-25 : Computed Radiography, Thoracic structure (body structure)
+  2012-06-04 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2007-05-07 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2006-05-01 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+--------------------------------------------------------------------------------

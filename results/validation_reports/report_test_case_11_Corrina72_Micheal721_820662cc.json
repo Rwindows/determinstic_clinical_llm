@@ -1,0 +1,312 @@
+{
+  "test_case_id": "Corrina72_Micheal721_820662cc",
+  "timestamp": "2026-03-31T15:45:02.838105",
+  "anchor_date": "2025-04-13",
+  "narrative_word_count": 348,
+  "oracle_counts": {
+    "observations": 22,
+    "conditions": 20,
+    "medications": 10
+  },
+  "per_category": {
+    "observations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 22,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "value_accuracy": 0.7727,
+      "interpretation_correctness": 1.0,
+      "matched": [
+        {
+          "loinc": "4548-4",
+          "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+        },
+        {
+          "loinc": "2339-0",
+          "display": "Glucose [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "6299-2",
+          "display": "Urea nitrogen [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "38483-4",
+          "display": "Creatinine [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood"
+        },
+        {
+          "loinc": "2947-0",
+          "display": "Sodium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "6298-4",
+          "display": "Potassium [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "2069-3",
+          "display": "Chloride [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "20565-8",
+          "display": "Carbon dioxide, total [Moles/volume] in Blood"
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "2571-8",
+          "display": "Triglyceride [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "18262-6",
+          "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay"
+        },
+        {
+          "loinc": "2085-9",
+          "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma"
+        },
+        {
+          "loinc": "8302-2",
+          "display": "Body Height"
+        },
+        {
+          "loinc": "72514-3",
+          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight"
+        },
+        {
+          "loinc": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        },
+        {
+          "loinc": "8867-4",
+          "display": "Heart rate"
+        },
+        {
+          "loinc": "9279-1",
+          "display": "Respiratory rate"
+        },
+        {
+          "loinc": "70274-6",
+          "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]"
+        },
+        {
+          "loinc": "59460-6",
+          "display": "Fall risk total [Morse Fall Scale]"
+        },
+        {
+          "loinc": "75626-2",
+          "display": "Total score [AUDIT-C]"
+        }
+      ],
+      "missing": [],
+      "spurious": [],
+      "wrong_value": [
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood",
+          "oracle_value": 9.11,
+          "claimed_value": 21.82,
+          "unit": "mmol/L",
+          "relative_diff_pct": 139.52
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 123.51,
+          "claimed_value": 38.1,
+          "unit": "mg/dL",
+          "relative_diff_pct": 69.15
+        },
+        {
+          "loinc": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+          "oracle_value": 123.51,
+          "claimed_value": 57.39,
+          "unit": "mg/dL",
+          "relative_diff_pct": 53.53
+        },
+        {
+          "loinc": "29463-7",
+          "display": "Body Weight",
+          "oracle_value": 74.2,
+          "claimed_value": 27.69,
+          "unit": "kg/m2",
+          "relative_diff_pct": 62.68
+        },
+        {
+          "loinc": "49765-1",
+          "display": "Calcium [Mass/volume] in Blood",
+          "oracle_value": 9.11,
+          "claimed_value": 40.0,
+          "unit": "{#}",
+          "relative_diff_pct": 339.08
+        }
+      ],
+      "interpretation_errors": []
+    },
+    "conditions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 20,
+      "fp_spurious": 0,
+      "fn_missing": 0,
+      "matched": [
+        {
+          "snomed_code": "160968000",
+          "display": "Risk activity involvement"
+        },
+        {
+          "snomed_code": "224299000",
+          "display": "Received higher education"
+        },
+        {
+          "snomed_code": "714628002",
+          "display": "Prediabetes"
+        },
+        {
+          "snomed_code": "271737000",
+          "display": "Anemia"
+        },
+        {
+          "snomed_code": "267020005",
+          "display": "History of tubal ligation"
+        },
+        {
+          "snomed_code": "59621000",
+          "display": "Essential hypertension"
+        },
+        {
+          "snomed_code": "162864005",
+          "display": "Body mass index 30+ - obesity"
+        },
+        {
+          "snomed_code": "237602007",
+          "display": "Metabolic syndrome X"
+        },
+        {
+          "snomed_code": "706893006",
+          "display": "Victim of intimate partner abuse"
+        },
+        {
+          "snomed_code": "40055000",
+          "display": "Chronic sinusitis"
+        },
+        {
+          "snomed_code": "266948004",
+          "display": "Has a criminal record"
+        },
+        {
+          "snomed_code": "82423001",
+          "display": "Chronic pain"
+        },
+        {
+          "snomed_code": "1121000119107",
+          "display": "Chronic neck pain"
+        },
+        {
+          "snomed_code": "414545008",
+          "display": "Ischemic heart disease"
+        },
+        {
+          "snomed_code": "423315002",
+          "display": "Limited social contact"
+        },
+        {
+          "snomed_code": "274531002",
+          "display": "Abnormal findings diagnostic imaging heart+coronary circulat"
+        },
+        {
+          "snomed_code": "64859006",
+          "display": "Osteoporosis"
+        },
+        {
+          "snomed_code": "73595000",
+          "display": "Stress"
+        },
+        {
+          "snomed_code": "160903007",
+          "display": "Full-time employment"
+        },
+        {
+          "snomed_code": "314529007",
+          "display": "Medication review due"
+        }
+      ],
+      "missing": [],
+      "spurious": []
+    },
+    "medications": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1": 0.9,
+      "tp": 9,
+      "fp_spurious": 1,
+      "fn_missing": 1,
+      "matched": [
+        {
+          "rxnorm_code": "856987",
+          "display": "Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "309362",
+          "display": "Clopidogrel 75 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "312961",
+          "display": "Simvastatin 20 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "866412",
+          "display": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet"
+        },
+        {
+          "rxnorm_code": "705129",
+          "display": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray"
+        },
+        {
+          "rxnorm_code": "310798",
+          "display": "Hydrochlorothiazide 25 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "206905",
+          "display": "Ibuprofen 400 MG Oral Tablet [Ibu]"
+        },
+        {
+          "rxnorm_code": "314076",
+          "display": "lisinopril 10 MG Oral Tablet"
+        },
+        {
+          "rxnorm_code": "904419",
+          "display": "Alendronic acid 10 MG Oral Tablet"
+        }
+      ],
+      "missing": [
+        {
+          "rxnorm_code": "209387",
+          "display": "Acetaminophen 325 MG Oral Tablet [Tylenol]"
+        }
+      ],
+      "spurious": [
+        {
+          "name": "Acetaminophen 325 MG Oral Tablet"
+        }
+      ]
+    }
+  },
+  "overall": {
+    "precision": 0.9667,
+    "recall": 0.9667,
+    "f1": 0.9667
+  }
+}

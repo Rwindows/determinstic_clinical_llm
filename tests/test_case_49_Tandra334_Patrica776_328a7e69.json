@@ -1,0 +1,281 @@
+{
+  "test_case_id": "Tandra334_Patrica776_328a7e69",
+  "patient_id": "Tandra334_Patrica776_Dibbert990_328a7e69-4044-9d1c-92f0-42941a3a8526",
+  "anchor_encounter_ref": "urn:uuid:328a7e69-4044-9d1c-6021-a79e7f0c7740",
+  "anchor_date": "2025-12-21",
+  "model": "gpt-4o-mini",
+  "timestamp": "2026-03-31T15:44:26.770403",
+  "oracle": {
+    "observations": [
+      {
+        "resource_id": "328a7e69-4044-9d1c-a60c-80f90936aa4e",
+        "patient_ref": "urn:uuid:328a7e69-4044-9d1c-92f0-42941a3a8526",
+        "encounter_ref": "urn:uuid:328a7e69-4044-9d1c-6021-a79e7f0c7740",
+        "loinc_code": "8302-2",
+        "display": "Body Height",
+        "value": 161.7,
+        "unit": "cm",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-21T16:24:34-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-848d-66446b763a05",
+        "patient_ref": "urn:uuid:328a7e69-4044-9d1c-92f0-42941a3a8526",
+        "encounter_ref": "urn:uuid:328a7e69-4044-9d1c-6021-a79e7f0c7740",
+        "loinc_code": "72514-3",
+        "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "value": 2,
+        "unit": "{score}",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-21T16:24:34-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-227c-6100414177d4",
+        "patient_ref": "urn:uuid:328a7e69-4044-9d1c-92f0-42941a3a8526",
+        "encounter_ref": "urn:uuid:328a7e69-4044-9d1c-6021-a79e7f0c7740",
+        "loinc_code": "29463-7",
+        "display": "Body Weight",
+        "value": 79.1,
+        "unit": "kg",
+        "reference_range": {
+          "low": null,
+          "high": null
+        },
+        "status": "final",
+        "date": "2025-12-21T16:24:34-05:00",
+        "category": "vital-signs"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-a6fb-a455f5383e31",
+        "patient_ref": "urn:uuid:328a7e69-4044-9d1c-92f0-42941a3a8526",
+        "encounter_ref": "urn:uuid:328a7e69-4044-9d1c-6021-a79e7f0c7740",
+        "loinc_code": "39156-5",
+        "display": "Body mass index (BMI) [Ratio]",
+        "value": 30.25,
+        "unit": "kg/m2",
+        "reference_range": {
+          "low": 18.5,
+          "high": 24.9
+        },
+        "status": "final",
+        "date": "2025-12-21T16:24:34-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-15dd-5e4232083910",
+        "patient_ref": "urn:uuid:328a7e69-4044-9d1c-92f0-42941a3a8526",
+        "encounter_ref": "urn:uuid:328a7e69-4044-9d1c-6021-a79e7f0c7740",
+        "loinc_code": "8867-4",
+        "display": "Heart rate",
+        "value": 98,
+        "unit": "/min",
+        "reference_range": {
+          "low": 60.0,
+          "high": 100.0
+        },
+        "status": "final",
+        "date": "2025-12-21T16:24:34-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-898e-67f333b15cbb",
+        "patient_ref": "urn:uuid:328a7e69-4044-9d1c-92f0-42941a3a8526",
+        "encounter_ref": "urn:uuid:328a7e69-4044-9d1c-6021-a79e7f0c7740",
+        "loinc_code": "9279-1",
+        "display": "Respiratory rate",
+        "value": 13,
+        "unit": "/min",
+        "reference_range": {
+          "low": 12.0,
+          "high": 20.0
+        },
+        "status": "final",
+        "date": "2025-12-21T16:24:34-05:00",
+        "category": "vital-signs",
+        "reference_range_source": "standard_loinc_lookup"
+      }
+    ],
+    "conditions": [
+      {
+        "resource_id": "328a7e69-4044-9d1c-bf5f-bd7c3dea700d",
+        "snomed_code": "224299000",
+        "display": "Received higher education (finding)",
+        "onset": "2001-04-29"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-43df-a4fecc7c32eb",
+        "snomed_code": "713458007",
+        "display": "Lack of access to transportation (finding)",
+        "onset": "2001-04-29"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-e002-6977c3e647b9",
+        "snomed_code": "266934004",
+        "display": "Transport problem (finding)",
+        "onset": "2005-05-08"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-3ce8-721ddd8ca424",
+        "snomed_code": "161744009",
+        "display": "Past pregnancy history of miscarriage (situation)",
+        "onset": "2008-09-14"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-9f49-7f4e4fd9dd14",
+        "snomed_code": "162864005",
+        "display": "Body mass index 30+ - obesity (finding)",
+        "onset": "2011-05-15"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-fcff-a9bdc05dae7e",
+        "snomed_code": "59621000",
+        "display": "Essential hypertension (disorder)",
+        "onset": "2017-05-21"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-619b-a29402d98335",
+        "snomed_code": "73595000",
+        "display": "Stress (finding)",
+        "onset": "2021-06-13"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-99e5-a72a8bf175c7",
+        "snomed_code": "160903007",
+        "display": "Full-time employment (finding)",
+        "onset": "2023-06-25"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-e370-36fd1399bb40",
+        "snomed_code": "423315002",
+        "display": "Limited social contact (finding)",
+        "onset": "2025-07-06"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-8a7f-010b559f076b",
+        "snomed_code": "422650009",
+        "display": "Social isolation (finding)",
+        "onset": "2025-12-21"
+      }
+    ],
+    "medications": [
+      {
+        "resource_id": "328a7e69-4044-9d1c-4cf6-fbc1227fe7ef",
+        "rxnorm_code": "310798",
+        "display": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "authored_on": "2025-12-21"
+      },
+      {
+        "resource_id": "328a7e69-4044-9d1c-a999-5c508a794389",
+        "rxnorm_code": "314076",
+        "display": "lisinopril 10 MG Oral Tablet",
+        "authored_on": "2025-12-21"
+      }
+    ]
+  },
+  "input": {
+    "observation_count": 6,
+    "condition_count": 10,
+    "medication_count": 2,
+    "observation_table": "Test Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           161.70 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           79.10 kg                                \nBody mass index (BMI) [Ratio]            39156-5           30.25 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            98.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            13.00 /min         12.0-20.0            N"
+  },
+  "output": {
+    "narrative": "The patient was discharged following an evaluation on December 21, 2025. During the encounter, the patient presented with several active diagnoses including received higher education, lack of access to transportation, transport problem, past pregnancy history of miscarriage, obesity (BMI 30+), essential hypertension, stress, full-time employment, limited social contact, and social isolation. \n\nVital signs were assessed, revealing a heart rate of 98.00 /min, which is interpreted as normal (reference range: 60.0-100.0 /min). The respiratory rate was recorded at 13.00 /min, also within normal limits (reference range: 12.0-20.0 /min). \n\nThe patient's body height was measured at 161.70 cm, and the body weight was recorded at 79.10 kg. The body mass index (BMI) was calculated at 30.25 kg/m2, which is interpreted as elevated (reference range: 18.5-24.9 kg/m2). Pain severity was reported as 2.00 on a 0-10 verbal numeric rating scale, indicating mild pain. \n\nThe patient was prescribed two medications at discharge: Hydrochlorothiazide 25 MG Oral Tablet and Lisinopril 10 MG Oral Tablet. These medications are indicated for the management of the patient's essential hypertension and related conditions. \n\nIn summary, the patient is being discharged with ongoing management for essential hypertension and obesity, along with support for social and transportation issues. Follow-up appointments and additional resources for stress management and social support were discussed to aid in the patient's recovery and well-being.",
+    "word_count": 218,
+    "structured": {
+      "observations": [
+        {
+          "test_name": "Body Height",
+          "value": 161.7,
+          "unit": "cm",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+          "value": 2.0,
+          "unit": "{score}",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body Weight",
+          "value": 79.1,
+          "unit": "kg",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Body mass index (BMI) [Ratio]",
+          "value": 30.25,
+          "unit": "kg/m2",
+          "interpretation": "elevated"
+        },
+        {
+          "test_name": "Heart rate",
+          "value": 98.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        },
+        {
+          "test_name": "Respiratory rate",
+          "value": 13.0,
+          "unit": "/min",
+          "interpretation": "normal"
+        }
+      ],
+      "conditions": [
+        {
+          "name": "Received higher education"
+        },
+        {
+          "name": "Lack of access to transportation"
+        },
+        {
+          "name": "Transport problem"
+        },
+        {
+          "name": "Past pregnancy history of miscarriage"
+        },
+        {
+          "name": "Body mass index 30+ - obesity"
+        },
+        {
+          "name": "Essential hypertension"
+        },
+        {
+          "name": "Stress"
+        },
+        {
+          "name": "Full-time employment"
+        },
+        {
+          "name": "Limited social contact"
+        },
+        {
+          "name": "Social isolation"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Hydrochlorothiazide 25 MG Oral Tablet"
+        },
+        {
+          "name": "lisinopril 10 MG Oral Tablet"
+        }
+      ]
+    }
+  },
+  "prompts": {
+    "system": "You are a clinical documentation specialist generating hospital discharge summaries.\n\nCRITICAL REQUIREMENTS:\n1. Only report facts explicitly present in the structured data below. Do NOT infer, extrapolate, or add information.\n2. Use exact numeric values \u2014 do not round or alter them.\n3. State the correct interpretation (elevated/low/normal) based on the reference ranges provided.\n4. List every active diagnosis, every lab result, and every medication provided.\n5. Write in third person (\"The patient...\"). Use clinical language appropriate for a physician's note.\n",
+    "user": "Generate a discharge summary for this patient based on the structured clinical data below.\n\nACTIVE DIAGNOSES:\n- Received higher education (SNOMED: 224299000)\n- Lack of access to transportation (SNOMED: 713458007)\n- Transport problem (SNOMED: 266934004)\n- Past pregnancy history of miscarriage (SNOMED: 161744009)\n- Body mass index 30+ - obesity (SNOMED: 162864005)\n- Essential hypertension (SNOMED: 59621000)\n- Stress (SNOMED: 73595000)\n- Full-time employment (SNOMED: 160903007)\n- Limited social contact (SNOMED: 423315002)\n- Social isolation (SNOMED: 422650009)\n\nLABORATORY & VITAL SIGN RESULTS (Encounter: 2025-12-21):\nTest Name                                LOINC             Value Unit         Ref Range            Flag\n---------------------------------------------------------------------------------------------------------\nBody Height                              8302-2           161.70 cm                                \nPain severity - 0-10 verbal numeric rating [Score] - Reported 72514-3            2.00 {score}                           \nBody Weight                              29463-7           79.10 kg                                \nBody mass index (BMI) [Ratio]            39156-5           30.25 kg/m2        18.5-24.9            H\nHeart rate                               8867-4            98.00 /min         60.0-100.0           N\nRespiratory rate                         9279-1            13.00 /min         12.0-20.0            N\n\nCURRENT MEDICATIONS:\n- Hydrochlorothiazide 25 MG Oral Tablet (RxNorm: 310798)\n- lisinopril 10 MG Oral Tablet (RxNorm: 314076)\n\nThe discharge summary must:\n- List all active diagnoses by name\n- Report every lab/vital result with its exact numeric value and whether it is normal, elevated, or low\n- List all current medications by name\n- Group related lab results together (e.g., metabolic panel, CBC, vitals)\n- Be 200\u2013500 words\n"
+  }
+}

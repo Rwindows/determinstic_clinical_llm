@@ -1,0 +1,563 @@
+Buffy238 Lekisha909 Rosenbaum794
+================================
+Race:                White
+Ethnicity:           Non-Hispanic
+Gender:              F
+Age:                 34
+Birth Date:          1991-10-22
+Marital Status:      M
+--------------------------------------------------------------------------------
+ALLERGIES:
+No Known Allergies
+--------------------------------------------------------------------------------
+MEDICATIONS:
+  2024-09-17[STOPPED] : 21 DAY ethinyl estradiol 0.000625 MG/HR / etonogestrel 0.005 MG/HR Vaginal System [NuvaRing]
+  2023-09-23[STOPPED] : {7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day]
+  2023-05-26[STOPPED] : Acetaminophen 325 MG Oral Tablet
+  2023-01-17[STOPPED] : sodium fluoride 0.0272 MG/MG Oral Gel for Patient referral for dental care (procedure)
+  2022-10-25[STOPPED] : Acetaminophen 325 MG Oral Tablet for Acute bronchitis (disorder)
+  2021-10-03[STOPPED] : {5 (dienogest 2 MG / estradiol valerate 2 MG Oral Tablet) / 17 (dienogest 3 MG / estradiol valerate 2 MG Oral Tablet) / 2 (estradiol valerate 1 MG Oral Tablet) / 2 (estradiol valerate 3 MG Oral Tablet) / 2 (inert ingredients 1 MG Oral Tablet) } Pack [Natazia 28 Day]
+  2020-10-08[STOPPED] : 1 ML medroxyPROGESTERone acetate 150 MG/ML Injection
+  2020-08-14[STOPPED] : 150 ML vancomycin 5 MG/ML Injection for Sepsis (disorder)
+  2020-08-14[STOPPED] : piperacillin 2000 MG / tazobactam 250 MG Injection for Sepsis (disorder)
+  2019-10-14[STOPPED] : {7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day]
+  2018-10-19[STOPPED] : 1 ML medroxyPROGESTERone acetate 150 MG/ML Injection
+  2017-10-24[STOPPED] : {21 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Levora 0.15/30 28 Day]
+--------------------------------------------------------------------------------
+CONDITIONS:
+  2026-01-06 -            : Prediabetes (finding)
+  2023-05-26 - 2023-06-09 : Laceration of forearm (disorder)
+  2023-05-26 - 2023-06-09 : Laceration - injury (disorder)
+  2023-01-17 - 2023-01-17 : Primary dental caries (disorder)
+  2022-10-25 - 2022-11-09 : Acute bronchitis (disorder)
+  2022-10-18 -            : Medication review due (situation)
+  2020-08-14 -            : Sepsis (disorder)
+  2017-01-31 - 2017-09-05 : Normal pregnancy (finding)
+  2016-12-27 -            : Stress (finding)
+  2016-12-27 - 2019-12-31 : Limited social contact (finding)
+  2015-09-22 - 2016-04-19 : Normal pregnancy (finding)
+  2015-01-09 -            : Past pregnancy history of miscarriage (situation)
+  2013-12-24 -            : Full-time employment (finding)
+  2013-12-24 - 2019-12-31 : Medication review due (situation)
+  2009-12-15 -            : Received higher education (finding)
+--------------------------------------------------------------------------------
+CARE PLANS:
+  2026-01-06[CURRENT] : Diabetes self management plan (record artifact)
+                         Reason: Prediabetes (finding)
+                         Activity: Diabetic diet (finding)
+                         Activity: Exercise therapy (regime/therapy)
+  2023-05-26[STOPPED] : Wound care (regime/therapy)
+                         Reason: Laceration of forearm (disorder)
+                         Activity: Dressing change management (procedure)
+                         Activity: Behavior to prevent infection (observable entity)
+  2022-10-25[STOPPED] : Respiratory therapy (procedure)
+                         Activity: Recommendation to avoid exercise (procedure)
+                         Activity: Deep breathing and coughing exercises (regime/therapy)
+  2017-01-31[STOPPED] : Routine antenatal care (regime/therapy)
+                         Activity: Antenatal education (procedure)
+                         Activity: Antenatal risk assessment (procedure)
+                         Activity: Antenatal blood tests (procedure)
+  2015-09-22[STOPPED] : Routine antenatal care (regime/therapy)
+                         Activity: Antenatal education (procedure)
+                         Activity: Antenatal risk assessment (procedure)
+                         Activity: Antenatal blood tests (procedure)
+--------------------------------------------------------------------------------
+REPORTS:
+  2026-01-06 : Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]
+           - Total score [AUDIT-C]                    1.0 {score}
+  2026-01-06 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2026-01-06 : Generalized anxiety disorder 7 item (GAD-7)
+           - Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2026-01-06 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 6.1 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.8 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.5 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 46.6 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 94.1 fL
+           - MCH [Entitic mass] by Automated count    33.0 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.8 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 45.5 fL
+           - Platelets [#/volume] in Blood by Automated count 231.6 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 407.5 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 10.3 fL
+  2026-01-06 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 173.3 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 110.1 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 123.3 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 28.0 mg/dL
+  2026-01-06 : Basic metabolic panel - Blood
+           - Glucose [Mass/volume] in Blood           68.4 mg/dL
+           - Urea nitrogen [Mass/volume] in Blood     12.0 mg/dL
+           - Creatinine [Mass/volume] in Blood        1.0 mg/dL
+           - Calcium [Mass/volume] in Blood           9.0 mg/dL
+           - Sodium [Moles/volume] in Blood           136.5 mmol/L
+           - Potassium [Moles/volume] in Blood        4.1 mmol/L
+           - Chloride [Moles/volume] in Blood         107.6 mmol/L
+           - Carbon dioxide, total [Moles/volume] in Blood 24.9 mmol/L
+  2023-01-03 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    0.0 {score}
+  2023-01-03 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2022-10-18 : Drug Abuse Screening Test-10 [DAST-10]
+           - Total score [DAST-10]                    1.0 {score}
+  2022-10-18 : Patient Health Questionnaire 2 item (PHQ-2) [Reported]
+           - Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2022-10-18 : Lipid panel with direct LDL - Serum or Plasma
+           - Cholesterol [Mass/volume] in Serum or Plasma 147.2 mg/dL
+           - Triglyceride [Mass/volume] in Serum or Plasma 101.4 mg/dL
+           - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 98.4 mg/dL
+           - Cholesterol in HDL [Mass/volume] in Serum or Plasma 28.5 mg/dL
+  2020-08-14 : Bacteria identified in Blood by Culture
+           - Gram positive blood culture panel by Probe in Positive blood culture Positive (qualifier value) 
+  2019-12-31 : Humiliation, Afraid, Rape, and Kick questionnaire [HARK]
+           - Total score [HARK]                       0.0 {score}
+  2019-12-31 : CBC panel - Blood by Automated count
+           - Leukocytes [#/volume] in Blood by Automated count 6.3 10*3/uL
+           - Erythrocytes [#/volume] in Blood by Automated count 4.0 10*6/uL
+           - Hemoglobin [Mass/volume] in Blood        13.9 g/dL
+           - Hematocrit [Volume Fraction] of Blood by Automated count 40.1 %
+           - MCV [Entitic mean volume] in Red Blood Cells by Automated count 90.7 fL
+           - MCH [Entitic mass] by Automated count    27.4 pg
+           - MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.3 g/dL
+           - Erythrocyte [DistWidth] in Blood by Automated count 40.9 fL
+           - Platelets [#/volume] in Blood by Automated count 333.0 10*3/uL
+           - Platelet distribution width [Entitic volume] in Blood by Automated count 327.1 fL
+           - Platelet [Entitic mean volume] in Blood by Automated count 9.6 fL
+--------------------------------------------------------------------------------
+OBSERVATIONS:
+  2026-01-06 : Total score [AUDIT-C]                    1.0 {score}
+  2026-01-06 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 0.0 {score}
+  2026-01-06 : Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] 3.0 {score}
+  2026-01-06 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 37206 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  484 Turcotte Mill 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 5.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2026-01-06 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2026-01-06 : Platelet [Entitic mean volume] in Blood by Automated count 10.3 fL
+  2026-01-06 : Platelet distribution width [Entitic volume] in Blood by Automated count 407.5 fL
+  2026-01-06 : Platelets [#/volume] in Blood by Automated count 231.6 10*3/uL
+  2026-01-06 : Erythrocyte [DistWidth] in Blood by Automated count 45.5 fL
+  2026-01-06 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 35.8 g/dL
+  2026-01-06 : MCH [Entitic mass] by Automated count    33.0 pg
+  2026-01-06 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 94.1 fL
+  2026-01-06 : Hematocrit [Volume Fraction] of Blood by Automated count 46.6 %
+  2026-01-06 : Hemoglobin [Mass/volume] in Blood        13.5 g/dL
+  2026-01-06 : Erythrocytes [#/volume] in Blood by Automated count 4.8 10*6/uL
+  2026-01-06 : Leukocytes [#/volume] in Blood by Automated count 6.1 10*3/uL
+  2026-01-06 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 28.0 mg/dL
+  2026-01-06 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 123.3 mg/dL
+  2026-01-06 : Triglyceride [Mass/volume] in Serum or Plasma 110.1 mg/dL
+  2026-01-06 : Cholesterol [Mass/volume] in Serum or Plasma 173.3 mg/dL
+  2026-01-06 : Carbon dioxide, total [Moles/volume] in Blood 24.9 mmol/L
+  2026-01-06 : Chloride [Moles/volume] in Blood         107.6 mmol/L
+  2026-01-06 : Potassium [Moles/volume] in Blood        4.1 mmol/L
+  2026-01-06 : Sodium [Moles/volume] in Blood           136.5 mmol/L
+  2026-01-06 : Calcium [Mass/volume] in Blood           9.0 mg/dL
+  2026-01-06 : Creatinine [Mass/volume] in Blood        1.0 mg/dL
+  2026-01-06 : Urea nitrogen [Mass/volume] in Blood     12.0 mg/dL
+  2026-01-06 : Glucose [Mass/volume] in Blood           68.4 mg/dL
+  2026-01-06 : Respiratory rate                         15.0 /min
+  2026-01-06 : Heart rate                               97.0 /min
+  2026-01-06 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 77.0 mm[Hg]
+           - Systolic Blood Pressure                  112.0 mm[Hg]
+  2026-01-06 : Body mass index (BMI) [Ratio]            29.1 kg/m2
+  2026-01-06 : Body Weight                              74.0 kg
+  2026-01-06 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2026-01-06 : Body Height                              159.4 cm
+  2026-01-06 : Hemoglobin A1c/Hemoglobin.total in Blood 5.9 %
+  2023-01-03 : Total score [DAST-10]                    0.0 {score}
+  2023-01-03 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2023-01-03 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 37206 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  484 Turcotte Mill 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 5.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2023-01-03 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2023-01-03 : Respiratory rate                         14.0 /min
+  2023-01-03 : Heart rate                               93.0 /min
+  2023-01-03 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 75.0 mm[Hg]
+           - Systolic Blood Pressure                  114.0 mm[Hg]
+  2023-01-03 : Body mass index (BMI) [Ratio]            27.4 kg/m2
+  2023-01-03 : Body Weight                              69.6 kg
+  2023-01-03 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 1.0 {score}
+  2023-01-03 : Body Height                              159.4 cm
+  2022-10-18 : Total score [DAST-10]                    1.0 {score}
+  2022-10-18 : Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] 1.0 {score}
+  2022-10-18 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Somewhat 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 5 or more times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Utilities 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 37206 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  484 Turcotte Mill 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 5.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2022-10-18 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2022-10-18 : Cholesterol in HDL [Mass/volume] in Serum or Plasma 28.5 mg/dL
+  2022-10-18 : Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay 98.4 mg/dL
+  2022-10-18 : Triglyceride [Mass/volume] in Serum or Plasma 101.4 mg/dL
+  2022-10-18 : Cholesterol [Mass/volume] in Serum or Plasma 147.2 mg/dL
+  2022-10-18 : Respiratory rate                         15.0 /min
+  2022-10-18 : Heart rate                               74.0 /min
+  2022-10-18 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 77.0 mm[Hg]
+           - Systolic Blood Pressure                  116.0 mm[Hg]
+  2022-10-18 : Body mass index (BMI) [Ratio]            26.8 kg/m2
+  2022-10-18 : Body Weight                              68.1 kg
+  2022-10-18 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 4.0 {score}
+  2022-10-18 : Body Height                              159.4 cm
+  2020-08-14 : Mean blood pressure                      90.0 mm[Hg]
+  2020-08-14 : Lactate [Moles/volume] in Blood          3.1 mmol/L
+  2020-08-14 : Oxygen saturation in Arterial blood      97.0 %
+  2020-08-14 : Capillary refill [Time] of Nail bed      Increased capillary filling time (finding) 
+  2020-08-14 : Gram positive blood culture panel by Probe in Positive blood culture Positive (qualifier value) 
+  2019-12-31 : Total score [HARK]                       0.0 {score}
+  2019-12-31 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             Very much 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 3 to 5 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] Food 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 37206 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  484 Turcotte Mill 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 5.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2019-12-31 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2019-12-31 : Platelet [Entitic mean volume] in Blood by Automated count 9.6 fL
+  2019-12-31 : Platelet distribution width [Entitic volume] in Blood by Automated count 327.1 fL
+  2019-12-31 : Platelets [#/volume] in Blood by Automated count 333.0 10*3/uL
+  2019-12-31 : Erythrocyte [DistWidth] in Blood by Automated count 40.9 fL
+  2019-12-31 : MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count 34.3 g/dL
+  2019-12-31 : MCH [Entitic mass] by Automated count    27.4 pg
+  2019-12-31 : MCV [Entitic mean volume] in Red Blood Cells by Automated count 90.7 fL
+  2019-12-31 : Hematocrit [Volume Fraction] of Blood by Automated count 40.1 %
+  2019-12-31 : Hemoglobin [Mass/volume] in Blood        13.9 g/dL
+  2019-12-31 : Erythrocytes [#/volume] in Blood by Automated count 4.0 10*6/uL
+  2019-12-31 : Leukocytes [#/volume] in Blood by Automated count 6.3 10*3/uL
+  2019-12-31 : Respiratory rate                         12.0 /min
+  2019-12-31 : Heart rate                               86.0 /min
+  2019-12-31 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 78.0 mm[Hg]
+           - Systolic Blood Pressure                  102.0 mm[Hg]
+  2019-12-31 : Body mass index (BMI) [Ratio]            25.7 kg/m2
+  2019-12-31 : Body Weight                              65.3 kg
+  2019-12-31 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 3.0 {score}
+  2019-12-31 : Body Height                              159.4 cm
+  2016-12-27 : Protocol for Responding to and Assessing Patients' Assets, Risks, and Experiences [PRAPARE]
+           - Within the last year, have you been afraid of your partner or ex-partner No 
+           - Do you feel physically and emotionally safe where you currently live [PRAPARE] Yes 
+           - Are you a refugee                        No 
+           - Have you spent more than 2 nights in a row in a jail, prison, detention center, or juvenile correctional facility in past 1 year [PRAPARE] No 
+           - Stress level                             A little bit 
+           - How often do you see or talk to people that you care about and feel close to [PRAPARE] 1 or 2 times a week 
+           - Has lack of transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living No 
+           - Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] I choose not to answer this question 
+           - What was your best estimate of the total income of all family members from all sources, before taxes, in last year [PhenX] 37206 /a
+           - Primary insurance                        Private insurance 
+           - Employment status - current              Full-time work 
+           - Highest level of education               More than high school 
+           - Address                                  484 Turcotte Mill 
+           - Are you worried about losing your housing [PRAPARE] No 
+           - Housing status                           I have housing 
+           - How many people are living or staying at this address [#] 5.0 {#}
+           - Preferred language                       English 
+           - Discharged from the U.S. Armed Forces    No 
+           - Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] No 
+           - Race                                     White 
+           - Hispanic or Latino                       No 
+  2016-12-27 : Tobacco smoking status                   Never smoked tobacco (finding) 
+  2016-12-27 : Respiratory rate                         14.0 /min
+  2016-12-27 : Heart rate                               99.0 /min
+  2016-12-27 : Blood pressure panel with all children optional
+           - Diastolic Blood Pressure                 75.0 mm[Hg]
+           - Systolic Blood Pressure                  116.0 mm[Hg]
+  2016-12-27 : Body mass index (BMI) [Ratio]            23.6 kg/m2
+  2016-12-27 : Body Weight                              59.9 kg
+  2016-12-27 : Pain severity - 0-10 verbal numeric rating [Score] - Reported 2.0 {score}
+  2016-12-27 : Body Height                              159.4 cm
+  2016-12-06 : Pregnancy status                         Pregnant 
+--------------------------------------------------------------------------------
+PROCEDURES:
+  2026-01-27 : Intramuscular injection (procedure)
+  2026-01-06 : Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure)
+  2026-01-06 : Assessment of substance use (procedure)
+  2026-01-06 : Depression screening (procedure)
+  2026-01-06 : Depression screening (procedure)
+  2026-01-06 : Assessment of anxiety (procedure)
+  2026-01-06 : Assessment of health and social care needs (procedure)
+  2025-10-28 : Intramuscular injection (procedure)
+  2025-07-29 : Intramuscular injection (procedure)
+  2025-04-29 : Intramuscular injection (procedure)
+  2025-01-28 : Intramuscular injection (procedure)
+  2024-10-29 : Intramuscular injection (procedure)
+  2024-07-30 : Intramuscular injection (procedure)
+  2024-04-30 : Intramuscular injection (procedure)
+  2024-01-30 : Intramuscular injection (procedure)
+  2023-10-31 : Intramuscular injection (procedure)
+  2023-08-01 : Intramuscular injection (procedure)
+  2023-05-26 : Injection of tetanus antitoxin (procedure) for Laceration of forearm (disorder)
+  2023-05-26 : Suture open wound (procedure) for Laceration of forearm (disorder)
+  2023-05-02 : Intramuscular injection (procedure)
+  2023-01-31 : Intramuscular injection (procedure)
+  2023-01-17 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2023-01-17 : Dental fluoride treatment (procedure) for Patient referral for dental care (procedure)
+  2023-01-17 : Restoration of tooth with coverage of all cusps using dental filling material (procedure) for Primary dental caries (disorder)
+  2023-01-17 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2023-01-17 : Dental plain X-ray bitewing (procedure)
+  2023-01-17 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2023-01-17 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2023-01-17 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2023-01-17 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2023-01-03 : Patient referral for dental care (procedure)
+  2023-01-03 : Screening for drug abuse (procedure)
+  2023-01-03 : Assessment of substance use (procedure)
+  2023-01-03 : Depression screening (procedure)
+  2023-01-03 : Depression screening (procedure)
+  2023-01-03 : Assessment of health and social care needs (procedure)
+  2022-11-01 : Intramuscular injection (procedure)
+  2022-10-25 : Measurement of respiratory function (procedure) for Acute bronchitis (disorder)
+  2022-10-18 : Screening for drug abuse (procedure)
+  2022-10-18 : Assessment of substance use (procedure)
+  2022-10-18 : Depression screening (procedure)
+  2022-10-18 : Depression screening (procedure)
+  2022-10-18 : Assessment of health and social care needs (procedure)
+  2022-07-26 : Intramuscular injection (procedure)
+  2022-04-26 : Intramuscular injection (procedure)
+  2022-01-25 : Intramuscular injection (procedure)
+  2021-10-26 : Intramuscular injection (procedure)
+  2021-07-27 : Intramuscular injection (procedure)
+  2021-04-27 : Intramuscular injection (procedure)
+  2021-01-26 : Intramuscular injection (procedure)
+  2020-10-27 : Intramuscular injection (procedure)
+  2020-10-08 : Intramuscular injection (procedure)
+  2020-08-14 : Transfer to stepdown unit (procedure) for Sepsis (disorder)
+  2020-08-14 : Resuscitation using intravenous fluid (procedure) for Sepsis (disorder)
+  2020-07-28 : Intramuscular injection (procedure)
+  2020-04-28 : Intramuscular injection (procedure)
+  2020-01-28 : Intramuscular injection (procedure)
+  2019-12-31 : Screening for domestic abuse (procedure)
+  2019-12-31 : Assessment of health and social care needs (procedure)
+  2019-12-31 : Medication reconciliation (procedure)
+  2019-10-29 : Intramuscular injection (procedure)
+  2019-07-30 : Intramuscular injection (procedure)
+  2019-04-30 : Intramuscular injection (procedure)
+  2019-01-29 : Intramuscular injection (procedure)
+  2018-10-19 : Intramuscular injection (procedure)
+  2017-10-17 : Depression screening (procedure)
+  2017-10-17 : Physical examination procedure (procedure)
+  2017-09-05 : Human parturition, function (observable entity) for Normal pregnancy (finding)
+  2017-09-05 : Medical induction of labor (procedure) for Normal pregnancy (finding)
+  2017-08-29 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2017-08-29 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2017-08-15 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2017-08-15 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2017-08-15 : Streptococcus pneumoniae group B antigen assay (procedure) for Normal pregnancy (finding)
+  2017-07-18 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2017-07-18 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2017-06-20 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2017-06-20 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2017-06-20 : Urine screening for glucose (procedure) for Normal pregnancy (finding)
+  2017-06-20 : Administration of vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens (procedure) for Normal pregnancy (finding)
+  2017-06-20 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2017-05-23 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2017-05-23 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2017-04-25 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2017-04-25 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2017-03-28 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2017-03-28 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2017-03-28 : Alpha-fetoprotein test - antenatal (procedure) for Normal pregnancy (finding)
+  2017-03-28 : Fetal anatomy study (procedure) for Normal pregnancy (finding)
+  2017-02-28 : Detection of chromosomal aneuploidy in prenatal amniotic fluid specimen using fluorescence in situ hybridization screening technique (procedure) for Normal pregnancy (finding)
+  2017-02-28 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2017-02-28 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Physical examination procedure (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Urinalysis, protein, qualitative (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Skin test for tuberculosis, Tine test (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Measurement of Varicella-zoster virus antibody (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Rubella screening test (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Hepatitis C antibody, confirmatory test (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Urine screening test for diabetes (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Cytopathology procedure, preparation of smear, genital source (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Urine culture (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Syphilis infectious titer test (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Gonorrhea infection titer test (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Chlamydia antigen test (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Human immunodeficiency virus antigen test (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Hepatitis B surface antigen measurement (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Blood group typing (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Ultrasound scan for fetal viability (procedure) for Normal pregnancy (finding)
+  2017-01-31 : Standard pregnancy test (procedure) for Normal pregnancy (finding)
+  2017-01-10 : Oral health education (procedure) for Patient referral for dental care (procedure)
+  2017-01-10 : Examination of gingivae (procedure) for Patient referral for dental care (procedure)
+  2017-01-10 : Dental plain X-ray bitewing (procedure)
+  2017-01-10 : Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2017-01-10 : Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) for Patient referral for dental care (procedure)
+  2017-01-10 : Dental care (regime/therapy) for Patient referral for dental care (procedure)
+  2017-01-10 : Dental consultation and report (procedure) for Patient referral for dental care (procedure)
+  2016-12-27 : Patient referral for dental care (procedure)
+  2016-12-27 : Assessment of health and social care needs (procedure)
+  2016-05-31 : Depression screening (procedure)
+  2016-05-31 : Physical examination procedure (procedure)
+  2016-04-19 : Human parturition, function (observable entity) for Normal pregnancy (finding)
+  2016-04-19 : Episiotomy (procedure) for Normal pregnancy (finding)
+  2016-04-05 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2016-04-05 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2016-04-05 : Streptococcus pneumoniae group B antigen assay (procedure) for Normal pregnancy (finding)
+  2016-03-08 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2016-03-08 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2016-02-09 : Auscultation of the fetal heart (procedure) for Normal pregnancy (finding)
+  2016-02-09 : Evaluation of uterine fundal height (procedure) for Normal pregnancy (finding)
+  2016-02-09 : Urine screening for glucose (procedure) for Normal pregnancy (finding)
+  2016-02-09 : Administration of vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens (procedure) for Normal pregnancy (finding)
+  2016-02-09 : Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure) for Normal pregnancy (finding)
+--------------------------------------------------------------------------------
+IMMUNIZATIONS:
+  2026-01-06 : Influenza, split virus, trivalent, PF
+  2023-01-03 : Td (adult), 5 Lf tetanus toxoid, preservative free, adsorbed
+  2023-01-03 : Influenza, split virus, trivalent, PF
+  2022-10-18 : Influenza, split virus, trivalent, PF
+  2021-05-18 : COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose
+  2021-04-27 : COVID-19, mRNA, LNP-S, PF, 30 mcg/0.3 mL dose
+  2019-12-31 : Influenza, split virus, trivalent, PF
+  2016-12-27 : Influenza, split virus, trivalent, PF
+--------------------------------------------------------------------------------
+ENCOUNTERS:
+2026-01-27 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2026-01-06 (Dr. Maren639 Aufderhar910) : Encounter at DUTTON FAMILY CARE ASSOCIATES LLP
+2025-10-28 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2025-07-29 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2025-04-29 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2025-01-28 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2024-10-29 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2024-09-17 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2024-07-30 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2024-04-30 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2024-01-30 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2023-10-31 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2023-09-23 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2023-08-01 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2023-05-26 (Dr. Elisha578 Conn188) : Encounter at ALLIANCE HEALTH AT ROSEWOOD : Encounter for Laceration - injury (disorder)
+2023-05-02 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2023-01-31 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2023-01-17 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Patient referral for dental care (procedure)
+2023-01-03 (Dr. Maren639 Aufderhar910) : Encounter at DUTTON FAMILY CARE ASSOCIATES LLP
+2022-11-01 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2022-10-25 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Acute bronchitis (disorder)
+2022-10-18 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER
+2022-07-26 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2022-04-26 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2022-01-25 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2021-10-26 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2021-10-03 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2021-07-27 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2021-05-18 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER
+2021-04-27 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2021-04-27 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER
+2021-01-26 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2020-10-27 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2020-10-08 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2020-08-14 (Dr. Elisha578 Conn188) : Encounter at ALLIANCE HEALTH AT ROSEWOOD : Encounter for Sepsis (disorder)
+2020-07-28 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2020-04-28 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2020-01-28 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2019-12-31 (Dr. Maren639 Aufderhar910) : Encounter at DUTTON FAMILY CARE ASSOCIATES LLP
+2019-10-29 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2019-10-14 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2019-07-30 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2019-04-30 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2019-01-29 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2018-10-19 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2017-10-24 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Contraception care (regime/therapy)
+2017-10-17 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER
+2017-09-05 (Dr. Elisha578 Conn188) : Encounter at ALLIANCE HEALTH AT ROSEWOOD : Encounter for Normal pregnancy (finding)
+2017-08-29 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2017-08-15 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2017-07-18 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2017-06-20 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2017-05-23 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2017-04-25 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2017-03-28 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2017-02-28 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2017-01-31 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2017-01-10 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Patient referral for dental care (procedure)
+2016-12-27 (Dr. Maren639 Aufderhar910) : Encounter at DUTTON FAMILY CARE ASSOCIATES LLP
+2016-05-31 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER
+2016-04-19 (Dr. Elisha578 Conn188) : Encounter at ALLIANCE HEALTH AT ROSEWOOD : Encounter for Normal pregnancy (finding)
+2016-04-05 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2016-03-08 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2016-02-09 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2015-09-22 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Normal pregnancy (finding)
+2015-01-09 (Dr. Emory494 Schuster709) : Encounter at TUFTS MEDICAL CENTER : Encounter for Complete miscarriage (disorder)
+2013-12-24 (Dr. Maren639 Aufderhar910) : Encounter at DUTTON FAMILY CARE ASSOCIATES LLP
+2009-12-15 (Dr. Maren639 Aufderhar910) : Encounter at DUTTON FAMILY CARE ASSOCIATES LLP
+--------------------------------------------------------------------------------
+IMAGING STUDIES:
+  2023-01-17 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+  2017-01-10 : Digital Radiography, Structure of region of internal part of mouth (body structure)
+--------------------------------------------------------------------------------
